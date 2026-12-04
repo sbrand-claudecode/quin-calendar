@@ -24,27 +24,32 @@ RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:quin-event-206824@thequinhouse.com
-DTSTAMP:20261203T190000Z
-DTSTART;TZID=America/New_York:20261203T190000
-DTEND;TZID=America/New_York:20261203T210000
-SUMMARY:Holiday Illumination: Commonwealth Avenue Tree Lighting
-LOCATION:The Front Steps
-DESCRIPTION:Category: Holiday\nPrice: Free\nAvailability: 56 spots left\nSt
- atus: You are Confirmed\nEvent URL: https://members.thequinhouse.com/event
- s/206824\n\n7:00PM Hot Cocoa Reception\, 8:00PM Tree Lighting\nJoin us for
-  a festive evening of music and merriment as The 'Quin celebrates Back Bay
- 's annual Commonwealth Avenue Tree Lighting together with the community.
-  From our front steps\, enjoy complimentary cookies\, hot cocoa\, and a li
- ve outdoor performance by members of the Harvard Krokodiloes\, while you g
- ather together with the neighborhood to watch the entire block illuminate.
- \n\nWe encourage participating members to contribute to The 'Quin Impact F
- und's annual Wonderfund Toy Drive\, supporting children served by the DC
- F. Please bring an unwrapped toy from the Wonderfund Amazon Wishlist to be
-  collected in the Lobby on this evening by a member of The 'Quin Impact Fu
- nd team.\n\n*This event is complimentary and reserved for members only. Co
- mplimentary light bites and refreshments will be served.
-URL:https://members.thequinhouse.com/events/206824
-CATEGORIES:Holiday
+UID:quin-event-214288@thequinhouse.com
+DTSTAMP:20261216T183000Z
+DTSTART;TZID=America/New_York:20261216T183000
+DTEND;TZID=America/New_York:20261216T203000
+SUMMARY:Private Screening: “Everest: The Other Side”
+LOCATION:Offsite: Museum of Science Omni IMAX Theater
+DESCRIPTION:Category: The Arts\nPrice: Free\nStatus: You are Confirmed\nEve
+ nt URL: https://members.thequinhouse.com/events/214288\n\n6:30PM Doors Ope
+ n\, 7:00PM Screening \nJoin fellow members for an offsite screening at th
+ e Museum of Science IMAX\, where an extraordinary story of love\, ambition
+ \, and adventure unfolds on the big screen.\n\nElite ski mountaineers Jim 
+ Morrison and Hilaree Nelson fell deeply in love while reaching the pinnacl
+ e of their sport. Together\, they set their sights on a shared dream: to c
+ limb and ski the direct North Face of Mount Everest\, one of mountaineerin
+ g’s most formidable challenges and a ski descent no one had successfully
+  completed. Set against breathtaking Himalayan landscapes\, their story ex
+ plores the depth of their partnership and the determination that drives th
+ em to stake everything on the mountains.\n\nPlease note that the evening w
+ ill begin with opening remarks from Everest Executive Producers Nina an
+ d David Fialkow directly followed by the film screening. \n\n*This event 
+ is complimentary and reserved for members\, plus one registered guest. Ple
+ ase note that there is no food or drink allowed in the theater so we ask t
+ hat you enjoy dining and refreshments prior to arrival. We kindly ask that
+  all cancellations be made at least 24 hours prior to the start of the eve
+ nt.
+URL:https://members.thequinhouse.com/events/214288
+CATEGORIES:The Arts
 END:VEVENT
 END:VCALENDAR

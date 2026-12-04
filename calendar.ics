@@ -24,205 +24,26 @@ RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:quin-event-209097@thequinhouse.com
-DTSTAMP:20261103T170000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261201
-SUMMARY:A Taste of Piedmont
-LOCATION:Café Q
-DESCRIPTION:Category: Food & Beverage\nPrice: Free / Included\nStatus: Avai
- lable\nTime: 5 PM – 9 PM\nEvent URL: https://members.thequinhouse.com/ev
- ents/209097\n\nLet your palate wander to Northern Italy with our “Taste 
- of Piedmont” dinner specials\, celebrating the rich\, earthy flavors of 
- this renowned culinary region.\n\nAvailable exclusively during dinner serv
- ice\, this limited-time menu showcases the elegance of Piedmont’s season
- al bounty—from silky polenta infused with truffle and black trumpet mush
- rooms to tender braised pork cheeks in Barolo wine\, and delicate porcini-
- studded ravioli. Each dish is designed to highlight the region’s signatu
- re balance of rustic depth and refined technique. Pair with a Barolo or a 
- crisp local white to fully savor the essence of Piedmont.\n\nMake a Reserv
- ation.
-URL:https://members.thequinhouse.com/events/209097
-CATEGORIES:Food & Beverage
-END:VEVENT
-BEGIN:VEVENT
-UID:quin-event-209714@thequinhouse.com
-DTSTAMP:20261124T200000Z
-DTSTART;TZID=America/New_York:20261124T200000
-DTEND;TZID=America/New_York:20261124T210000
-SUMMARY:Stand Up Comedy: Paul Mecurio | 8:00PM Show
-LOCATION:Scottie's
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 6 spots left\nSt
- atus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/20
- 9714\n\nBoston’s best return to the 'House! Improv Asylum comedians are 
- ready to make you laugh through short stand-up sets. Grab a drink from the
-  bar starting at 5:30pm\, then find a seat for the main event - seating is
-  first come\, first serve. \n\nMake it a night with a pre-show burger and
-  a beer from The Pub. Dining walk-ins are welcome!\n\n*This event is com
- plimentary and reserved for members only. Complimentary light bites and re
- freshments will be served. Cancellations made within 24 hours of the event
- \, or failure to attend\, will result in a $25 charge.
-URL:https://members.thequinhouse.com/events/209714
-CATEGORIES:The Arts
-END:VEVENT
-BEGIN:VEVENT
-UID:quin-event-213341@thequinhouse.com
+UID:quin-event-214562@thequinhouse.com
 DTSTAMP:20261130T090000Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261218
 SUMMARY:Wonderfund Gift Drive
 LOCATION:The Lobby
 DESCRIPTION:Category: ‘Quin Impact Fund\nPrice: Free / Included\nStatus: 
- soldOut\nTime: 9 AM – 5 PM\nEvent URL: https://members.thequinhouse.com/
- events/213341\n\nBring joy to children in the care of the Department of Ch
- ildren and Families across Massachusetts this holiday season. Wonderfund\,
-  in partnership with The 'Quin Impact Fund\, is collecting unwrapped toys 
- from the Wonderfund Amazon Wishlist for their annual holiday gift drive th
- rough December 17th. Donations received by Thursday\, December 17th will b
- e delivered in time for Christmas\, ensuring these children experience a m
- agical holiday. Please leave your gift at the designated collection points
-  in the Lobby. Thank you for helping make this season brighter by giving b
- ack to our community!
-URL:https://members.thequinhouse.com/events/213341
+ Available\nTime: 9 AM – 5 PM\nEvent URL: https://members.thequinhouse.co
+ m/events/214562\n\nBring joy to children in the care of the Department of 
+ Children and Families across Massachusetts this holiday season. Wonderfund
+ \, in partnership with The 'Quin Impact Fund\, is collecting unwrapped toy
+ s from the Wonderfund Amazon Wishlist for their annual holiday gift drive 
+ through December 17th. Donations received by Thursday\, December 17th will
+  be delivered in time for Christmas\, ensuring these children experience a
+  magical holiday. Please leave your gift at the designated collection poin
+ ts in the Lobby. Thank you for helping make this season brighter by giving
+  back to our community. \n\nClick here to shop the Wonderfund Amazon Wish
+ list.
+URL:https://members.thequinhouse.com/events/214562
 CATEGORIES:‘Quin Impact Fund
-END:VEVENT
-BEGIN:VEVENT
-UID:quin-event-211065@thequinhouse.com
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Giving Tuesday
-DESCRIPTION:Category: ‘Quin Impact Fund\nPrice: Free / Included\nStatus: 
- Available\nTime: 12 AM – 11:55 PM\nEvent URL: https://members.thequinhou
- se.com/events/211065\n\nThe heart of the 'House. The good we can do togeth
- er.\n\nAs we reflect on five years of The ’Quin\, we are grateful for th
- e people who give this 'House its heart. Your generosity\, including the s
- upport surrounding our 5th Anniversary ’House Celebration\, helps carry 
- that spirit into the wider community.\n\nThis Giving Tuesday\, please cons
- ider a gift to The ’Quin Impact Fund to support our nonprofit partners i
- n addressing some of Greater Boston’s most pressing needs. Thank you for
-  all you have already made possible and for considering what we can do tog
- ether next.\n\nYour generosity goes twice as far. Gifts are matched dolla
- r-for-dollar\, year-round\, up to $1 million.\n\nClick here to donate.
-URL:https://members.thequinhouse.com/events/211065
-CATEGORIES:‘Quin Impact Fund
-END:VEVENT
-BEGIN:VEVENT
-UID:quin-event-211097@thequinhouse.com
-DTSTAMP:20261201T100000Z
-DTSTART;TZID=America/New_York:20261201T100000
-DTEND;TZID=America/New_York:20261201T113000
-SUMMARY:BVLGARI: High Jewelry Presentation | Session I
-DESCRIPTION:Category: The Arts\nPrice: Free\nStatus: Waitlist Only\nEvent U
- RL: https://members.thequinhouse.com/events/211097\n\n10:00AM Reception\, 
- 10:30AM Presentation\nDiscover the world of BVLGARI\, where Italian artist
- ry\, heritage\, and distinctive design come together. Founded in Rome in 1
- 884 by Greek silversmith Sotirio Bulgari\, the celebrated jewelry Maison d
- raws inspiration from the art\, architecture\, and grandeur of the Eternal
-  City.\n\nJoin us at The ’Quin for an intimate exploration of the Maison
- ’s rich history\, creative vision\, and enduring dedication to craftsman
- ship. Discover a curated selection of BVLGARI creations in person\, with a
- n opportunity to appreciate the artistry and details that define its unmis
- takable style.\n\n*This event is complimentary and reserved for members on
- ly. Complimentary light bites and refreshments will be served. Cancellatio
- ns made within 24 hours of the event\, or failure to attend\, will result 
- in a $25 charge.
-URL:https://members.thequinhouse.com/events/211097
-CATEGORIES:The Arts
-END:VEVENT
-BEGIN:VEVENT
-UID:quin-event-211098@thequinhouse.com
-DTSTAMP:20261201T130000Z
-DTSTART;TZID=America/New_York:20261201T130000
-DTEND;TZID=America/New_York:20261201T143000
-SUMMARY:BVLGARI: High Jewelry Presentation | Session II
-DESCRIPTION:Category: The Arts\nPrice: Free\nStatus: Waitlist Only\nEvent U
- RL: https://members.thequinhouse.com/events/211098\n\n1:00PM Reception\, 1
- :30PM Presentation\nDiscover the world of BVLGARI\, where Italian artistry
- \, heritage\, and distinctive design come together. Founded in Rome in 188
- 4 by Greek silversmith Sotirio Bulgari\, the celebrated jewelry Maison dra
- ws inspiration from the art\, architecture\, and grandeur of the Eternal C
- ity.\n\nJoin us at The ’Quin for an intimate exploration of the Maison�
- �s rich history\, creative vision\, and enduring dedication to craftsmansh
- ip. Discover a curated selection of BVLGARI creations in person\, with an 
- opportunity to appreciate the artistry and details that define its unmista
- kable style.\n\n*This event is complimentary and reserved for members only
- . Complimentary light bites and refreshments will be served. Cancellations
-  made within 24 hours of the event\, or failure to attend\, will result in
-  a $25 charge.
-URL:https://members.thequinhouse.com/events/211098
-CATEGORIES:The Arts
-END:VEVENT
-BEGIN:VEVENT
-UID:quin-event-211080@thequinhouse.com
-DTSTAMP:20261201T160000Z
-DTSTART;TZID=America/New_York:20261201T160000
-DTEND;TZID=America/New_York:20261201T180000
-SUMMARY:Hands On Impact: Pine Street Inn
-LOCATION:Offsite: Pine Street Inn
-DESCRIPTION:Category: ‘Quin Impact Fund\, The 'Quin Impact Fund\nPrice: F
- ree\nStatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/ev
- ents/211080\n\nJoin fellow members for a meaningful evening of service at 
- Pine Street Inn’s Men’s Inn shelter\, helping serve dinner to guests i
- n a welcoming\, restaurant-style setting. Through a shared meal and though
- tful hospitality\, volunteers help create an atmosphere where every guest 
- feels welcomed\, respected\, and cared for.\n\nThis hands-on opportunity s
- upports Pine Street Inn’s mission of helping individuals move from homel
- essness to stable housing. Come together to give your time\, connect with 
- the broader Boston community\, and contribute to an evening centered on di
- gnity\, kindness\, and the comfort of a warm meal.\n\n*This event is compl
- imentary and reserved for members only. To ensure a smooth and comfortable
-  volunteer experience\, we ask that attire be both respectful and practica
- l- long pants and closed-toe shoes are required. All volunteers will need 
- to wear a hat or hairnet\; you are welcome to bring your own baseball cap\
- , or a hairnet will be provided. Volunteers with facial hair will be requi
- red to wear a beardnet to maintain a safe and polished service environment
- .
-URL:https://members.thequinhouse.com/events/211080
-CATEGORIES:‘Quin Impact Fund,The 'Quin Impact Fund
-END:VEVENT
-BEGIN:VEVENT
-UID:quin-event-211604@thequinhouse.com
-DTSTAMP:20261202T183000Z
-DTSTART;TZID=America/New_York:20261202T183000
-DTEND;TZID=America/New_York:20261202T203000
-SUMMARY:Live Music: Pianist Ryan Brown
-LOCATION:The Reading Room
-DESCRIPTION:Category: The Arts\nPrice: Free / Included\nStatus: Available\n
- Event URL: https://members.thequinhouse.com/events/211604\n\nStep into the
-  rhythm of the night with Ryan Brown\, a seasoned pianist whose diverse mu
- sical background spans soul\, R&B\, jazz\, and pop/rock. With performances
-  from the U.S. to Europe\, Ryan’s mastery has earned him a coveted spot 
- on stages alongside legends like B.B. King\, Fred Wesley\, and Rickey Mino
- r. Let the music take you on a journey as you sip on a signature cocktail 
- from Little Bar and experience the magic.\n\n*Reservations are not require
- d.
-URL:https://members.thequinhouse.com/events/211604
-CATEGORIES:The Arts
-END:VEVENT
-BEGIN:VEVENT
-UID:quin-event-207108@thequinhouse.com
-DTSTAMP:20261202T193000Z
-DTSTART;TZID=America/New_York:20261202T193000
-DTEND;TZID=America/New_York:20261202T220000
-SUMMARY:'Quin Suite: Celtics vs. Hornets
-LOCATION:Offsite - TD Garden
-DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nStatus: Av
- ailable\nEvent URL: https://members.thequinhouse.com/events/207108\n\nSett
- le in for a night of Celtics basketball from one of the best vantage point
- s in the Garden. Join fellow members in The ’Quin Suite (#524) as the Ce
- ltics face off against the Charlotte Hornets for an exciting regular-seas
- on matchup.\n\nAll suite ticket options include incredible views of the on
- -court action and light gameday bites and an assortment of refreshments i
- ncluding wine\, beer and seltzer. Are you game?\n\n*A pair of 'Quin suite 
- seats is available for $995 total ($497.50 per ticket). Individual suite 
- tickets are available for bar stool / standing access only\, offered at a 
- reduced price of $475 per ticket. Suite tickets are non-refundable and ar
- e non-transferable. Members may purchase tickets for up to 3 guests and ar
- e required to accompany them at all times. The suite is limited to those a
- ges 16+ as a courtesy to fellow members.
-URL:https://members.thequinhouse.com/events/207108
-CATEGORIES:Sports & Games
 END:VEVENT
 BEGIN:VEVENT
 UID:quin-event-200238@thequinhouse.com
@@ -268,30 +89,6 @@ URL:https://members.thequinhouse.com/events/200238
 CATEGORIES:‘Venture - Travel
 END:VEVENT
 BEGIN:VEVENT
-UID:quin-event-206824@thequinhouse.com
-DTSTAMP:20261203T190000Z
-DTSTART;TZID=America/New_York:20261203T190000
-DTEND;TZID=America/New_York:20261203T210000
-SUMMARY:Holiday Illumination: Commonwealth Avenue Tree Lighting
-LOCATION:The Front Steps
-DESCRIPTION:Category: Holiday\nPrice: Free\nAvailability: 56 spots left\nSt
- atus: You are Confirmed\nEvent URL: https://members.thequinhouse.com/event
- s/206824\n\n7:00PM Hot Cocoa Reception\, 8:00PM Tree Lighting\nJoin us for
-  a festive evening of music and merriment as The 'Quin celebrates Back Bay
- 's annual Commonwealth Avenue Tree Lighting together with the community.
-  From our front steps\, enjoy complimentary cookies\, hot cocoa\, and a li
- ve outdoor performance by members of the Harvard Krokodiloes\, while you g
- ather together with the neighborhood to watch the entire block illuminate.
- \n\nWe encourage participating members to contribute to The 'Quin Impact F
- und's annual Wonderfund Toy Drive\, supporting children served by the DC
- F. Please bring an unwrapped toy from the Wonderfund Amazon Wishlist to be
-  collected in the Lobby on this evening by a member of The 'Quin Impact Fu
- nd team.\n\n*This event is complimentary and reserved for members only. Co
- mplimentary light bites and refreshments will be served.
-URL:https://members.thequinhouse.com/events/206824
-CATEGORIES:Holiday
-END:VEVENT
-BEGIN:VEVENT
 UID:quin-event-210997@thequinhouse.com
 DTSTAMP:20261205T120000Z
 DTSTART;TZID=America/New_York:20261205T120000
@@ -299,25 +96,47 @@ DTEND;TZID=America/New_York:20261205T140000
 SUMMARY:Serendipity Brunch
 LOCATION:Lunasol
 DESCRIPTION:Category: ‘Quin Impact Fund\, Food & Beverage\, Member Mixer\
- nPrice: $65.00 per person\nAvailability: 9 spots left\nStatus: Available\n
- Event URL: https://members.thequinhouse.com/events/210997\n\nMake your Sat
- urday a little more serendipitous with a leisurely brunch hosted by the Se
- nior Director of The ’Quin Impact Fund\, Michelle Perez. Gather in Lunas
- ol for an afternoon centered around good food\, easy conversation\, and a 
- shared spirit of giving\, connecting with fellow members while celebrating
-  the generosity of our community.\n\nSettle in over a seasonal selection o
- f chef-crafted entrées\, accompanied by family-style favorites and classi
- c brunch cocktails\, including mimosas and Bloody Marys. In the spirit of 
- the season\, members are encouraged to bring a gift for Wonderfund\, a tho
- ughtful way to share a little joy beyond the ’House.\n\nSpend your Satur
- day unhurried\, social\, and in good company\, with a little serendipity a
- nd generosity at the table.\n\n*Tickets are $65 per person\, plus tax\, an
- d are reserved for members only. Cancellations within 72 hours of the even
- t\, or failure to attend\, will be charged in full. Please inform us of an
- y dietary needs or restrictions by emailing happening@thequin.com at least
-  72 hours prior to the event.
+ nPrice: $65.00 per person\nStatus: Waitlist Only\nEvent URL: https://membe
+ rs.thequinhouse.com/events/210997\n\nMake your Saturday a little more sere
+ ndipitous with a leisurely brunch hosted by the Senior Director of The ’
+ Quin Impact Fund\, Michelle Perez. Gather in Lunasol for an afternoon cent
+ ered around good food\, easy conversation\, and a shared spirit of giving\
+ , connecting with fellow members while celebrating the generosity of our c
+ ommunity.\n\nSettle in over a seasonal selection of chef-crafted entrées\
+ , accompanied by family-style favorites and classic brunch cocktails\, inc
+ luding mimosas and Bloody Marys. In the spirit of the season\, members are
+  encouraged to bring a gift for Wonderfund\, a thoughtful way to share a l
+ ittle joy beyond the ’House.\n\nSpend your Saturday unhurried\, social\,
+  and in good company\, with a little serendipity and generosity at the tab
+ le.\n\n*Tickets are $65 per person\, plus tax\, and are reserved for membe
+ rs only. Cancellations within 72 hours of the event\, or failure to attend
+ \, will be charged in full. Please inform us of any dietary needs or restr
+ ictions by emailing happening@thequin.com at least 72 hours prior to the e
+ vent.
 URL:https://members.thequinhouse.com/events/210997
 CATEGORIES:‘Quin Impact Fund,Food & Beverage,Member Mixer
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-214779@thequinhouse.com
+DTSTAMP:20261205T130000Z
+DTSTART;TZID=America/New_York:20261205T130000
+DTEND;TZID=America/New_York:20261205T150000
+SUMMARY:Watch Party: Bruins vs Red Wings
+LOCATION:The Pub
+DESCRIPTION:Category: Sports & Games\nPrice: Free / Included\nStatus: Avail
+ able\nEvent URL: https://members.thequinhouse.com/events/214779\n\nCheer o
+ n The Bruins from the Pub as the Boston Bruins take on the Detroit Red Win
+ gs on December 5th! Join us for an exciting afternoon matinee\, with every
+  screen tuned in to live game coverage and the best seats in town waiting 
+ for members. Gather your fellow fans\, show your Black and Gold pride\, an
+ d enjoy an afternoon filled with hockey\, great food\, and team spirit. Pa
+ ir the game with some of your favorite Pub menu items and a cold beer fres
+ h from the tap as you cheer the Bruins on to victory. There's no better wa
+ y to spend a December afternoon than catching all the action with fellow m
+ embers!\n\nReservations are recommended as seating is first come first ser
+ ve.
+URL:https://members.thequinhouse.com/events/214779
+CATEGORIES:Sports & Games
 END:VEVENT
 BEGIN:VEVENT
 UID:quin-event-213344@thequinhouse.com
@@ -378,23 +197,23 @@ DTSTART;TZID=America/New_York:20261207T183000
 DTEND;TZID=America/New_York:20261207T210000
 SUMMARY:Serendipity Dinner 
 LOCATION:The Muse
-DESCRIPTION:Category: Member Mixer\nPrice: $100.00 per person\nAvailability
- : 9 spots left\nStatus: Available\nEvent URL: https://members.thequinhouse
- .com/events/176004\n\nJoin The ’Quin House Director of Membership\, Lisa
-  Flores\, for an intimate evening centered around thoughtful conversation\
- , new connections\, and exceptional dining. Over a beautifully curated thr
- ee-course dinner with expertly paired wines\, members will be invited to e
- ngage in guided conversation designed to spark meaningful exchanges and br
- ing new perspectives to the table.\n\nSettle in\, share stories\, and get 
- to know fellow members beyond the everyday\, all while enjoying an evening
-  where great food\, engaging dialogue\, and good company come together.\n\
- n*Tickets are $100 per person\, plus tax\, and are reserved for members on
- ly. Cancellations within 72 hours of the event\, or failure to attend\, wi
- ll be charged in full. Please inform us of any dietary needs or restrictio
- ns by emailing happenings@thequin.com at least 72 hours before dinner serv
- ice.
+DESCRIPTION:Category: Member Mixer\, Food & Beverage\nPrice: $100.00 per pe
+ rson\nAvailability: 8 spots left\nStatus: Available\nEvent URL: https://me
+ mbers.thequinhouse.com/events/176004\n\nJoin The ’Quin House Director of
+  Membership\, Lisa Flores\, for an intimate evening centered around though
+ tful conversation\, new connections\, and exceptional dining. Over a beaut
+ ifully curated three-course dinner with expertly paired wines\, members wi
+ ll be invited to engage in guided conversation designed to spark meaningfu
+ l exchanges and bring new perspectives to the table.\n\nSettle in\, share 
+ stories\, and get to know fellow members beyond the everyday\, all while e
+ njoying an evening where great food\, engaging dialogue\, and good company
+  come together.\n\n*Tickets are $100 per person\, plus tax\, and are reser
+ ved for members only. Cancellations within 72 hours of the event\, or fail
+ ure to attend\, will be charged in full. Please inform us of any dietary n
+ eeds or restrictions by emailing happenings@thequin.com at least 72 hours 
+ before dinner service.
 URL:https://members.thequinhouse.com/events/176004
-CATEGORIES:Member Mixer
+CATEGORIES:Member Mixer,Food & Beverage
 END:VEVENT
 BEGIN:VEVENT
 UID:quin-event-211949@thequinhouse.com
@@ -404,7 +223,7 @@ DTEND;TZID=America/New_York:20261208T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
 DESCRIPTION:Category: Member Mixer\, Survey - Membership Mingle\nPrice: Fre
- e\nAvailability: 14 spots left\nStatus: Available\nEvent URL: https://memb
+ e\nAvailability: 15 spots left\nStatus: Available\nEvent URL: https://memb
  ers.thequinhouse.com/events/211949\n\nEase into the week in good company a
  t our weekly Member Mingle\, a relaxed gathering in The Living Room design
  ed to bring members together. Settle in\, enjoy a selection of charcuterie
@@ -429,25 +248,25 @@ SUMMARY:'Quin Chat & Screening: "MANGOK" 
 LOCATION:The Muse
 DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nStatus: Waitlist Only\nEve
  nt URL: https://members.thequinhouse.com/events/211943\n\n5:30PM Reception
- \, 6:00PM Screening\, 6:25PM Discussion\nTwo days before World Human Right
- s Day\, join us for a moving ’Quin Chat with Mangok Bol\, filmmaker Josh
- ua Bennett\, and RefugePoint founder Sasha Chanoff\, exploring the extraor
- dinary story behind Bennett’s documentary\, MANGOK. A South Sudanese “
- Lost Boy” who made Boston his home\, Mangok spent more than a decade sea
- rching for family members separated by war. After learning that his brothe
- r and sister-in-law had been killed and their four children were missing\,
-  he embarked on a determined search with the support of Chanoff and Refuge
- Point. Three of his nieces and nephews have since been welcomed to Boston\
- , while the search for the fourth continues in South Sudan.\n\nThrough a c
- onversation about perseverance\, family reunification\, and the profound i
- mpact of community\, our guests will reflect on the personal journey at th
- e heart of the film and the broader challenges facing displaced families a
- round the world. Together\, we will explore what it means to rebuild a lif
- e\, the bonds that endure across borders\, and how one person’s refusal 
- to give up can inspire a community to open its doors and its heart.\n\n*Th
- is event is complimentary and reserved for members only. Complimentary lig
- ht bites and refreshments will be served. Cancellations made within 24 hou
- rs of the event\, or failure to attend\, will result in a $25 charge.
+ \, 6:00PM Screening\, 6:25PM Discussion\n\nTwo days before World Human Rig
+ hts Day\, join us for a moving ’Quin Chat with Mangok Bol\, filmmaker Jo
+ shua Bennett\, and RefugePoint founder Sasha Chanoff\, exploring the extra
+ ordinary story behind Bennett’s documentary\, MANGOK. A South Sudanese �
+ ��Lost Boy” who made Boston his home\, Mangok spent more than a decade s
+ earching for family members separated by war. After learning that his brot
+ her and sister-in-law had been killed and their four children were missing
+ \, he embarked on a determined search with the support of Chanoff and Refu
+ gePoint. Three of his nieces and nephews have since been welcomed to Bosto
+ n\, while the search for the fourth continues in South Sudan.\n\nThrough a
+  conversation about perseverance\, family reunification\, and the profound
+  impact of community\, our guests will reflect on the personal journey at 
+ the heart of the film and the broader challenges facing displaced families
+  around the world. Together\, we will explore what it means to rebuild a l
+ ife\, the bonds that endure across borders\, and how one person’s refusa
+ l to give up can inspire a community to open its doors and its heart.\n\n*
+ This event is complimentary and reserved for members only. Complimentary l
+ ight bites and refreshments will be served. Cancellations made within 24 h
+ ours of the event\, or failure to attend\, will result in a $25 charge.
 URL:https://members.thequinhouse.com/events/211943
 CATEGORIES:‘Quin Chat
 END:VEVENT
@@ -459,24 +278,24 @@ DTEND;TZID=America/New_York:20261208T200000
 SUMMARY:Author's Circle Book Club: "All That Life Can Afford" with Emily Ev
  erett 
 LOCATION:Scottie's
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 19 spots left\nS
- tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21334
- 2\n\nBookmark the date for an engaging conversation with Emily Everett\, a
- uthor of All That Life Can Afford\, a debut novel exploring ambition\, rei
- nvention and the price of belonging.\n\nFor Anna\, a young American raised
-  on Austen novels and dreams of London\, life abroad was supposed to be a 
- fresh start. Instead\, she finds herself struggling to make ends meet—un
- til a tutoring job with the wealthy Wilder family takes her to Saint-Trope
- z. Drawn into an alluring circle of privilege\, parties and romantic possi
- bilities\, Anna discovers that the life she has imagined may demand more o
- f her than she anticipated. \n\nEqual parts glittering escape and thoughtf
- ul exploration of class and identity\, All That Life Can Afford asks how f
- ar we will go to become someone new—and what we risk leaving behind. Joi
- n us for a conversation about the pull of possibility\, the complications 
- of love and finding your place without losing yourself.\n\n*This event is 
- complimentary and reserved for members\, plus one registered guest. Compli
- mentary light bites and refreshments will be served. We kindly ask that al
- l cancellations be made at least 24 hours prior to the start of the event.
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 3 spots left\nSt
+ atus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/21
+ 3342\n\nBookmark the date for an engaging conversation with Emily Everett\
+ , author of All That Life Can Afford\, a debut novel exploring ambition\, 
+ reinvention and the price of belonging.\n\nFor Anna\, a young American rai
+ sed on Austen novels and dreams of London\, life abroad was supposed to be
+  a fresh start. Instead\, she finds herself struggling to make ends meet�
+ �until a tutoring job with the wealthy Wilder family takes her to Saint-Tr
+ opez. Drawn into an alluring circle of privilege\, parties and romantic po
+ ssibilities\, Anna discovers that the life she has imagined may demand mor
+ e of her than she anticipated. \n\nEqual parts glittering escape and thoug
+ htful exploration of class and identity\, All That Life Can Afford asks ho
+ w far we will go to become someone new—and what we risk leaving behind. 
+ Join us for a conversation about the pull of possibility\, the complicatio
+ ns of love and finding your place without losing yourself.\n\n*This event 
+ is complimentary and reserved for members only. Complimentary light bites 
+ and refreshments will be served. We kindly ask that all cancellations be m
+ ade at least 24 hours prior to the start of the event.
 URL:https://members.thequinhouse.com/events/213342
 CATEGORIES:The Arts
 END:VEVENT
@@ -505,21 +324,117 @@ DTSTART;TZID=America/New_York:20261210T110000
 DTEND;TZID=America/New_York:20261210T120000
 SUMMARY:Art Tour: How The 'Quin Collection Came Together
 LOCATION:Meet in The Lobby
-DESCRIPTION:Category: The Arts\nPrice: Free\nStatus: Waitlist Only\nEvent U
- RL: https://members.thequinhouse.com/events/211942\n\nKate Chertavian Fine
-  Art's curation of the 'Quin sought to broaden the Algonquin Club's histor
- ic collection by introducing a talented group of artists who have local\, 
- national\, and international stories and backgrounds. Please join 'Quin Ho
- use curator Kate Chertavian for an art tour focused on the curatorial proc
- ess of building the 'Quin's collection. The discussion will include insigh
- ts into the collaborative process of selection\, placement\, and installat
- ion of these artworks which have come to define the spirit of the club. Th
- e tour will begin in the Lobby and continue through the Grand Staircase an
- d Reading Room\, highlighting key works and the stories behind them. \n\n*
- This event is complimentary and reserved for members\, plus one guest. We 
- kindly ask that all cancellations be made at least 24 hours prior to the s
- tart of the event.
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 1 spot left\nSta
+ tus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/211
+ 942\n\nKate Chertavian Fine Art's curation of the 'Quin sought to broaden 
+ the Algonquin Club's historic collection by introducing a talented group o
+ f artists who have local\, national\, and international stories and backgr
+ ounds. Please join 'Quin House curator Kate Chertavian for an art tour foc
+ used on the curatorial process of building the 'Quin's collection. The dis
+ cussion will include insights into the collaborative process of selection\
+ , placement\, and installation of these artworks which have come to define
+  the spirit of the club. The tour will begin in the Lobby and continue thr
+ ough the Grand Staircase and Reading Room\, highlighting key works and the
+  stories behind them. \n\n*This event is complimentary and reserved for me
+ mbers\, plus one guest. We kindly ask that all cancellations be made at le
+ ast 24 hours prior to the start of the event.
 URL:https://members.thequinhouse.com/events/211942
+CATEGORIES:The Arts
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-214780@thequinhouse.com
+DTSTAMP:20261210T203000Z
+DTSTART;TZID=America/New_York:20261210T203000
+DTEND;TZID=America/New_York:20261210T223000
+SUMMARY:Watch Party: Patriots vs Vikings 
+LOCATION:The Pub
+DESCRIPTION:Category: Sports & Games\nPrice: Free / Included\nStatus: Avail
+ able\nEvent URL: https://members.thequinhouse.com/events/214780\n\nCheer o
+ n the New England Patriots from the Pub as they take on the Minnesota Viki
+ ngs for an exciting Thursday Night Football matchup! Join us for an action
+ -packed evening\, with every screen tuned in to live game coverage and the
+  best seats in town waiting for members. Gather your fellow fans\, show yo
+ ur Patriots pride\, and enjoy a night filled with football\, great food\, 
+ and team spirit. Pair the game with some of your favorite Pub menu items a
+ nd a cold beer fresh from the tap as you cheer the Pats on to victory. The
+ re's no better way to spend a Thursday night than catching all the action 
+ alongside fellow members!\n\nReservations are recommended as seating is fi
+ rst come first serve.
+URL:https://members.thequinhouse.com/events/214780
+CATEGORIES:Sports & Games
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-214286@thequinhouse.com
+DTSTAMP:20261212T110000Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T123000
+SUMMARY:Assouline\, Embellished: A Creative Workshop | Session I
+LOCATION:Scottie's
+DESCRIPTION:Category: The Arts\nPrice: $105.00 per person\nAvailability: 10
+  spots left\nStatus: Available\nEvent URL: https://members.thequinhouse.co
+ m/events/214286\n\nAdd a little sparkle to the holiday season. Enjoy passe
+ d Champagne on arrival\, then join Wendy Dodson\, founder of Hummingbird B
+ ooks\, for a festive workshop in book embellishment.\n\nUsing one of Assou
+ line’s beloved Travel Series books as your canvas\, create a shimmering 
+ cover design that brings a personal touch to a coffee table favorite. Whet
+ her destined for your own collection or wrapped for someone special\, your
+  hand-embellished book will be a keepsake to treasure long after the holid
+ ays.\n\n*This event is offered at $105 per person\, which covers the purch
+ ase of the book\, and is reserved for members only. Tickets are non-refun
+ dable as materials will be purchased in advance. Light bites and refreshme
+ nts will be served.
+URL:https://members.thequinhouse.com/events/214286
+CATEGORIES:The Arts
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-210998@thequinhouse.com
+DTSTAMP:20261212T120000Z
+DTSTART;TZID=America/New_York:20261212T120000
+DTEND;TZID=America/New_York:20261212T140000
+SUMMARY:Serendipity Brunch: White Elephant Gift Exchange
+LOCATION:Lunasol
+DESCRIPTION:Category: Food & Beverage\, Member Mixer\nPrice: $65.00 per per
+ son\nAvailability: 11 spots left\nStatus: Available\nEvent URL: https://me
+ mbers.thequinhouse.com/events/210998\n\nMake your Saturday a little more s
+ erendipitous with a leisurely brunch and a playful White Elephant gift exc
+ hange. Gather in Lunasol for an afternoon centered around good food\, easy
+  conversation\, and the opportunity to connect with fellow members. Member
+ s are encouraged to bring a wrapped gift valued at $25 or less to join in 
+ the fun\, with a few surprises and friendly swaps adding to the occasion.\
+ n\nSettle in over a seasonal selection of chef-crafted entrées\, accompan
+ ied by family-style favorites and classic brunch cocktails\, including mim
+ osas and Bloody Marys. With a relaxed setting and plenty of time to linger
+  around the table\, it’s an afternoon made for conversation\, connection
+ \, and seeing where a little serendipity might lead.\n\nSpend your Saturda
+ y at The ’House unhurried\, social\, and best enjoyed in good company.\n
+ \n*Tickets are $65 per person\, plus tax\, and are reserved for members on
+ ly. Cancellations within 72 hours of the event\, or failure to attend\, wi
+ ll be charged in full. Please inform us of any dietary needs or restrictio
+ ns by emailing happening@thequin.com at least 72 hours prior to the event.
+URL:https://members.thequinhouse.com/events/210998
+CATEGORIES:Food & Beverage,Member Mixer
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-214287@thequinhouse.com
+DTSTAMP:20261212T133000Z
+DTSTART;TZID=America/New_York:20261212T133000
+DTEND;TZID=America/New_York:20261212T150000
+SUMMARY:Assouline\, Embellished: A Creative Workshop | Session II
+LOCATION:Scottie's
+DESCRIPTION:Category: The Arts\nPrice: $105.00 per person\nAvailability: 5 
+ spots left\nStatus: Available\nEvent URL: https://members.thequinhouse.com
+ /events/214287\n\nAdd a little sparkle to the holiday season. Enjoy passed
+  Champagne on arrival\, then join Wendy Dodson\, founder of Hummingbird Bo
+ oks\, for a festive workshop in book embellishment.\n\nUsing one of Assoul
+ ine’s beloved Travel Series books as your canvas\, create a shimmering c
+ over design that brings a personal touch to a coffee table favorite. Wheth
+ er destined for your own collection or wrapped for someone special\, your 
+ hand-embellished book will be a keepsake to treasure long after the holida
+ ys.\n\n*This event is offered at $105 per person\, which covers the purcha
+ se of the book\, and is reserved for members only. Tickets are non-refund
+ able as materials will be purchased in advance. Light bites and refreshmen
+ ts will be served.
+URL:https://members.thequinhouse.com/events/214287
 CATEGORIES:The Arts
 END:VEVENT
 BEGIN:VEVENT
@@ -529,18 +444,18 @@ DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T210000
 SUMMARY:Community Table
 LOCATION:Café Q
-DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 999999999
- 981 spots left\nStatus: Available\nEvent URL: https://members.thequinhouse
- .com/events/211940\n\nEase into the week around the table with the return 
- of Café Q’s Community Table. Designed for members looking to meet new f
- aces and make new connections\, the evening brings together good food and 
- engaging conversation in a relaxed\, convivial setting. Take a seat\, shar
- e a meal\, and see where the conversation leads.\n\n*This event is reserve
- d for members only. An advance charge of $24 per member contributes to com
- munal appetizers available upon seating. Members are responsible for à la
-  carte entrées\, desserts\, and beverages\, plus taxes and fees. Cancella
- tions made within 24 hours of the event\, or failure to attend will be sub
- ject to the Café Q's surcharge policy.
+DESCRIPTION:Category: Food & Beverage\nPrice: Free\nStatus: Waitlist Only\n
+ Event URL: https://members.thequinhouse.com/events/211940\n\nEase into the
+  week around the table with the return of Café Q’s Community Table. Des
+ igned for members looking to meet new faces and make new connections\, the
+  evening brings together good food and engaging conversation in a relaxed\
+ , convivial setting. Take a seat\, share a meal\, and see where the conver
+ sation leads.\n\n*This event is reserved for members only. An advance char
+ ge of $24 per member contributes to communal appetizers available upon sea
+ ting. Members are responsible for à la carte entrées\, desserts\, and be
+ verages\, plus taxes and fees. Cancellations made within 24 hours of the e
+ vent\, or failure to attend will be subject to the Café Q's surcharge pol
+ icy.
 URL:https://members.thequinhouse.com/events/211940
 CATEGORIES:Food & Beverage
 END:VEVENT
@@ -550,7 +465,7 @@ DTSTAMP:20261214T193000Z
 DTSTART;TZID=America/New_York:20261214T193000
 DTEND;TZID=America/New_York:20261214T210000
 SUMMARY:Member Mixer: Ice Skating on Frog Pond
-LOCATION:Offsite: The Frog Pond in Boston Common
+LOCATION:Offsite: Boston Common Frog Pond\, Beacon Street\, Boston
 DESCRIPTION:Category: Member Mixer\nPrice: Free\nStatus: Waitlist Only\nEve
  nt URL: https://members.thequinhouse.com/events/209696\n\nBundle up and jo
  in us for an enchanting evening at the Boston Common Frog Pond\, where the
@@ -567,13 +482,40 @@ URL:https://members.thequinhouse.com/events/209696
 CATEGORIES:Member Mixer
 END:VEVENT
 BEGIN:VEVENT
+UID:quin-event-169181@thequinhouse.com
+DTSTAMP:20261215T130000Z
+DTSTART;TZID=America/New_York:20261215T130000
+DTEND;TZID=America/New_York:20261215T150000
+SUMMARY: 90 Minutes of Innovation: The Future at the Nanoscale
+LOCATION:The Pub
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 120 spots le
+ ft\nStatus: futureSale\nEvent URL: https://members.thequinhouse.com/events
+ /169181\n\n1:00PM Program\, 2:30PM Networking\nWhat if the next big breakt
+ hrough is a billionth of a meter (10⁻⁹ meters) in the making?\n\nIn 
+ the next edition of 90 Minutes of Innovation\, meet Vlad Bulović\, the MI
+ T professor and founding director of MIT.nano whose work on quantum dots h
+ elped give today’s flat-screen TVs their vivid color. With more than 100
+  U.S. patents\, Vlad has spent his career turning discoveries at the nanos
+ cale into technologies we use every day.\n\nModerated by John Werner\, ven
+ ture capitalist\, active member of the MIT community and Forbes AI columni
+ st\, the conversation will look at what’s next. Could tomorrow’s windo
+ ws double to generate electricity? What happens when AI\, robotics\, advan
+ ced materials\, and nanotechnology converge? And what might we build when
+  we can engineer matter one molecule at a time?\n\n*This event is complime
+ ntary and reserved for members only. Complimentary light bites and refresh
+ ments will be served.  We kindly ask that all cancellations be made at l
+ east 24 hours prior to the start of the event.
+URL:https://members.thequinhouse.com/events/169181
+CATEGORIES:‘Quin Chat
+END:VEVENT
+BEGIN:VEVENT
 UID:quin-event-213348@thequinhouse.com
 DTSTAMP:20261215T170000Z
 DTSTART;TZID=America/New_York:20261215T170000
 DTEND;TZID=America/New_York:20261215T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 44 spots lef
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 35 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  13348\n\nEase into the week in good company at our weekly Member Mingle\, 
  a relaxed gathering in The Living Room designed to bring members together.
@@ -596,18 +538,18 @@ DTSTART;TZID=America/New_York:20261215T180000
 DTEND;TZID=America/New_York:20261215T190000
 SUMMARY:Improv Comedy | Show I
 LOCATION:Scottie's
-DESCRIPTION:Category: Events\nPrice: Free\nAvailability: 47 spots left\nSta
+DESCRIPTION:Category: Events\nPrice: Free\nAvailability: 40 spots left\nSta
  tus: Available\nEvent URL: https://members.thequinhouse.com/events/213349\
  n\nBoston’s best return to the 'House! Improv comedians are ready to kee
  p you laughing with spontaneous sketches\, quick wit\, and audience-inspir
- ed moments. Join us for a cocktail from the cash bar beginning at 5:30PM\,
-  then snag your seat and enjoy a show packed with energy from beginning to
-  end. Seating is first come\, first served.\n\nMake it a night with a pre-
- show burger and a beer from the Pub. Dining walk-ins are welcome!\n\n*This
-  event is complimentary and reserved for members only. Complimentary light
-  bites will be served\, with beverages available for purchase throughout t
- he evening. We kindly ask that all cancellations be made at least 24 hours
-  prior to the start of the event.
+ ed moments. Join us for a cocktail from the cash bar beginning 30 minutes 
+ before show time\, then snag your seat and enjoy a show packed with energy
+  from beginning to end. Seating is first come\, first served.\n\nMake it a
+  night with a pre-show burger and a beer from the Pub. Dining walk-ins are
+  welcome!\n\n*This event is complimentary and reserved for members only. B
+ everages will be available for purchase throughout the evening. We kindly 
+ ask that all cancellations be made at least 24 hours prior to the start of
+  the event.
 URL:https://members.thequinhouse.com/events/213349
 CATEGORIES:Events
 END:VEVENT
@@ -618,20 +560,49 @@ DTSTART;TZID=America/New_York:20261215T200000
 DTEND;TZID=America/New_York:20261215T210000
 SUMMARY:Improv Comedy | Show II 
 LOCATION:Scottie's
-DESCRIPTION:Category: Events\nPrice: Free\nAvailability: 50 spots left\nSta
+DESCRIPTION:Category: Events\nPrice: Free\nAvailability: 10 spots left\nSta
  tus: Available\nEvent URL: https://members.thequinhouse.com/events/213350\
  n\nBoston’s best return to the 'House! Improv comedians are ready to kee
  p you laughing with spontaneous sketches\, quick wit\, and audience-inspir
- ed moments. Join us for a cocktail from the cash bar beginning at 5:30PM\,
-  then snag your seat and enjoy a show packed with energy from beginning to
-  end. Seating is first come\, first served.\n\nMake it a night with a pre-
- show burger and a beer from the Pub. Dining walk-ins are welcome!\n\n*This
-  event is complimentary and reserved for members only. Complimentary light
-  bites will be served\, with beverages available for purchase throughout t
- he evening. We kindly ask that all cancellations be made at least 24 hours
-  prior to the start of the event.
+ ed moments. Join us for a cocktail from the cash bar beginning 30 minutes
+  before show time\, then snag your seat and enjoy a show packed with energ
+ y from beginning to end. Seating is first come\, first served.\n\nMake it 
+ a night with a pre-show burger and a beer from the Pub. Dining walk-ins ar
+ e welcome!\n\n*This event is complimentary and reserved for members only.�
+ �Beverages will be available for purchase throughout the evening. We kindl
+ y ask that all cancellations be made at least 24 hours prior to the start 
+ of the event.
 URL:https://members.thequinhouse.com/events/213350
 CATEGORIES:Events
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-214288@thequinhouse.com
+DTSTAMP:20261216T183000Z
+DTSTART;TZID=America/New_York:20261216T183000
+DTEND;TZID=America/New_York:20261216T203000
+SUMMARY:Private Screening: “Everest: The Other Side”
+LOCATION:Offsite: Museum of Science Omni IMAX Theater
+DESCRIPTION:Category: The Arts\nPrice: Free\nStatus: You are Confirmed\nEve
+ nt URL: https://members.thequinhouse.com/events/214288\n\n6:30PM Doors Ope
+ n\, 7:00PM Screening \nJoin fellow members for an offsite screening at th
+ e Museum of Science IMAX\, where an extraordinary story of love\, ambition
+ \, and adventure unfolds on the big screen.\n\nElite ski mountaineers Jim 
+ Morrison and Hilaree Nelson fell deeply in love while reaching the pinnacl
+ e of their sport. Together\, they set their sights on a shared dream: to c
+ limb and ski the direct North Face of Mount Everest\, one of mountaineerin
+ g’s most formidable challenges and a ski descent no one had successfully
+  completed. Set against breathtaking Himalayan landscapes\, their story ex
+ plores the depth of their partnership and the determination that drives th
+ em to stake everything on the mountains.\n\nPlease note that the evening w
+ ill begin with opening remarks from Everest Executive Producers Nina an
+ d David Fialkow directly followed by the film screening. \n\n*This event 
+ is complimentary and reserved for members\, plus one registered guest. Ple
+ ase note that there is no food or drink allowed in the theater so we ask t
+ hat you enjoy dining and refreshments prior to arrival. We kindly ask that
+  all cancellations be made at least 24 hours prior to the start of the eve
+ nt.
+URL:https://members.thequinhouse.com/events/214288
+CATEGORIES:The Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:quin-event-207109@thequinhouse.com
@@ -656,6 +627,36 @@ DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nStatus: so
  6+ as a courtesy to fellow members.
 URL:https://members.thequinhouse.com/events/207109
 CATEGORIES:Sports & Games
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-215242@thequinhouse.com
+DTSTAMP:20261217T180000Z
+DTSTART;TZID=America/New_York:20261217T180000
+DTEND;TZID=America/New_York:20261217T193000
+SUMMARY:'Quin Chat: Wealth\, Well Lived: A Workshop in Familial Wealth
+LOCATION:The Muse
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 70 spots lef
+ t\nStatus: futureSale\nEvent URL: https://members.thequinhouse.com/events/
+ 215242\n\n6:00PM Reception\, 6:30PM Discussion\nContinuing the Wealth\, We
+ ll Lived series\, this event explores one of the most meaningful aspects o
+ f family life: navigating the relationship between wealth\, parents\, and 
+ children. While money plays an important role in shaping family dynamics a
+ nd future generations\, it can often be a difficult or overlooked topic of
+  conversation.\n\nThrough an interactive\, group-style format\, members wi
+ ll have the opportunity to explore these conversations\, share perspective
+ s\, and discuss the challenges and opportunities that come with navigating
+  wealth as a family. The discussion will be led by Julia Johannsen\, Found
+ er and Executive Director of The Impact Collective\, and Alexys Febonio\, 
+ Associate Director of the Ballentine Partners LLC Center for Family Well-b
+ eing and a Senior Client Advisor. They will be joined by Lacy Garcia\, Fou
+ nder and CEO of Willow. Together\, they will offer thoughtful insights\, p
+ ractical guidance\, and fresh perspectives to help members develop new ide
+ as and approaches to talking about money across generations.\n*This event 
+ is complimentary and reserved for members only. Complimentary light bites 
+ and refreshments will be served. We kindly ask that all cancellations be 
+ made at least 24 hours prior to the start of the event.
+URL:https://members.thequinhouse.com/events/215242
+CATEGORIES:‘Quin Chat
 END:VEVENT
 BEGIN:VEVENT
 UID:quin-event-209684@thequinhouse.com
@@ -684,19 +685,37 @@ DTSTART;TZID=America/New_York:20261218T180000
 DTEND;TZID=America/New_York:20261218T200000
 SUMMARY:Member Mixer: A Velvet Toast
 LOCATION:Scottie's
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 23 spots lef
- t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
- 09698\n\nCelebrate the season in style at The ‘Quin House\, where an eve
- ning of elegance and indulgence awaits. Don your finest velvet attire and 
- enjoy the festive sparkle of champagne as you mingle\, unwind\, and make n
- ew connections. With a warm\, welcoming atmosphere and a touch of sophisti
- cation\, this is the perfect opportunity to toast to the season in style.\
- n\n*This event is complimentary and reserved for members only. Complimenta
- ry light bites and a glass of champagne will be offered\, with a cash bar 
- available for additional beverages. We kindly ask that all cancellations b
- e made at least 24 hours prior to the start of the event.
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nStatus: Waitlist Only\nEve
+ nt URL: https://members.thequinhouse.com/events/209698\n\nCelebrate the se
+ ason in style at The ‘Quin House\, where an evening of elegance and indu
+ lgence awaits. Don your finest velvet attire and enjoy the festive sparkle
+  of champagne as you mingle\, unwind\, and make new connections. With a wa
+ rm\, welcoming atmosphere and a touch of sophistication\, this is the perf
+ ect opportunity to toast to the season in style.\n\n*This event is complim
+ entary and reserved for members only. Complimentary light bites and a glas
+ s of champagne will be offered\, with a cash bar available for additional 
+ beverages. We kindly ask that all cancellations be made at least 24 hours 
+ prior to the start of the event.
 URL:https://members.thequinhouse.com/events/209698
 CATEGORIES:Member Mixer
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-214781@thequinhouse.com
+DTSTAMP:20261218T193000Z
+DTSTART;TZID=America/New_York:20261218T193000
+DTEND;TZID=America/New_York:20261218T213000
+SUMMARY:Watch Party: Celtics vs Jazz
+LOCATION:The Pub
+DESCRIPTION:Category: Sports & Games\nPrice: Free / Included\nStatus: Avail
+ able\nEvent URL: https://members.thequinhouse.com/events/214781\n\nHead to
+  The Pub as the Celtics take on the Utah Jazz! Catch all the action with e
+ very screen tuned in to live game coverage. Gather your fellow fans\, enjo
+ y some Pub favorites and a cold beer on tap\, and show your Celtics pride 
+ as you cheer the team on to victory. There's no better place to enjoy a ni
+ ght of basketball than with fellow members!\n\nReservations are recommende
+ d as seating is first come first serve.
+URL:https://members.thequinhouse.com/events/214781
+CATEGORIES:Sports & Games
 END:VEVENT
 BEGIN:VEVENT
 UID:quin-event-213345@thequinhouse.com
@@ -705,22 +724,22 @@ DTSTART;TZID=America/New_York:20261219T093000
 DTEND;TZID=America/New_York:20261219T103000
 SUMMARY:Kid's Clubhouse: Festive Family Day | Session I
 LOCATION:Bondo
-DESCRIPTION:Category: Holiday\nPrice: Free\nAvailability: 1 spot left\nStat
- us: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/2133
- 45\n\nCelebrate the sweetness of the holiday season at The ’Quin with ou
- r annual Festive Family Day! Gather in Bondo for gingerbread house decorat
- ing and ornament painting\, led by Wendy Rouillard of Barnaby’s Books & 
- Toys.\n\nLittle ones can let their imaginations - and the icing - run wild
-  as they create festive keepsakes and candy-covered houses. A hot cocoa ba
- r and cookies will add to the holiday cheer\, making for a day of sweet tr
- eats\, creativity and time together.\n\n*This event is complimentary and r
- eserved for members\, plus their children aged 6+. Children may remain in 
- the 'House\, attended by a parent until 4:00PM. Please ensure you select t
- he correct number of children's tickets when registering\, so we may accou
- nt for supplies. Adults do not require registration. If you have a larger 
- family (3+ kids) please email happening@thequin.com should you need an a
- dditional seat. We kindly ask that all cancellations be made at least 24 
- hours prior to the start of the event.
+DESCRIPTION:Category: Holiday\nPrice: Free\nStatus: Waitlist Only\nEvent UR
+ L: https://members.thequinhouse.com/events/213345\n\nCelebrate the sweetne
+ ss of the holiday season at The ’Quin with our annual Festive Family Day
+ ! Gather in Bondo for gingerbread house decorating and ornament painting\,
+  led by Wendy Rouillard of Barnaby’s Books & Toys.\n\nLittle ones can le
+ t their imaginations - and the icing - run wild as they create festive kee
+ psakes and candy-covered houses. A hot cocoa bar and cookies will add to t
+ he holiday cheer\, making for a day of sweet treats\, creativity and time 
+ together.\n\n*This event is complimentary and reserved for members\, plus 
+ their children aged 6+. Children may remain in the 'House\, attended by a 
+ parent until 4:00PM. Please ensure you select the correct number of childr
+ en's tickets when registering\, so we may account for supplies. Adults do 
+ not require registration. If you have a larger family (3+ kids) please ema
+ il happening@thequin.com should you need an additional seat. We kindly 
+ ask that all cancellations be made at least 24 hours prior to the start of
+  the event.
 URL:https://members.thequinhouse.com/events/213345
 CATEGORIES:Holiday
 END:VEVENT
@@ -806,6 +825,7 @@ DTSTAMP:20261225T143000Z
 DTSTART;TZID=America/New_York:20261225T143000
 DTEND;TZID=America/New_York:20261225T170000
 SUMMARY:'Quin Suite: Celtics vs. Heat - Christmas Day Game
+LOCATION:Offsite: TD Garden
 DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nStatus: so
  ldOut\nEvent URL: https://members.thequinhouse.com/events/207112\n\nMake i
  t a green Christmas from The ’Quin Suite (#524) at TD Garden as the Celt
@@ -824,6 +844,27 @@ URL:https://members.thequinhouse.com/events/207112
 CATEGORIES:Sports & Games
 END:VEVENT
 BEGIN:VEVENT
+UID:quin-event-214782@thequinhouse.com
+DTSTAMP:20261226T190000Z
+DTSTART;TZID=America/New_York:20261226T190000
+DTEND;TZID=America/New_York:20261226T210000
+SUMMARY:Watch Party: Bruins vs Islanders 
+LOCATION:The Pub
+DESCRIPTION:Category: Sports & Games\nPrice: Free / Included\nStatus: Avail
+ able\nEvent URL: https://members.thequinhouse.com/events/214782\n\nGrab a 
+ seat in The Pub and get ready for an exciting night of hockey as the Bruin
+ s take on the New York Islanders! Catch every moment of the action with al
+ l screens tuned in to live game coverage and the best seats in town waitin
+ g for members. Gather your fellow fans\, show your Black and Gold pride\, 
+ and enjoy an evening filled with great hockey\, food\, and team spirit. Pa
+ ir the game with some of your favorite Pub menu items and a cold beer fres
+ h from the tap as you cheer the Bruins on to victory. There's no better pl
+ ace to enjoy a night of hockey than surrounded by fellow members!\n\nReser
+ vations are recommended as seating is first come first serve.
+URL:https://members.thequinhouse.com/events/214782
+CATEGORIES:Sports & Games
+END:VEVENT
+BEGIN:VEVENT
 UID:quin-event-207113@thequinhouse.com
 DTSTAMP:20270111T193000Z
 DTSTART;TZID=America/New_York:20270111T193000
@@ -831,19 +872,19 @@ DTEND;TZID=America/New_York:20270111T220000
 SUMMARY:'Quin Suite: Celtics vs. Rockets
 LOCATION:Offsite - TD Garden
 DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nAvailabili
- ty: 2 spots left\nStatus: Available\nEvent URL: https://members.thequinhou
- se.com/events/207113\n\nBring your Celtics pride to The ’Quin Suite (#52
- 4) at TD Garden as the Green take on the Houston Rockets in regular-season
-  action. Gather with fellow members to cheer on the Celtics\, from the ope
- ning tip to the final buzzer.\n\nAll suite ticket options include incredib
- le views of the parquet\, light gameday bites\, and an assortment of refre
- shments\, including wine\, beer\, and seltzer. Let’s go\, Celtics!\n\n*A
-  pair of 'Quin suite seats is available for $995 total ($497.50 per ticket
- ). Individual suite tickets are available for bar stool / standing access 
- only\, offered at a reduced price of $475 per ticket. Suite tickets are no
- n-refundable and are non-transferable. Members may purchase tickets for up
-  to 3 guests and are required to accompany them at all times. The suite is
-  limited to those ages 16+ as a courtesy to fellow members.
+ ty: 1 spot left\nStatus: Available\nEvent URL: https://members.thequinhous
+ e.com/events/207113\n\nBring your Celtics pride to The ’Quin Suite (#524
+ ) at TD Garden as the Green take on the Houston Rockets in regular-season 
+ action. Gather with fellow members to cheer on the Celtics\, from the open
+ ing tip to the final buzzer.\n\nAll suite ticket options include incredibl
+ e views of the parquet\, light gameday bites\, and an assortment of refres
+ hments\, including wine\, beer\, and seltzer. Let’s go\, Celtics!\n\n*A 
+ pair of 'Quin suite seats is available for $995 total ($497.50 per ticket)
+ . Individual suite tickets are available for bar stool / standing access o
+ nly\, offered at a reduced price of $475 per ticket. Suite tickets are non
+ -refundable and are non-transferable. Members may purchase tickets for up 
+ to 3 guests and are required to accompany them at all times. The suite is 
+ limited to those ages 16+ as a courtesy to fellow members.
 URL:https://members.thequinhouse.com/events/207113
 CATEGORIES:Sports & Games
 END:VEVENT
@@ -906,7 +947,7 @@ DTEND;TZID=America/New_York:20270129T220000
 SUMMARY:'Quin Suite: Celtics vs. Suns
 LOCATION:Offsite - TD Garden
 DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nAvailabili
- ty: 4 spots left\nStatus: Available\nEvent URL: https://members.thequinhou
+ ty: 3 spots left\nStatus: Available\nEvent URL: https://members.thequinhou
  se.com/events/207116\n\nCheer on the Celtics from The ’Quin Suite (#524)
   at TD Garden as they take on the Phoenix Suns in regular-season action. G
  ather with fellow members for an evening as Boston brings the heat to Phoe
@@ -931,33 +972,242 @@ DTEND;VALUE=DATE:20270213
 SUMMARY:'Venture: Kitzbühel
 LOCATION:Offsite: Kitzbühel\, Austria
 DESCRIPTION:Category: ‘Venture - Travel\nPrice: $5850.00 per person\nAvai
- lability: 3 spots left\nStatus: Available\nTime: 3 PM – 12 PM\nEvent URL
- : https://members.thequinhouse.com/events/211881\n\nAN ALPINE ADVENTURE\n\
- nSnow-covered peaks\, storybook streets and the warmth of Austrian hospita
- lity await in Kitzbühel. Join 'Quin House Managing Director\, Matthias Ki
- ehm\, and fellow members for five nights at Hotel Kitzhof Mountain Design 
- Resort\, pairing days on the mountain with leisurely meals\, spirited apr�
- �s-ski and thoughtfully curated alpine experiences.\n\nBeyond the slopes\,
-  look forward to discovering this celebrated Austrian town together—a di
- stinctive part of every ’Quin ’Venture. Whether you spend your days sk
- iing or exploring at a gentler pace\, there will be plenty to share when w
- e gather each evening.\n\nIncluded in the price are five nights' accommoda
- tions at Hotel Kitzhof Mountain Design Resort and ski passes for five days
- . The package also includes all scheduled dining experiences and curated a
- ctivities\, luxury motorcoach transportation\, and all applicable taxes an
- d gratuities. International airfare\, travel insurance\, and personal expe
- nses are not included. Max capacity is 40 people. Schedule variations note
- d in the itinerary are possible as we finalize the group size.\n\nSingle O
- ccupancy: $5\,850\n\nDouble Occupancy: $9\,550\n\nDouble Occupancy Suite: 
- $11\,950\n\n*Reservations are non-refundable and non-transferable in order
-  to guarantee accommodations during the high season. Payment is due in ful
- l at the time of booking. \n\nTo ensure the best possible experience for a
- ll attendees\, we kindly ask that members inform us in advance of any phys
- ical limitations\, mobility considerations\, or accessibility needs we sho
- uld be aware of. All members will also be asked to sign The 'Quin's standa
- rd liability agreement in advance of travel and minimum interest must be m
- et to ensure the trip will proceed as planned.
+ lability: 1 spot left\nStatus: Available\nTime: 3 PM – 12 PM\nEvent URL:
+  https://members.thequinhouse.com/events/211881\n\nAN ALPINE ADVENTURE\n\n
+ Snow-covered peaks\, storybook streets and the warmth of Austrian hospital
+ ity await in Kitzbühel. Join 'Quin House Managing Director\, Matthias Kie
+ hm\, and fellow members for five nights at Hotel Kitzhof Mountain Design R
+ esort\, pairing days on the mountain with leisurely meals\, spirited aprè
+ s-ski and thoughtfully curated alpine experiences.\n\nBeyond the slopes\, 
+ look forward to discovering this celebrated Austrian town together—a dis
+ tinctive part of every ’Quin ’Venture. Whether you spend your days ski
+ ing or exploring at a gentler pace\, there will be plenty to share when we
+  gather each evening.\n\nIncluded in the price are five nights' accommodat
+ ions at Hotel Kitzhof Mountain Design Resort and ski passes for five days.
+  The package also includes all scheduled dining experiences and curated ac
+ tivities\, luxury motorcoach transportation\, and all applicable taxes and
+  gratuities. International airfare\, travel insurance\, and personal expen
+ ses are not included. Max capacity is 40 people. Schedule variations noted
+  in the itinerary are possible as we finalize the group size.\n\nSingle Oc
+ cupancy: $5\,850\n\nDouble Occupancy: $9\,550\n\nDouble Occupancy Suite: $
+ 11\,950\n\n*Reservations are non-refundable and non-transferable in order 
+ to guarantee accommodations during the high season. Payment is due in full
+  at the time of booking. \n\nTo ensure the best possible experience for al
+ l attendees\, we kindly ask that members inform us in advance of any physi
+ cal limitations\, mobility considerations\, or accessibility needs we shou
+ ld be aware of. All members will also be asked to sign The 'Quin's standar
+ d liability agreement in advance of travel and minimum interest must be me
+ t to ensure the trip will proceed as planned.
 URL:https://members.thequinhouse.com/events/211881
 CATEGORIES:‘Venture - Travel
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-207117@thequinhouse.com
+DTSTAMP:20270210T193000Z
+DTSTART;TZID=America/New_York:20270210T193000
+DTEND;TZID=America/New_York:20270210T220000
+SUMMARY:'Quin Suite: Celtics vs. Warriors
+LOCATION:Offsite - TD Garden
+DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nAvailabili
+ ty: 4 spots left\nStatus: Available\nEvent URL: https://members.thequinhou
+ se.com/events/207117\n\nBring your Celtic’s pride as Steph Curry and the
+  Golden State Warriors come to town! Join fellow members in The ’Quin Su
+ ite (#524) at TD Garden to cheer on the Celtics as they take on the Warrio
+ rs in an exciting matchup featuring one of the league’s best shooters. E
+ njoy all the action from the comfort of your private suite!\n\nFrom the op
+ ening tip to the final buzzer\, enjoy incredible views of the action\, lig
+ ht game day bites\, and an assortment of refreshments\, including wine\, b
+ eer\, and seltzer. Wear your green and settle in for a night at the Garden
+ .\n\n*A pair of 'Quin suite seats is available for $995 total ($497.50 per
+  ticket). Individual suite tickets are available for bar stool / standing 
+ access only\, offered at a reduced price of $475 per ticket. Suite tickets
+  are non-refundable and are non-transferable. Members may purchase tickets
+  for up to 3 guests and are required to accompany them at all times. The s
+ uite is limited to those ages 16+ as a courtesy to fellow members..
+URL:https://members.thequinhouse.com/events/207117
+CATEGORIES:Sports & Games
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-207118@thequinhouse.com
+DTSTAMP:20270214T130000Z
+DTSTART;TZID=America/New_York:20270214T130000
+DTEND;TZID=America/New_York:20270214T153000
+SUMMARY:'Quin Suite: Celtics vs. Raptors
+LOCATION:Offsite - TD Garden
+DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nAvailabili
+ ty: 5 spots left\nStatus: Available\nEvent URL: https://members.thequinhou
+ se.com/events/207118\n\nBring your Celtics pride as the Toronto Raptors co
+ me to town! Join fellow members in The ’Quin Suite (#524) at TD Garden t
+ o cheer on the Celtics as they take on the Raptors in an exciting Eastern 
+ Conference matchup. Enjoy all the action from the comfort of your private 
+ suite!\n\nFrom the opening tip to the final buzzer\, enjoy incredible view
+ s of the action\, light gameday bites\, and an assortment of refreshments\
+ , including wine\, beer\, and seltzer. Wear your green and settle in for a
+  night at the Garden.\n\n*A pair of 'Quin suite seats is available for $99
+ 5 total ($497.50 per ticket). Individual suite tickets are available for b
+ ar stool / standing access only\, offered at a reduced price of $475 per t
+ icket. Suite tickets are non-refundable and are non-transferable. Members 
+ may purchase tickets for up to 3 guests and are required to accompany them
+  at all times. The suite is limited to those ages 16+ as a courtesy to fel
+ low members.
+URL:https://members.thequinhouse.com/events/207118
+CATEGORIES:Sports & Games
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-207119@thequinhouse.com
+DTSTAMP:20270226T193000Z
+DTSTART;TZID=America/New_York:20270226T193000
+DTEND;TZID=America/New_York:20270226T223000
+SUMMARY:'Quin Suite: Celtics vs. Cavaliers
+LOCATION:Offsite - TD Garden
+DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nAvailabili
+ ty: 5 spots left\nStatus: Available\nEvent URL: https://members.thequinhou
+ se.com/events/207119\n\nBring your Celtics pride as the Cleveland Cavalier
+ s come to town! Join fellow members in The ’Quin Suite (#524) at TD Gard
+ en to cheer on the Celtics as they face the Cavaliers in an exciting Easte
+ rn Conference showdown. Enjoy all the action from the comfort of your priv
+ ate suite!\n\nFrom the opening tip to the final buzzer\, enjoy incredible 
+ views of the action\, light gameday bites\, and an assortment of refreshme
+ nts\, including wine\, beer\, and seltzer. Wear your green and settle in f
+ or a night at the Garden.\n\n*A pair of 'Quin suite seats is available for
+  $995 total ($497.50 per ticket). Individual suite tickets are available f
+ or bar stool / standing access only\, offered at a reduced price of $475 p
+ er ticket. Suite tickets are non-refundable and are non-transferable. Memb
+ ers may purchase tickets for up to 3 guests and are required to accompany 
+ them at all times. The suite is limited to those ages 16+ as a courtesy to
+  fellow members.
+URL:https://members.thequinhouse.com/events/207119
+CATEGORIES:Sports & Games
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-207120@thequinhouse.com
+DTSTAMP:20270312T193000Z
+DTSTART;TZID=America/New_York:20270312T193000
+DTEND;TZID=America/New_York:20270312T223000
+SUMMARY:'Quin Suite: Celtics vs. Thunder
+LOCATION:Offsite - TD Garden
+DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nAvailabili
+ ty: 4 spots left\nStatus: Available\nEvent URL: https://members.thequinhou
+ se.com/events/207120\n\nBring your Celtics pride as the Oklahoma City Thun
+ der come to town! Join fellow members in The ’Quin Suite (#524) at TD Ga
+ rden to cheer on the Celtics as they face the Thunder in an exciting match
+ up featuring Shai Gilgeous-Alexander. Enjoy all the action from the comfor
+ t of your private suite!\n\nFrom the opening tip to the final buzzer\, enj
+ oy incredible views of the action\, light gameday bites\, and an assortmen
+ t of refreshments\, including wine\, beer\, and seltzer. Wear your green a
+ nd settle in for a night at the Garden.\n\n*A pair of 'Quin suite seats is
+  available for $995 total ($497.50 per ticket). Individual suite tickets a
+ re available for bar stool / standing access only\, offered at a reduced p
+ rice of $475 per ticket. Suite tickets are non-refundable and are non-tran
+ sferable. Members may purchase tickets for up to 3 guests and are required
+  to accompany them at all times. The suite is limited to those ages 16+ as
+  a courtesy to fellow members.
+URL:https://members.thequinhouse.com/events/207120
+CATEGORIES:Sports & Games
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-207121@thequinhouse.com
+DTSTAMP:20270316T193000Z
+DTSTART;TZID=America/New_York:20270316T193000
+DTEND;TZID=America/New_York:20270316T223000
+SUMMARY:'Quin Suite: Celtics vs. Kings
+LOCATION:Offsite - TD Garden
+DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nAvailabili
+ ty: 5 spots left\nStatus: Available\nEvent URL: https://members.thequinhou
+ se.com/events/207121\n\nBring your Celtics pride as the Sacramento Kings c
+ ome to town! Join fellow members in The ’Quin Suite (#524) at TD Garden 
+ to cheer on the Celtics as they take on the Kings in an exciting cross-con
+ ference matchup. Enjoy all the action from the comfort of your private sui
+ te!\n\nFrom the opening tip to the final buzzer\, enjoy incredible views o
+ f the action\, light game day bites\, and an assortment of refreshments\, 
+ including wine\, beer\, and seltzer. Wear your green and settle in for a n
+ ight at the Garden.\n\n*A pair of 'Quin suite seats is available for $995 
+ total ($497.50 per ticket). Individual suite tickets are available for bar
+  stool / standing access only\, offered at a reduced price of $475 per tic
+ ket. Suite tickets are non-refundable and are non-transferable. Members ma
+ y purchase tickets for up to 3 guests and are required to accompany them a
+ t all times. The suite is limited to those ages 16+ as a courtesy to fello
+ w members.
+URL:https://members.thequinhouse.com/events/207121
+CATEGORIES:Sports & Games
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-207122@thequinhouse.com
+DTSTAMP:20270321T150000Z
+DTSTART;TZID=America/New_York:20270321T150000
+DTEND;TZID=America/New_York:20270321T173000
+SUMMARY:'Quin Suite: Celtics vs. Pelicans
+LOCATION:Offsite - TD Garden
+DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nAvailabili
+ ty: 5 spots left\nStatus: Available\nEvent URL: https://members.thequinhou
+ se.com/events/207122\n\nBring your Celtics pride as Zion Williamson and th
+ e New Orleans Pelicans come to town! Join fellow members in The ’Quin Su
+ ite (#524) at TD Garden to cheer on the Celtics as they take on the Pelica
+ ns in an exciting cross-conference matchup. Enjoy all the action from the 
+ comfort of your private suite!\n\nFrom the opening tip to the final buzzer
+ \, enjoy incredible views of the action\, light gameday bites\, and an ass
+ ortment of refreshments\, including wine\, beer\, and seltzer. Wear your g
+ reen and settle in for a night at the Garden.\n\n*A pair of 'Quin suite se
+ ats is available for $995 total ($497.50 per ticket). Individual suite tic
+ kets are available for bar stool / standing access only\, offered at a red
+ uced price of $475 per ticket. Suite tickets are non-refundable and are no
+ n-transferable. Members may purchase tickets for up to 3 guests and are re
+ quired to accompany them at all times. The suite is limited to those ages 
+ 16+ as a courtesy to fellow members.
+URL:https://members.thequinhouse.com/events/207122
+CATEGORIES:Sports & Games
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-207123@thequinhouse.com
+DTSTAMP:20270324T193000Z
+DTSTART;TZID=America/New_York:20270324T193000
+DTEND;TZID=America/New_York:20270324T220000
+SUMMARY:'Quin Suite: Celtics vs. Spurs
+LOCATION:Offsite - TD Garden
+DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nAvailabili
+ ty: 5 spots left\nStatus: Available\nEvent URL: https://members.thequinhou
+ se.com/events/207123\n\nBring your Celtics pride as Victor Wembanyama and 
+ the San Antonio Spurs come to town! Join fellow members in The ’Quin Sui
+ te (#524) at TD Garden to cheer on the Celtics as they take on the Spurs i
+ n an exciting cross-conference matchup featuring one of the NBA’s most e
+ xciting young talents. Enjoy all the action from the comfort of your priva
+ te suite!\n\nFrom the opening tip to the final buzzer\, enjoy incredible v
+ iews of the action\, light game day bites\, and an assortment of refreshme
+ nts\, including wine\, beer\, and seltzer. Wear your green and settle in f
+ or a night at the Garden.\n\n*A pair of 'Quin suite seats is available for
+  $995 total ($497.50 per ticket). Individual suite tickets are available f
+ or bar stool / standing access only\, offered at a reduced price of $475 p
+ er ticket. Suite tickets are non-refundable and are non-transferable. Memb
+ ers may purchase tickets for up to 3 guests and are required to accompany 
+ them at all times. The suite is limited to those ages 16+ as a courtesy to
+  fellow members.
+URL:https://members.thequinhouse.com/events/207123
+CATEGORIES:Sports & Games
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-207124@thequinhouse.com
+DTSTAMP:20270411T180000Z
+DTSTART;TZID=America/New_York:20270411T180000
+DTEND;TZID=America/New_York:20270411T203000
+SUMMARY:'Quin Suite: Celtics vs. Bucks
+LOCATION:Offsite - TD Garden
+DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nAvailabili
+ ty: 4 spots left\nStatus: Available\nEvent URL: https://members.thequinhou
+ se.com/events/207124\n\nBring your Celtics pride as the Milwaukee Bucks co
+ me to town! Join fellow members in The ’Quin Suite (#524) at TD Garden t
+ o cheer on the Celtics as they take on the Bucks in an exciting Eastern Co
+ nference matchup. Enjoy all the action from the comfort of your private su
+ ite!\n\nFrom the opening tip to the final buzzer\, enjoy incredible views 
+ of the action\, light gameday bites\, and an assortment of refreshments\, 
+ including wine\, beer\, and seltzer. Wear your green and settle in for a n
+ ight at the Garden.\n\n*A pair of 'Quin suite seats is available for $995 
+ total ($497.50 per ticket). Individual suite tickets are available for bar
+  stool / standing access only\, offered at a reduced price of $475 per tic
+ ket. Suite tickets are non-refundable and are non-transferable. Members ma
+ y purchase tickets for up to 3 guests and are required to accompany them a
+ t all times. The suite is limited to those ages 16+ as a courtesy to fello
+ w members.
+URL:https://members.thequinhouse.com/events/207124
+CATEGORIES:Sports & Games
 END:VEVENT
 END:VCALENDAR
