@@ -21,6 +21,12 @@ function decodeStoredToken(raw) {
     const parsed = JSON.parse(trimmed);
     inner = parsed['\u0000'];
     if (!inner) {
+      // Copying the envelope out of DevTools drops the invisible NUL key,
+      // leaving {"":"cu__..."}. Fall back to the one string value it holds.
+      const strings = Object.values(parsed).filter((v) => typeof v === 'string' && v);
+      if (strings.length === 1) inner = strings[0];
+    }
+    if (!inner) {
       throw new Error("Stored token JSON is missing the expected '\\u0000' key");
     }
   } else {
@@ -55,6 +61,31 @@ async function persistRefreshToken(newRefreshToken) {
     console.log('  GITHUB_REPOSITORY not set — cannot persist refresh token.');
     return { patExpiresAt: null };
   }
+  // The rotated token exists only in this process's memory, so a transient
+  // GitHub error here loses it for good (2026-11-25: one HTTP 500 broke every
+  // run for 9 days). Retry server errors, rate limits and network failures.
+  const delaysMs = [5000, 15000, 30000];
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return await putRefreshTokenSecret(pat, repo, newRefreshToken);
+    } catch (e) {
+      const status = e.status || 0;
+      const retryable = status === 0 || status === 429 || status >= 500;
+      if (!retryable || attempt > delaysMs.length) throw e;
+      const waitMs = delaysMs[attempt - 1];
+      console.log(`  Saving the secret failed (${e.message.substring(0, 120)}); retry ${attempt}/${delaysMs.length} in ${waitMs / 1000}s...`);
+      await new Promise((r) => setTimeout(r, waitMs));
+    }
+  }
+}
+
+function httpError(message, status) {
+  const err = new Error(message);
+  err.status = status;
+  return err;
+}
+
+async function putRefreshTokenSecret(pat, repo, newRefreshToken) {
   const { default: fetch } = await import('node-fetch');
   const sodium = require('libsodium-wrappers');
   await sodium.ready;
@@ -71,7 +102,7 @@ async function persistRefreshToken(newRefreshToken) {
   );
   if (!keyRes.ok) {
     const body = await keyRes.text();
-    throw new Error(`Fetch public key failed: HTTP ${keyRes.status} — ${body.substring(0, 300)}`);
+    throw httpError(`Fetch public key failed: HTTP ${keyRes.status} — ${body.substring(0, 300)}`, keyRes.status);
   }
   const { key, key_id } = await keyRes.json();
 
@@ -95,7 +126,7 @@ async function persistRefreshToken(newRefreshToken) {
   );
   if (!putRes.ok) {
     const body = await putRes.text();
-    throw new Error(`Update secret failed: HTTP ${putRes.status} — ${body.substring(0, 300)}`);
+    throw httpError(`Update secret failed: HTTP ${putRes.status} — ${body.substring(0, 300)}`, putRes.status);
   }
   console.log('  QUIN_REFRESH_TOKEN secret updated for next run.');
   return { patExpiresAt: putRes.headers.get('github-authentication-token-expiration') };

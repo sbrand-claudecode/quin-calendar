@@ -311,7 +311,9 @@ async function ensureToken(ctx, maxAgeMs) {
   if (persistError) {
     console.log('WARNING: rotated refresh token was NOT persisted.');
     const msg = `The rotated Quin refresh token could NOT be saved (${persistError}). ` +
-      "This run can continue, but the next calendar/enrollment run will fail until QUIN_REFRESH_TOKEN is re-seeded from Safari's localStorage 'pv.refresh'.";
+      'This run can continue, but the next calendar/enrollment run will fail until QUIN_REFRESH_TOKEN is re-seeded: ' +
+      "sign in at members.thequinhouse.com, run copy(JSON.parse(localStorage.getItem('pv.refresh'))['\\u0000']) in DevTools, " +
+      'and paste the result into the QUIN_REFRESH_TOKEN repo secret.';
     ctx.alerts.push(msg);
     await ntfy('Quin token NOT saved', msg, { priority: 5, tags: ['rotating_light'] });
   }

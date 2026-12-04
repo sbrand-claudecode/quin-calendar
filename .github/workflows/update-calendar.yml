@@ -61,6 +61,9 @@ jobs:
           QUIN_PASSWORD: ${{ secrets.QUIN_PASSWORD }}
           QUIN_REFRESH_TOKEN: ${{ secrets.QUIN_REFRESH_TOKEN }}
           REPO_SECRETS_PAT: ${{ secrets.REPO_SECRETS_PAT }}
+          # For the "token not saved" / "scraper failed" alert emails.
+          GMAIL_USER: ${{ secrets.QUIN_EMAIL }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           OUT_DIR: ./public
         run: node scrape.js
 
@@ -128,3 +131,13 @@ jobs:
           publish_dir: ./public
           # Keep index.html between runs
           keep_files: true
+
+      # scrape.js writes token_alert.txt (and emails you) when the rotated Quin
+      # token could not be saved. The calendar above still deployed with this
+      # run's token, but the next run will fail, so mark this one red.
+      - name: Fail if the Quin token was not saved
+        run: |
+          if [ -f token_alert.txt ]; then
+            echo "::error::Rotated Quin refresh token was NOT saved: $(cat token_alert.txt). Re-seed QUIN_REFRESH_TOKEN."
+            exit 1
+          fi

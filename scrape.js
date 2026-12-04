@@ -24,9 +24,42 @@ const EMAIL = process.env.QUIN_EMAIL;
 const PASSWORD = process.env.QUIN_PASSWORD;
 const OUT_DIR = process.env.OUT_DIR || path.join(__dirname, 'public');
 
+const RUN_URL = process.env.GITHUB_RUN_ID
+  ? `${process.env.GITHUB_SERVER_URL}/${process.env.GITHUB_REPOSITORY}/actions/runs/${process.env.GITHUB_RUN_ID}`
+  : '';
+const RESEED_STEPS = [
+  'To re-seed:',
+  '1. Sign in at members.thequinhouse.com in Chrome.',
+  "2. In DevTools > Console run:  copy(JSON.parse(localStorage.getItem('pv.refresh'))['\\u0000'])",
+  '3. Close the tab (do not sign out).',
+  '4. GitHub > quin-calendar > Settings > Secrets and variables > Actions > QUIN_REFRESH_TOKEN > Update, and paste.',
+  '5. Actions > Update Quin House Calendar > Run workflow, and check for "QUIN_REFRESH_TOKEN secret updated".',
+].join('\n');
+
 if (!EMAIL || !PASSWORD) {
   console.error('Missing QUIN_EMAIL or QUIN_PASSWORD environment variables');
   process.exit(1);
+}
+
+// Email the user directly (same Gmail app password as the spots-opened mail).
+// Never throws: an alert failure must not mask the original problem.
+async function emailAlert(subject, text) {
+  const user = (process.env.GMAIL_USER || '').trim();
+  const pass = (process.env.GMAIL_APP_PASSWORD || '').replace(/\s+/g, '');
+  if (!user || !pass) {
+    console.log('Gmail credentials not set — alert email skipped.');
+    return;
+  }
+  try {
+    const nodemailer = require('nodemailer');
+    const transport = nodemailer.createTransport({
+      host: 'smtp.gmail.com', port: 465, secure: true, auth: { user, pass },
+    });
+    await transport.sendMail({ from: `Quin Calendar Monitor <${user}>`, to: user, subject, text });
+    console.log('Alert email sent.');
+  } catch (e) {
+    console.log(`Alert email failed: ${e.code || e.name}`);
+  }
 }
 
 // ── Helpers ──────────────────────────────────────────────────────────────────
@@ -478,8 +511,16 @@ async function main() {
         await persistRefreshToken(newRefreshToken);
       } catch (e) {
         console.warn(`  WARNING: failed to persist rotated refresh token: ${e.message}`);
-        console.warn('  This run will succeed, but the NEXT run will fail unless you');
-        console.warn('  manually update QUIN_REFRESH_TOKEN from your browser.');
+        console.warn('  This run will finish the calendar, but the NEXT run (and enrollment)');
+        console.warn('  will fail until QUIN_REFRESH_TOKEN is re-seeded from your browser.');
+        // The workflow fails the run at the end when this file exists, so the
+        // calendar still deploys but the run shows red.
+        fs.writeFileSync('token_alert.txt', e.message + '\n', 'utf8');
+        await emailAlert(
+          '[quin-calendar] Quin token NOT saved — re-seed QUIN_REFRESH_TOKEN',
+          `The calendar run got a new Quin refresh token but could not save it to GitHub, even after retries:\n\n  ${e.message}\n\n` +
+          'The next calendar run and the next enrollment will fail until you re-seed it.\n\n' + RESEED_STEPS
+        );
       }
     }
     return writeOutputs(accessToken);
@@ -567,7 +608,19 @@ async function writeOutputs(token) {
   }
 }
 
-main().catch(err => {
+main().catch(async (err) => {
   console.error('Fatal error:', err);
+  const msg = String((err && err.message) || err);
+  const tokenProblem = /invalid_refresh_token|QUIN_REFRESH_TOKEN/.test(msg);
+  await emailAlert(
+    tokenProblem
+      ? '[quin-calendar] Quin token rejected — re-seed QUIN_REFRESH_TOKEN'
+      : '[quin-calendar] Calendar scraper failed',
+    `The Quin calendar scraper failed, so the calendar and spots-opened alerts are not updating:\n\n  ${msg.substring(0, 600)}\n\n` +
+    (tokenProblem
+      ? 'Enrollment uses the same token and will fail too.\n\n' + RESEED_STEPS
+      : 'If this repeats on the next run (every 6 hours), check the Actions log.') +
+    (RUN_URL ? `\n\nRun log: ${RUN_URL}` : '')
+  );
   process.exit(1);
 });
