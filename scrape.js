@@ -41,6 +41,32 @@ if (!EMAIL || !PASSWORD) {
   process.exit(1);
 }
 
+// Phone push via ntfy (same topic secret as the enrollment workflow). Token
+// alerts need this: Gmail files self-sent mail under Sent, not the Inbox, so
+// the 2026-12-05 "token rejected" email went unseen until Monday's enrollment
+// failed. Never throws.
+async function pushAlert(title, message) {
+  const topic = (process.env.NTFY_TOPIC || '').trim();
+  if (!topic) {
+    console.log('NTFY_TOPIC not set — push skipped.');
+    return;
+  }
+  try {
+    const res = await fetch('https://ntfy.sh/', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ topic, title, message: message.slice(0, 3900), priority: 5, tags: ['rotating_light'] }),
+      signal: AbortSignal.timeout(15000),
+    });
+    console.log(res.ok ? 'Alert push sent.' : `Alert push failed: HTTP ${res.status}`);
+  } catch (e) {
+    console.log(`Alert push failed: ${e.name}`);
+  }
+}
+
+const PUSH_RESEED_HINT = 'Calendar and Monday enrollment will fail until QUIN_REFRESH_TOKEN is re-seeded. ' +
+  'The steps are in the email under Gmail > Sent.';
+
 // Email the user directly (same Gmail app password as the spots-opened mail).
 // Never throws: an alert failure must not mask the original problem.
 async function emailAlert(subject, text) {
@@ -516,6 +542,7 @@ async function main() {
         // The workflow fails the run at the end when this file exists, so the
         // calendar still deploys but the run shows red.
         fs.writeFileSync('token_alert.txt', e.message + '\n', 'utf8');
+        await pushAlert('Quin token NOT saved — re-seed needed', PUSH_RESEED_HINT);
         await emailAlert(
           '[quin-calendar] Quin token NOT saved — re-seed QUIN_REFRESH_TOKEN',
           `The calendar run got a new Quin refresh token but could not save it to GitHub, even after retries:\n\n  ${e.message}\n\n` +
@@ -612,6 +639,7 @@ main().catch(async (err) => {
   console.error('Fatal error:', err);
   const msg = String((err && err.message) || err);
   const tokenProblem = /invalid_refresh_token|QUIN_REFRESH_TOKEN/.test(msg);
+  if (tokenProblem) await pushAlert('Quin token rejected — re-seed needed', PUSH_RESEED_HINT);
   await emailAlert(
     tokenProblem
       ? '[quin-calendar] Quin token rejected — re-seed QUIN_REFRESH_TOKEN'

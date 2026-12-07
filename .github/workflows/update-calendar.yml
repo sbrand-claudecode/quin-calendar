@@ -64,6 +64,8 @@ jobs:
           # For the "token not saved" / "scraper failed" alert emails.
           GMAIL_USER: ${{ secrets.QUIN_EMAIL }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          # Phone push for token alerts (self-sent email lands in Gmail > Sent).
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           OUT_DIR: ./public
         run: node scrape.js
 
