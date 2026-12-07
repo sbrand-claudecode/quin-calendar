@@ -24,6 +24,33 @@ RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:quin-event-169181@thequinhouse.com
+DTSTAMP:20261215T130000Z
+DTSTART;TZID=America/New_York:20261215T130000
+DTEND;TZID=America/New_York:20261215T150000
+SUMMARY: 90 Minutes of Innovation: The Future at the Nanoscale
+LOCATION:The Pub
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 87 spots lef
+ t\nStatus: You are Confirmed\nEvent URL: https://members.thequinhouse.com/
+ events/169181\n\n1:00PM Program\, 2:30PM Networking\nWhat if the next big 
+ breakthrough is a billionth of a meter (10⁻⁹ meters) in the making?\
+ n\nIn the next edition of 90 Minutes of Innovation\, meet Vlad Bulović\, 
+ the MIT professor and founding director of MIT.nano whose work on quantum 
+ dots helped give today’s flat-screen TVs their vivid color. With more th
+ an 100 U.S. patents\, Vlad has spent his career turning discoveries at the
+  nanoscale into technologies we use every day.\n\nModerated by John Werner
+ \, venture capitalist\, active member of the MIT community and Forbes AI c
+ olumnist\, the conversation will look at what’s next. Could tomorrow’s
+  windows double to generate electricity? What happens when AI\, robotics\,
+  advanced materials\, and nanotechnology converge? And what might we buil
+ d when we can engineer matter one molecule at a time?\n\n*This event is co
+ mplimentary and reserved for members only. Complimentary light bites and r
+ efreshments will be served.  We kindly ask that all cancellations be mad
+ e at least 24 hours prior to the start of the event.
+URL:https://members.thequinhouse.com/events/169181
+CATEGORIES:‘Quin Chat
+END:VEVENT
+BEGIN:VEVENT
 UID:quin-event-214288@thequinhouse.com
 DTSTAMP:20261216T183000Z
 DTSTART;TZID=America/New_York:20261216T183000
