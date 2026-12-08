@@ -89,61 +89,6 @@ URL:https://members.thequinhouse.com/events/200238
 CATEGORIES:‘Venture - Travel
 END:VEVENT
 BEGIN:VEVENT
-UID:quin-event-211944@thequinhouse.com
-DTSTAMP:20261207T170000Z
-DTSTART;TZID=America/New_York:20261207T170000
-DTEND;TZID=America/New_York:20261207T183000
-SUMMARY:Author Talk: "Unspeakable" with Christina Wing
-LOCATION:Scottie's
-DESCRIPTION:Category: The Arts\nPrice: Free\nStatus: Waitlist Only\nEvent U
- RL: https://members.thequinhouse.com/events/211944\n\n5:00PM Reception\, 5
- :30PM Discussion\n\nSome of the most important conversations are the ones 
- we hesitate to have. Join Harvard Business School faculty member\, Wingspa
- n Legacy Partners founder\, and author Christina Wing for a thoughtful con
- versation with The ’Quin House Co-Founder Sandy Edgerley\, exploring Wi
- ng’s latest book\, Unspeakable: The Taboo Topics We Avoid and How to Tal
- k About Them. From money and succession to failure\, retirement\, and fam
- ily dynamics\, Wing examines why certain subjects feel off-limits\, and ho
- w avoiding them can quietly undermine trust\, relationships\, and the deci
- sions that shape our lives.\n\nDrawing on decades of experience across cla
- ssrooms\, boardrooms\, and family enterprises\, Wing will share stories an
- d practical tools for approaching sensitive conversations with clarity\, c
- ompassion\, and respect. In dialogue with Sandy Edgerley\, she will explor
- e what becomes possible when we move beyond small talk\, offering members 
- fresh perspectives on navigating difficult discussions and building strong
- er\, more honest connections at work and at home.\n\n*This event is compli
- mentary and reserved for members only. Complimentary light bites and refre
- shments will be served. Cancellations made within 24 hours of the event\, 
- or failure to attend\, will result in a $25 charge.
-URL:https://members.thequinhouse.com/events/211944
-CATEGORIES:The Arts
-END:VEVENT
-BEGIN:VEVENT
-UID:quin-event-176004@thequinhouse.com
-DTSTAMP:20261207T183000Z
-DTSTART;TZID=America/New_York:20261207T183000
-DTEND;TZID=America/New_York:20261207T210000
-SUMMARY:Serendipity Dinner 
-LOCATION:The Muse
-DESCRIPTION:Category: Member Mixer\, Food & Beverage\nPrice: $100.00 per pe
- rson\nAvailability: 7 spots left\nStatus: Waitlist Only\nEvent URL: https:
- //members.thequinhouse.com/events/176004\n\nJoin The ’Quin House Directo
- r of Membership\, Lisa Flores\, for an intimate evening centered around th
- oughtful conversation\, new connections\, and exceptional dining. Over a b
- eautifully curated three-course dinner with expertly paired wines\, member
- s will be invited to engage in guided conversation designed to spark meani
- ngful exchanges and bring new perspectives to the table.\n\nSettle in\, sh
- are stories\, and get to know fellow members beyond the everyday\, all whi
- le enjoying an evening where great food\, engaging dialogue\, and good com
- pany come together.\n\n*Tickets are $100 per person\, plus tax\, and are r
- eserved for members only. Cancellations within 72 hours of the event\, or 
- failure to attend\, will be charged in full. Please inform us of any dieta
- ry needs or restrictions by emailing happenings@thequin.com at least 72 ho
- urs before dinner service.
-URL:https://members.thequinhouse.com/events/176004
-CATEGORIES:Member Mixer,Food & Beverage
-END:VEVENT
-BEGIN:VEVENT
 UID:quin-event-211949@thequinhouse.com
 DTSTAMP:20261208T170000Z
 DTSTART;TZID=America/New_York:20261208T170000
@@ -151,19 +96,19 @@ DTEND;TZID=America/New_York:20261208T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
 DESCRIPTION:Category: Member Mixer\, Survey - Membership Mingle\nPrice: Fre
- e\nAvailability: 14 spots left\nStatus: Available\nEvent URL: https://memb
- ers.thequinhouse.com/events/211949\n\nEase into the week in good company a
- t our weekly Member Mingle\, a relaxed gathering in The Living Room design
- ed to bring members together. Settle in\, enjoy a selection of charcuterie
- \, and strike up a conversation among familiar faces and new connections a
- like.\n\nWhether you are expanding your circle\, exchanging ideas\, or sim
- ply stopping by for a drink and lively conversation\, Member Mingle offers
-  the perfect opportunity to connect with the community\, enjoy a bite\, an
- d see where the evening takes you.\n\n*This event is complimentary and res
- erved for members only. Complimentary light bites will be served\, with be
- verages available for purchase throughout the evening. We kindly ask that 
- all cancellations be made at least 24 hours prior to the start of the even
- t.
+ e\nAvailability: 15 spots left\nStatus: Waitlist Only\nEvent URL: https://
+ members.thequinhouse.com/events/211949\n\nEase into the week in good compa
+ ny at our weekly Member Mingle\, a relaxed gathering in The Living Room de
+ signed to bring members together. Settle in\, enjoy a selection of charcut
+ erie\, and strike up a conversation among familiar faces and new connectio
+ ns alike.\n\nWhether you are expanding your circle\, exchanging ideas\, or
+  simply stopping by for a drink and lively conversation\, Member Mingle of
+ fers the perfect opportunity to connect with the community\, enjoy a bite\
+ , and see where the evening takes you.\n\n*This event is complimentary and
+  reserved for members only. Complimentary light bites will be served\, wit
+ h beverages available for purchase throughout the evening. We kindly ask t
+ hat all cancellations be made at least 24 hours prior to the start of the 
+ event.
 URL:https://members.thequinhouse.com/events/211949
 CATEGORIES:Member Mixer,Survey - Membership Mingle
 END:VEVENT
@@ -174,7 +119,7 @@ DTSTART;TZID=America/New_York:20261208T173000
 DTEND;TZID=America/New_York:20261208T190000
 SUMMARY:'Quin Chat & Screening: "MANGOK" 
 LOCATION:The Muse
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 12 spots lef
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 19 spots lef
  t\nStatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/even
  ts/211943\n\n5:30PM Reception\, 6:00PM Screening\, 6:25PM Discussion\n\nTw
  o days before World Human Rights Day\, join us for a moving ’Quin Chat w
@@ -207,7 +152,7 @@ DTEND;TZID=America/New_York:20261208T200000
 SUMMARY:Author's Circle Book Club: "All That Life Can Afford" with Emily Ev
  erett 
 LOCATION:Scottie's
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 11 spots left\nS
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 20 spots left\nS
  tatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/2
  13342\n\nBookmark the date for an engaging conversation with Emily Everett
  \, author of All That Life Can Afford\, a debut novel exploring ambition\,
@@ -253,7 +198,7 @@ DTSTART;TZID=America/New_York:20261210T110000
 DTEND;TZID=America/New_York:20261210T120000
 SUMMARY:Art Tour: How The 'Quin Collection Came Together
 LOCATION:Meet in The Lobby
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 4 spots left\nSt
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 5 spots left\nSt
  atus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/21
  1942\n\nKate Chertavian Fine Art's curation of the 'Quin sought to broaden
   the Algonquin Club's historic collection by introducing a talented group 
@@ -323,23 +268,24 @@ DTEND;TZID=America/New_York:20261212T140000
 SUMMARY:Serendipity Brunch: White Elephant Gift Exchange
 LOCATION:Lunasol
 DESCRIPTION:Category: Food & Beverage\, Member Mixer\nPrice: $65.00 per per
- son\nStatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/ev
- ents/210998\n\nMake your Saturday a little more serendipitous with a leisu
- rely brunch and a playful White Elephant gift exchange. Gather in Lunasol 
- for an afternoon centered around good food\, easy conversation\, and the o
- pportunity to connect with fellow members. Members are encouraged to bring
-  a wrapped gift valued at $25 or less to join in the fun\, with a few surp
- rises and friendly swaps adding to the occasion.\n\nSettle in over a seaso
- nal selection of chef-crafted entrées\, accompanied by family-style favor
- ites and classic brunch cocktails\, including mimosas and Bloody Marys. Wi
- th a relaxed setting and plenty of time to linger around the table\, it’
- s an afternoon made for conversation\, connection\, and seeing where a lit
- tle serendipity might lead.\n\nSpend your Saturday at The ’House unhurri
- ed\, social\, and best enjoyed in good company.\n\n*Tickets are $65 per pe
- rson\, plus tax\, and are reserved for members only. Cancellations within 
- 72 hours of the event\, or failure to attend\, will be charged in full. Pl
- ease inform us of any dietary needs or restrictions by emailing happening@
- thequin.com at least 72 hours prior to the event.
+ son\nAvailability: 1 spot left\nStatus: Waitlist Only\nEvent URL: https://
+ members.thequinhouse.com/events/210998\n\nMake your Saturday a little more
+  serendipitous with a leisurely brunch and a playful White Elephant gift e
+ xchange. Gather in Lunasol for an afternoon centered around good food\, ea
+ sy conversation\, and the opportunity to connect with fellow members. Memb
+ ers are encouraged to bring a wrapped gift valued at $25 or less to join i
+ n the fun\, with a few surprises and friendly swaps adding to the occasion
+ .\n\nSettle in over a seasonal selection of chef-crafted entrées\, accomp
+ anied by family-style favorites and classic brunch cocktails\, including m
+ imosas and Bloody Marys. With a relaxed setting and plenty of time to ling
+ er around the table\, it’s an afternoon made for conversation\, connecti
+ on\, and seeing where a little serendipity might lead.\n\nSpend your Satur
+ day at The ’House unhurried\, social\, and best enjoyed in good company.
+ \n\n*Tickets are $65 per person\, plus tax\, and are reserved for members 
+ only. Cancellations within 72 hours of the event\, or failure to attend\, 
+ will be charged in full. Please inform us of any dietary needs or restrict
+ ions by emailing happening@thequin.com at least 72 hours prior to the even
+ t.
 URL:https://members.thequinhouse.com/events/210998
 CATEGORIES:Food & Beverage,Member Mixer
 END:VEVENT
@@ -372,18 +318,18 @@ DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T210000
 SUMMARY:Community Table
 LOCATION:Café Q
-DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 1 spot le
- ft\nStatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/eve
- nts/211940\n\nEase into the week around the table with the return of Café
-  Q’s Community Table. Designed for members looking to meet new faces and
-  make new connections\, the evening brings together good food and engaging
-  conversation in a relaxed\, convivial setting. Take a seat\, share a meal
- \, and see where the conversation leads.\n\n*This event is reserved for me
- mbers only. An advance charge of $24 per member contributes to communal ap
- petizers available upon seating. Members are responsible for à la carte e
- ntrées\, desserts\, and beverages\, plus taxes and fees. Cancellations ma
- de within 24 hours of the event\, or failure to attend will be subject to 
- the Café Q's surcharge policy.
+DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 2 spots l
+ eft\nStatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/ev
+ ents/211940\n\nEase into the week around the table with the return of Caf�
+ � Q’s Community Table. Designed for members looking to meet new faces an
+ d make new connections\, the evening brings together good food and engagin
+ g conversation in a relaxed\, convivial setting. Take a seat\, share a mea
+ l\, and see where the conversation leads.\n\n*This event is reserved for m
+ embers only. An advance charge of $24 per member contributes to communal a
+ ppetizers available upon seating. Members are responsible for à la carte 
+ entrées\, desserts\, and beverages\, plus taxes and fees. Cancellations m
+ ade within 24 hours of the event\, or failure to attend will be subject to
+  the Café Q's surcharge policy.
 URL:https://members.thequinhouse.com/events/211940
 CATEGORIES:Food & Beverage
 END:VEVENT
@@ -416,7 +362,7 @@ DTSTART;TZID=America/New_York:20261215T130000
 DTEND;TZID=America/New_York:20261215T150000
 SUMMARY: 90 Minutes of Innovation: The Future at the Nanoscale
 LOCATION:The Pub
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 87 spots lef
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 79 spots lef
  t\nStatus: You are Confirmed\nEvent URL: https://members.thequinhouse.com/
  events/169181\n\n1:00PM Program\, 2:30PM Networking\nWhat if the next big 
  breakthrough is a billionth of a meter (10⁻⁹ meters) in the making?\
@@ -443,7 +389,7 @@ DTSTART;TZID=America/New_York:20261215T170000
 DTEND;TZID=America/New_York:20261215T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 33 spots lef
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 32 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  13348\n\nEase into the week in good company at our weekly Member Mingle\, 
  a relaxed gathering in The Living Room designed to bring members together.
@@ -561,7 +507,7 @@ DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T193000
 SUMMARY:'Quin Chat: Wealth\, Well Lived: A Workshop in Familial Wealth
 LOCATION:The Muse
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 31 spots lef
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 17 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  15242\n\n6:00PM Reception\, 6:30PM Discussion\nContinuing the Wealth\, Wel
  l Lived series\, this event explores one of the most meaningful aspects of
