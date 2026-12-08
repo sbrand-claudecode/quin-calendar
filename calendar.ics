@@ -46,49 +46,6 @@ URL:https://members.thequinhouse.com/events/214562
 CATEGORIES:‘Quin Impact Fund
 END:VEVENT
 BEGIN:VEVENT
-UID:quin-event-200238@thequinhouse.com
-DTSTAMP:20261203T150000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261209
-SUMMARY:'Venture: European Holiday Markets
-LOCATION:Offsite: Strasbourg\, Nuremberg\, Vienna\, and Munich
-DESCRIPTION:Category: ‘Venture - Travel\nPrice: $10150.00 per person\nAva
- ilability: 1 spot left\nStatus: Waitlist Only\nTime: 3 PM – 12 PM\nEvent
-  URL: https://members.thequinhouse.com/events/200238\n\nThis December\, tr
- ade the usual holiday routine for a ‘Venture through the heart of Europe
-  during its most magical season. Wander Strasbourg’s storybook streets\,
-  experience Nuremberg’s legendary Christkindlesmarkt\, revel in the gran
- deur of Vienna\, and savor a final taste of Bavaria in Munich. With except
- ional dining\, luxury accommodations\, private transportation\, and time t
- o discover each destination at leisure\, every detail has been thoughtfull
- y considered. \n\nBegin in the heart of Alsace\, with two days to wander 
- Strasbourg’s celebrated holiday markets\, half-timbered streets\, artisa
- n stalls\, and historic landmarks\, gathering over Alsatian fare in centur
- ies-old settings along the way. From there\, journey east to Nuremberg and
-  the legendary Christkindlesmarkt\, one of the world’s oldest holiday ma
- rkets\, with time to explore the medieval Old Town\, Imperial Castle\, and
-  stalls beneath the Frauenkirche before an evening of Franconian specialti
- es.\n\nThe journey continues to Vienna\, where imperial landmarks\, elegan
- t boulevards\, and enchanting holiday markets set the scene for an afterno
- on in one of Europe’s grandest capitals. Finally\, Bavaria provides a fi
- tting finale in Munich. Wander from Marienplatz to the Viktualienmarkt\, d
- iscover neighborhood markets and local boutiques\, and savor one last tast
- e of the season before raising a glass together over a farewell dinner ove
- rlooking the National Theatre. An extraordinary journey through the tradit
- ions\, flavors\, and unmistakable magic of the European holiday season awa
- its.\n\nSingle Occupancy | $6\,950\n\nDouble Occupancy | $10\,150\n\n*Rese
- rvations are non-refundable and non-transferable in order to guarantee ac
- commodations during the high season. Payment is due in full at the time of
-  booking. To ensure the best possible experience for all attendees\, we k
- indly ask that members inform us in advance of any physical limitations\, 
- mobility considerations\, or accessibility needs we should be aware of. Al
- l members will also be asked to sign The 'Quin's standard liability agreem
- ent in advance of travel and minimum interest must be met to ensure the tr
- ip will proceed as planned.
-URL:https://members.thequinhouse.com/events/200238
-CATEGORIES:‘Venture - Travel
-END:VEVENT
-BEGIN:VEVENT
 UID:quin-event-211949@thequinhouse.com
 DTSTAMP:20261208T170000Z
 DTSTART;TZID=America/New_York:20261208T170000
@@ -96,7 +53,7 @@ DTEND;TZID=America/New_York:20261208T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
 DESCRIPTION:Category: Member Mixer\, Survey - Membership Mingle\nPrice: Fre
- e\nAvailability: 15 spots left\nStatus: Waitlist Only\nEvent URL: https://
+ e\nAvailability: 14 spots left\nStatus: Waitlist Only\nEvent URL: https://
  members.thequinhouse.com/events/211949\n\nEase into the week in good compa
  ny at our weekly Member Mingle\, a relaxed gathering in The Living Room de
  signed to bring members together. Settle in\, enjoy a selection of charcut
@@ -152,7 +109,7 @@ DTEND;TZID=America/New_York:20261208T200000
 SUMMARY:Author's Circle Book Club: "All That Life Can Afford" with Emily Ev
  erett 
 LOCATION:Scottie's
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 20 spots left\nS
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 27 spots left\nS
  tatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/2
  13342\n\nBookmark the date for an engaging conversation with Emily Everett
  \, author of All That Life Can Afford\, a debut novel exploring ambition\,
@@ -198,7 +155,7 @@ DTSTART;TZID=America/New_York:20261210T110000
 DTEND;TZID=America/New_York:20261210T120000
 SUMMARY:Art Tour: How The 'Quin Collection Came Together
 LOCATION:Meet in The Lobby
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 5 spots left\nSt
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 7 spots left\nSt
  atus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/21
  1942\n\nKate Chertavian Fine Art's curation of the 'Quin sought to broaden
   the Algonquin Club's historic collection by introducing a talented group 
@@ -318,18 +275,18 @@ DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T210000
 SUMMARY:Community Table
 LOCATION:Café Q
-DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 2 spots l
- eft\nStatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/ev
- ents/211940\n\nEase into the week around the table with the return of Caf�
- � Q’s Community Table. Designed for members looking to meet new faces an
- d make new connections\, the evening brings together good food and engagin
- g conversation in a relaxed\, convivial setting. Take a seat\, share a mea
- l\, and see where the conversation leads.\n\n*This event is reserved for m
- embers only. An advance charge of $24 per member contributes to communal a
- ppetizers available upon seating. Members are responsible for à la carte 
- entrées\, desserts\, and beverages\, plus taxes and fees. Cancellations m
- ade within 24 hours of the event\, or failure to attend will be subject to
-  the Café Q's surcharge policy.
+DESCRIPTION:Category: Food & Beverage\nPrice: Free\nStatus: Waitlist Only\n
+ Event URL: https://members.thequinhouse.com/events/211940\n\nEase into the
+  week around the table with the return of Café Q’s Community Table. Des
+ igned for members looking to meet new faces and make new connections\, the
+  evening brings together good food and engaging conversation in a relaxed\
+ , convivial setting. Take a seat\, share a meal\, and see where the conver
+ sation leads.\n\n*This event is reserved for members only. An advance char
+ ge of $24 per member contributes to communal appetizers available upon sea
+ ting. Members are responsible for à la carte entrées\, desserts\, and be
+ verages\, plus taxes and fees. Cancellations made within 24 hours of the e
+ vent\, or failure to attend will be subject to the Café Q's surcharge pol
+ icy.
 URL:https://members.thequinhouse.com/events/211940
 CATEGORIES:Food & Beverage
 END:VEVENT
@@ -362,7 +319,7 @@ DTSTART;TZID=America/New_York:20261215T130000
 DTEND;TZID=America/New_York:20261215T150000
 SUMMARY: 90 Minutes of Innovation: The Future at the Nanoscale
 LOCATION:The Pub
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 79 spots lef
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 75 spots lef
  t\nStatus: You are Confirmed\nEvent URL: https://members.thequinhouse.com/
  events/169181\n\n1:00PM Program\, 2:30PM Networking\nWhat if the next big 
  breakthrough is a billionth of a meter (10⁻⁹ meters) in the making?\
@@ -507,7 +464,7 @@ DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T193000
 SUMMARY:'Quin Chat: Wealth\, Well Lived: A Workshop in Familial Wealth
 LOCATION:The Muse
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 17 spots lef
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 16 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  15242\n\n6:00PM Reception\, 6:30PM Discussion\nContinuing the Wealth\, Wel
  l Lived series\, this event explores one of the most meaningful aspects of
