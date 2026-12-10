@@ -46,44 +46,26 @@ URL:https://members.thequinhouse.com/events/214562
 CATEGORIES:‘Quin Impact Fund
 END:VEVENT
 BEGIN:VEVENT
-UID:quin-event-176377@thequinhouse.com
-DTSTAMP:20261209T180000Z
-DTSTART;TZID=America/New_York:20261209T180000
-DTEND;TZID=America/New_York:20261209T210000
-SUMMARY:Live Music: Bob Richardson 
-LOCATION:The Reading Room
-DESCRIPTION:Category: The Arts\nPrice: Free / Included\nStatus: Available\n
- Event URL: https://members.thequinhouse.com/events/176377\n\nAdored for hi
- s signature style and smile\, Bob Richardson returns to the 'House for ano
- ther spectacular piano and vocal performance live from the Reading Room. R
- ichardson\, a composer\, arranger\, vocalist and former educator will char
- m the audience with requests all night long.\n\n*Please note that this eve
- nt is complimentary and reserved for members\, plus three guests. Seating 
- is first come\, first served.
-URL:https://members.thequinhouse.com/events/176377
-CATEGORIES:The Arts
-END:VEVENT
-BEGIN:VEVENT
 UID:quin-event-211942@thequinhouse.com
 DTSTAMP:20261210T110000Z
 DTSTART;TZID=America/New_York:20261210T110000
 DTEND;TZID=America/New_York:20261210T120000
 SUMMARY:Art Tour: How The 'Quin Collection Came Together
 LOCATION:Meet in The Lobby
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 3 spots left\nSt
- atus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/21
- 1942\n\nKate Chertavian Fine Art's curation of the 'Quin sought to broaden
-  the Algonquin Club's historic collection by introducing a talented group 
- of artists who have local\, national\, and international stories and backg
- rounds. Please join 'Quin House curator Kate Chertavian for an art tour fo
- cused on the curatorial process of building the 'Quin's collection. The di
- scussion will include insights into the collaborative process of selection
- \, placement\, and installation of these artworks which have come to defin
- e the spirit of the club. The tour will begin in the Lobby and continue th
- rough the Grand Staircase and Reading Room\, highlighting key works and th
- e stories behind them. \n\n*This event is complimentary and reserved for m
- embers\, plus one guest. We kindly ask that all cancellations be made at l
- east 24 hours prior to the start of the event.
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 10 spots left\nS
+ tatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/2
+ 11942\n\nKate Chertavian Fine Art's curation of the 'Quin sought to broade
+ n the Algonquin Club's historic collection by introducing a talented group
+  of artists who have local\, national\, and international stories and back
+ grounds. Please join 'Quin House curator Kate Chertavian for an art tour f
+ ocused on the curatorial process of building the 'Quin's collection. The d
+ iscussion will include insights into the collaborative process of selectio
+ n\, placement\, and installation of these artworks which have come to defi
+ ne the spirit of the club. The tour will begin in the Lobby and continue t
+ hrough the Grand Staircase and Reading Room\, highlighting key works and t
+ he stories behind them. \n\n*This event is complimentary and reserved for 
+ members\, plus one guest. We kindly ask that all cancellations be made at 
+ least 24 hours prior to the start of the event.
 URL:https://members.thequinhouse.com/events/211942
 CATEGORIES:The Arts
 END:VEVENT
@@ -116,7 +98,7 @@ DTSTART;TZID=America/New_York:20261212T110000
 DTEND;TZID=America/New_York:20261212T123000
 SUMMARY:Assouline\, Embellished: A Creative Workshop | Session I
 LOCATION:Scottie's
-DESCRIPTION:Category: The Arts\nPrice: $105.00 per person\nAvailability: 6 
+DESCRIPTION:Category: The Arts\nPrice: $105.00 per person\nAvailability: 4 
  spots left\nStatus: Available\nEvent URL: https://members.thequinhouse.com
  /events/214286\n\nAdd a little sparkle to the holiday season. Enjoy passed
   Champagne on arrival\, then join Wendy Dodson\, founder of Hummingbird Bo
@@ -190,18 +172,18 @@ DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T210000
 SUMMARY:Community Table
 LOCATION:Café Q
-DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 2 spots l
- eft\nStatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/ev
- ents/211940\n\nEase into the week around the table with the return of Caf�
- � Q’s Community Table. Designed for members looking to meet new faces an
- d make new connections\, the evening brings together good food and engagin
- g conversation in a relaxed\, convivial setting. Take a seat\, share a mea
- l\, and see where the conversation leads.\n\n*This event is reserved for m
- embers only. An advance charge of $24 per member contributes to communal a
- ppetizers available upon seating. Members are responsible for à la carte 
- entrées\, desserts\, and beverages\, plus taxes and fees. Cancellations m
- ade within 24 hours of the event\, or failure to attend will be subject to
-  the Café Q's surcharge policy.
+DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 1 spot le
+ ft\nStatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/eve
+ nts/211940\n\nEase into the week around the table with the return of Café
+  Q’s Community Table. Designed for members looking to meet new faces and
+  make new connections\, the evening brings together good food and engaging
+  conversation in a relaxed\, convivial setting. Take a seat\, share a meal
+ \, and see where the conversation leads.\n\n*This event is reserved for me
+ mbers only. An advance charge of $24 per member contributes to communal ap
+ petizers available upon seating. Members are responsible for à la carte e
+ ntrées\, desserts\, and beverages\, plus taxes and fees. Cancellations ma
+ de within 24 hours of the event\, or failure to attend will be subject to 
+ the Café Q's surcharge policy.
 URL:https://members.thequinhouse.com/events/211940
 CATEGORIES:Food & Beverage
 END:VEVENT
@@ -234,7 +216,7 @@ DTSTART;TZID=America/New_York:20261215T130000
 DTEND;TZID=America/New_York:20261215T150000
 SUMMARY: 90 Minutes of Innovation: The Future at the Nanoscale
 LOCATION:The Pub
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 71 spots lef
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 70 spots lef
  t\nStatus: You are Confirmed\nEvent URL: https://members.thequinhouse.com/
  events/169181\n\n1:00PM Program\, 2:30PM Networking\nWhat if the next big 
  breakthrough is a billionth of a meter (10⁻⁹ meters) in the making?\
@@ -379,7 +361,7 @@ DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T193000
 SUMMARY:'Quin Chat: Wealth\, Well Lived: A Workshop in Familial Wealth
 LOCATION:The Muse
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 12 spots lef
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 11 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  15242\n\n6:00PM Reception\, 6:30PM Discussion\nContinuing the Wealth\, Wel
  l Lived series\, this event explores one of the most meaningful aspects of
