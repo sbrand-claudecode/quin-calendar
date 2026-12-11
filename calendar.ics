@@ -46,52 +46,6 @@ URL:https://members.thequinhouse.com/events/214562
 CATEGORIES:‘Quin Impact Fund
 END:VEVENT
 BEGIN:VEVENT
-UID:quin-event-211942@thequinhouse.com
-DTSTAMP:20261210T110000Z
-DTSTART;TZID=America/New_York:20261210T110000
-DTEND;TZID=America/New_York:20261210T120000
-SUMMARY:Art Tour: How The 'Quin Collection Came Together
-LOCATION:Meet in The Lobby
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 10 spots left\nS
- tatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/2
- 11942\n\nKate Chertavian Fine Art's curation of the 'Quin sought to broade
- n the Algonquin Club's historic collection by introducing a talented group
-  of artists who have local\, national\, and international stories and back
- grounds. Please join 'Quin House curator Kate Chertavian for an art tour f
- ocused on the curatorial process of building the 'Quin's collection. The d
- iscussion will include insights into the collaborative process of selectio
- n\, placement\, and installation of these artworks which have come to defi
- ne the spirit of the club. The tour will begin in the Lobby and continue t
- hrough the Grand Staircase and Reading Room\, highlighting key works and t
- he stories behind them. \n\n*This event is complimentary and reserved for 
- members\, plus one guest. We kindly ask that all cancellations be made at 
- least 24 hours prior to the start of the event.
-URL:https://members.thequinhouse.com/events/211942
-CATEGORIES:The Arts
-END:VEVENT
-BEGIN:VEVENT
-UID:quin-event-214780@thequinhouse.com
-DTSTAMP:20261210T203000Z
-DTSTART;TZID=America/New_York:20261210T203000
-DTEND;TZID=America/New_York:20261210T223000
-SUMMARY:Watch Party: Patriots vs Vikings 
-LOCATION:The Pub
-DESCRIPTION:Category: Sports & Games\nPrice: Free / Included\nStatus: Avail
- able\nEvent URL: https://members.thequinhouse.com/events/214780\n\nCheer o
- n the New England Patriots from the Pub as they take on the Minnesota Viki
- ngs for an exciting Thursday Night Football matchup! Join us for an action
- -packed evening\, with every screen tuned in to live game coverage and the
-  best seats in town waiting for members. Gather your fellow fans\, show yo
- ur Patriots pride\, and enjoy a night filled with football\, great food\, 
- and team spirit. Pair the game with some of your favorite Pub menu items a
- nd a cold beer fresh from the tap as you cheer the Pats on to victory. The
- re's no better way to spend a Thursday night than catching all the action 
- alongside fellow members!\n\nReservations are recommended as seating is fi
- rst come first serve.
-URL:https://members.thequinhouse.com/events/214780
-CATEGORIES:Sports & Games
-END:VEVENT
-BEGIN:VEVENT
 UID:quin-event-214286@thequinhouse.com
 DTSTAMP:20261212T110000Z
 DTSTART;TZID=America/New_York:20261212T110000
@@ -172,18 +126,18 @@ DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T210000
 SUMMARY:Community Table
 LOCATION:Café Q
-DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 1 spot le
- ft\nStatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/eve
- nts/211940\n\nEase into the week around the table with the return of Café
-  Q’s Community Table. Designed for members looking to meet new faces and
-  make new connections\, the evening brings together good food and engaging
-  conversation in a relaxed\, convivial setting. Take a seat\, share a meal
- \, and see where the conversation leads.\n\n*This event is reserved for me
- mbers only. An advance charge of $24 per member contributes to communal ap
- petizers available upon seating. Members are responsible for à la carte e
- ntrées\, desserts\, and beverages\, plus taxes and fees. Cancellations ma
- de within 24 hours of the event\, or failure to attend will be subject to 
- the Café Q's surcharge policy.
+DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 2 spots l
+ eft\nStatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/ev
+ ents/211940\n\nEase into the week around the table with the return of Caf�
+ � Q’s Community Table. Designed for members looking to meet new faces an
+ d make new connections\, the evening brings together good food and engagin
+ g conversation in a relaxed\, convivial setting. Take a seat\, share a mea
+ l\, and see where the conversation leads.\n\n*This event is reserved for m
+ embers only. An advance charge of $24 per member contributes to communal a
+ ppetizers available upon seating. Members are responsible for à la carte 
+ entrées\, desserts\, and beverages\, plus taxes and fees. Cancellations m
+ ade within 24 hours of the event\, or failure to attend will be subject to
+  the Café Q's surcharge policy.
 URL:https://members.thequinhouse.com/events/211940
 CATEGORIES:Food & Beverage
 END:VEVENT
@@ -192,7 +146,7 @@ UID:quin-event-209696@thequinhouse.com
 DTSTAMP:20261214T193000Z
 DTSTART;TZID=America/New_York:20261214T193000
 DTEND;TZID=America/New_York:20261214T210000
-SUMMARY:Member Mixer: Ice Skating on Frog Pond
+SUMMARY:Member Meet-Up: Ice Skating on Frog Pond
 LOCATION:Offsite: Boston Common Frog Pond\, Beacon Street\, Boston
 DESCRIPTION:Category: Member Mixer\nPrice: Free\nStatus: Waitlist Only\nEve
  nt URL: https://members.thequinhouse.com/events/209696\n\nBundle up and jo
@@ -216,7 +170,7 @@ DTSTART;TZID=America/New_York:20261215T130000
 DTEND;TZID=America/New_York:20261215T150000
 SUMMARY: 90 Minutes of Innovation: The Future at the Nanoscale
 LOCATION:The Pub
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 70 spots lef
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 68 spots lef
  t\nStatus: You are Confirmed\nEvent URL: https://members.thequinhouse.com/
  events/169181\n\n1:00PM Program\, 2:30PM Networking\nWhat if the next big 
  breakthrough is a billionth of a meter (10⁻⁹ meters) in the making?\
@@ -243,7 +197,7 @@ DTSTART;TZID=America/New_York:20261215T170000
 DTEND;TZID=America/New_York:20261215T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 31 spots lef
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 29 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  13348\n\nEase into the week in good company at our weekly Member Mingle\, 
  a relaxed gathering in The Living Room designed to bring members together.
@@ -308,25 +262,25 @@ DTSTART;TZID=America/New_York:20261216T183000
 DTEND;TZID=America/New_York:20261216T203000
 SUMMARY:Private Screening: “Everest: The Other Side”
 LOCATION:Offsite: Museum of Science Omni IMAX Theater
-DESCRIPTION:Category: The Arts\nPrice: Free\nStatus: You are Confirmed\nEve
- nt URL: https://members.thequinhouse.com/events/214288\n\n6:30PM Doors Ope
- n\, 7:00PM Screening \nJoin fellow members for an offsite screening at th
- e Museum of Science IMAX\, where an extraordinary story of love\, ambition
- \, and adventure unfolds on the big screen.\n\nElite ski mountaineers Jim 
- Morrison and Hilaree Nelson fell deeply in love while reaching the pinnacl
- e of their sport. Together\, they set their sights on a shared dream: to c
- limb and ski the direct North Face of Mount Everest\, one of mountaineerin
- g’s most formidable challenges and a ski descent no one had successfully
-  completed. Set against breathtaking Himalayan landscapes\, their story ex
- plores the depth of their partnership and the determination that drives th
- em to stake everything on the mountains.\n\nPlease note that the evening w
- ill begin with opening remarks from Everest Executive Producers Nina an
- d David Fialkow directly followed by the film screening. \n\n*This event 
- is complimentary and reserved for members\, plus one registered guest. Ple
- ase note that there is no food or drink allowed in the theater so we ask t
- hat you enjoy dining and refreshments prior to arrival. We kindly ask that
-  all cancellations be made at least 24 hours prior to the start of the eve
- nt.
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 1 spot left\nSta
+ tus: You are Confirmed\nEvent URL: https://members.thequinhouse.com/events
+ /214288\n\n6:30PM Doors Open\, 7:00PM Screening \nJoin fellow members for
+  an offsite screening at the Museum of Science IMAX\, where an extraordina
+ ry story of love\, ambition\, and adventure unfolds on the big screen.\n\n
+ Elite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in love
+  while reaching the pinnacle of their sport. Together\, they set their sig
+ hts on a shared dream: to climb and ski the direct North Face of Mount Eve
+ rest\, one of mountaineering’s most formidable challenges and a ski desc
+ ent no one had successfully completed. Set against breathtaking Himalayan 
+ landscapes\, their story explores the depth of their partnership and the d
+ etermination that drives them to stake everything on the mountains.\n\nPle
+ ase note that the evening will begin with opening remarks from Everest 
+ Executive Producers Nina and David Fialkow directly followed by the film s
+ creening. \n\n*This event is complimentary and reserved for members\, plu
+ s one registered guest. Please note that there is no food or drink allowed
+  in the theater so we ask that you enjoy dining and refreshments prior to 
+ arrival. We kindly ask that all cancellations be made at least 24 hours pr
+ ior to the start of the event.
 URL:https://members.thequinhouse.com/events/214288
 CATEGORIES:The Arts
 END:VEVENT
@@ -361,26 +315,26 @@ DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T193000
 SUMMARY:'Quin Chat: Wealth\, Well Lived: A Workshop in Familial Wealth
 LOCATION:The Muse
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 11 spots lef
- t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
- 15242\n\n6:00PM Reception\, 6:30PM Discussion\nContinuing the Wealth\, Wel
- l Lived series\, this event explores one of the most meaningful aspects of
-  family life: navigating the relationship between wealth\, parents\, and c
- hildren. While money plays an important role in shaping family dynamics an
- d future generations\, it can often be a difficult or overlooked topic of 
- conversation.\n\nThrough an interactive\, group-style format\, members wil
- l have the opportunity to explore these conversations\, share perspectives
- \, and discuss the challenges and opportunities that come with navigating 
- wealth as a family. The discussion will be led by Julia Johannsen\, Founde
- r and Executive Director of The Impact Collective\, and Alexys Febonio\, A
- ssociate Director of the Ballentine Partners LLC Center for Family Well-be
- ing and a Senior Client Advisor. They will be joined by Lacy Garcia\, Foun
- der and CEO of Willow. Together\, they will offer thoughtful insights\, pr
- actical guidance\, and fresh perspectives to help members develop new idea
- s and approaches to talking about money across generations.\n*This event i
- s complimentary and reserved for members only. Complimentary light bites a
- nd refreshments will be served. We kindly ask that all cancellations be m
- ade at least 24 hours prior to the start of the event.
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 8 spots left
+ \nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/21
+ 5242\n\n6:00PM Reception\, 6:30PM Discussion\nContinuing the Wealth\, Well
+  Lived series\, this event explores one of the most meaningful aspects of 
+ family life: navigating the relationship between wealth\, parents\, and ch
+ ildren. While money plays an important role in shaping family dynamics and
+  future generations\, it can often be a difficult or overlooked topic of c
+ onversation.\n\nThrough an interactive\, group-style format\, members will
+  have the opportunity to explore these conversations\, share perspectives\
+ , and discuss the challenges and opportunities that come with navigating w
+ ealth as a family. The discussion will be led by Julia Johannsen\, Founder
+  and Executive Director of The Impact Collective\, and Alexys Febonio\, As
+ sociate Director of the Ballentine Partners LLC Center for Family Well-bei
+ ng and a Senior Client Advisor. They will be joined by Lacy Garcia\, Found
+ er and CEO of Willow. Together\, they will offer thoughtful insights\, pra
+ ctical guidance\, and fresh perspectives to help members develop new ideas
+  and approaches to talking about money across generations.\n*This event is
+  complimentary and reserved for members only. Complimentary light bites an
+ d refreshments will be served. We kindly ask that all cancellations be ma
+ de at least 24 hours prior to the start of the event.
 URL:https://members.thequinhouse.com/events/215242
 CATEGORIES:‘Quin Chat
 END:VEVENT
@@ -589,6 +543,114 @@ DESCRIPTION:Category: Sports & Games\nPrice: Free / Included\nStatus: Avail
  vations are recommended as seating is first come first serve.
 URL:https://members.thequinhouse.com/events/214782
 CATEGORIES:Sports & Games
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-216019@thequinhouse.com
+DTSTAMP:20261231T170000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Eve 
+LOCATION:The Whole 'House
+DESCRIPTION:Category: Holiday\nPrice: Free / Included\nStatus: Available\nT
+ ime: 5 PM – 1 AM\nEvent URL: https://members.thequinhouse.com/events/216
+ 019\n\nDon your finest (you cannot be overdressed) and ring in 2027 at The
+  ’Quin House. Begin with dinner at Café Q\, The Pub\, Lunasol\, or Bond
+ o\, then spend the evening dancing\, trying your luck at the Reading Room 
+ Casino\, and counting down to midnight in The Pub.\n\nDine & Drink\nCafé 
+ Q \nThree-Course Prix Fixe | $145* per person\n\nReservations from 5:00PM
+ \n\nCelebrate the final evening of the year with a three-course menu featu
+ ring luxurious winter flavors. Begin with black truffle and scallop carpac
+ cio with citrus and confit egg yolk\, or mushroom tortellini with raclette
+  and black garlic.\n\nThe centerpiece is a duet of beef tenderloin and Mai
+ ne lobster with truffle potato cappuccino and mustard jus. Finish with a b
+ erry Champagne pavlova with vanilla espuma and raspberry-Champagne sorbet.
+ \n\nThe Pub\nÀ La Carte Dining\n\nSettle in for familiar comforts with a 
+ celebratory twist. Share a black truffle flatbread\, or tuck into caviar g
+ rilled cheese\, lobster mac & cheese\, or a peppercorn-crusted steakhouse 
+ burger.\n\nRaise a glass with The Grand Royale\, a Grey Goose cocktail wit
+ h lychee and yuzu\, or Queen of Hearts\, a festive zero-proof blend with s
+ parkling rosé\, black cherry\, and cinnamon.\n\nOnly the special New Year
+ ’s Eve menu will be available. Tables are subject to availability and ca
+ nnot be guaranteed.\n\nLunasol\nFour-Course Prix Fixe | $155* per person\n
+ \nReservations from 5:30PM\n\nToast to the year ahead with a four-course m
+ enu inspired by the flavors of Spain. Begin with bluefin tuna with persimm
+ on\, Gordal olive\, and Kaluga caviar\, followed by diver scallop with age
+ d Jamón Serrano and Oloroso golden raisin.\n\nAn optional Tortilla Españ
+ ola with black winter and white Alba truffles adds a little indulgence bef
+ ore prime beef tenderloin with piquillo\, foie gras\, and Pedro Ximénez j
+ us. Finish with crème caramel with quince and winter citrus.\n\nBondo\nFi
+ ve-Course Prix Fixe | $185 per person\n\nReservations from 5:30PM\n\nMake 
+ your last dinner of the year one to remember with a five-course menu showc
+ asing Japanese-inspired flavors. Begin with yuzu kampachi with pineapple e
+ spuma and crispy potato\, followed by toro with caviar on Japanese milk to
+ ast. Sher Wagyu with black winter truffle and king oyster mushroom anchors
+  the menu\, with an optional Wafū Rizotto with shaved white truffle and m
+ atsutake.\n\nFinish with dark chocolate crémeux\, black truffle\, and buc
+ kwheat ice cream.\n\n*Reservations are open with The 'Quin's usual guest p
+ olicy of up to 7 seated guests per member for dining reservations. Guests 
+ must be 21+. Members are required to pre-register all guests up to 24 hou
+ rs prior to arrival. Beverages\, taxes\, and club fee are not included in 
+ the prix fixe dinner pricing. Dining cancellations less than 48 hours in a
+ dvance of service\, or failure to attend\, will result in a full charge. 
+ \n\nMake a Reservation.\nLet's Party!\n\nJoining us for the festivities af
+ ter dinner? Make a fashionably timed entrance and head straight for the mu
+ sic\, dancing\, and casino tables. Admission is complimentary\, with no di
+ nner reservation or party ticket required.\n\nFind Your Rhythm...\n\nBegin
+ ning at 9:00PM\n\nScottie’s · DJ Savion\nThe Pub · DJ Maverik\nThe Rea
+ ding Room · Marleen Jazz Trio\nLunasol · DJ Hectik\nThe Living Room · D
+ J Dennis\n\nFeeling Lucky?\n\nHead to the casino in The Reading Room for a
+  round of blackjack or baccarat\, a roll of the dice at craps\, or a spin 
+ of the roulette wheel. Play your cards right and you’ll have time for a 
+ festive photo on the Terrace before heading to The Pub for the countdown t
+ o 2027.\n\n*Casino games are offered for entertainment purposes only. All 
+ playing chips have no cash value. Those joining us for the festivities wi
+ thout a dinner reservation\, are most welcome to bring up to three guests 
+ per member. Guests must be 21+. We kindly ask that all guests are pre-regi
+ stered up to 24 hours in advance.
+URL:https://members.thequinhouse.com/events/216019
+CATEGORIES:Holiday
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-216020@thequinhouse.com
+DTSTAMP:20270101T103000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:New Year's Weekend Brunch
+LOCATION:The Whole 'House
+DESCRIPTION:Category: Food & Beverage\nPrice: Free / Included\nStatus: Avai
+ lable\nTime: 10:30 AM – 3 PM\nEvent URL: https://members.thequinhouse.co
+ m/events/216020\n\nEase into 2027 over a leisurely brunch at The ’Quin H
+ ouse. Recount the night’s festivities over seasonal specials at Café Q\
+ , or gather for a celebratory buffet at Bondo or Lunasol.\n\nCafé Q\nFrid
+ ay\, January 1st - Sunday\, January 3rd | À La Carte Dining\n\nReservati
+ ons from 10:30AM - 3:30PM\n\nStart the year on a fresh note with a leisure
+ ly à la carte brunch at Café Q. A bespoke menu of seasonal\, health-forw
+ ard specials will be available each day\, whether you’re gathering with 
+ friends to recount the evening’s celebrations or enjoying a quiet start 
+ to 2027.\n\nBondo\nFriday\, January 1st | Brunch Buffet\n\n$95* per person
+  | $39* per child\n\nReservations from 11:00AM - 3:00PM\n\nStart the new y
+ ear at Bondo with made-to-order nigiri\, sashimi\, and maki\, alongside Ea
+ st and West Coast oysters and citrus-poached jumbo shrimp.\n\nChoose from 
+ Japanese-inspired entrées such as Kurobuta katsu don or miso black cod\, 
+ and linger over dessert platters for the table. A Clarified Bloody Mary an
+ d a zero-proof Lychee Muse are available for an additional charge.\n\nLuna
+ sol\nSunday\, January 3rd | Brunch Buffet\n\n$88* per person | $39* per pe
+ rson\n\nReservations from 11:00AM - 3:00PM\n\nEase into the first Sunday o
+ f 2027 with sweet plantains dusted with Tajín and a visit to the Bloody M
+ aria Bar. Explore a buffet of breakfast pastries\, tropical fruit\, tuna t
+ ostadas\, and salmon tiradito\, then choose an entrée such as Peekytoe cr
+ ab Benedict with ají amarillo hollandaise or steak and eggs a la parrilla
+  with patatas bravas and chimichurri. Finish with churros\, tres leches ca
+ ke\, and guava sorbet served family-style.\n\nMake A Reservation.\n*Reserv
+ ations are open with The 'Quin's usual guest policy of up to 7 seated gues
+ ts per member for dining reservations. Members are required to pre-regist
+ er all guests up to 24 hours prior to arrival. Beverages\, taxes\, and c
+ lub fee are not included in the pricing. Children ages 6+ are most welcome
+  to attend when accompanied by a parent. Dining cancellations less than 48
+  hours in advance of service\, or failure to attend\, will result in a ful
+ l charge.
+URL:https://members.thequinhouse.com/events/216020
+CATEGORIES:Food & Beverage
 END:VEVENT
 BEGIN:VEVENT
 UID:quin-event-207113@thequinhouse.com
