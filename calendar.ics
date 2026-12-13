@@ -46,96 +46,24 @@ URL:https://members.thequinhouse.com/events/214562
 CATEGORIES:‘Quin Impact Fund
 END:VEVENT
 BEGIN:VEVENT
-UID:quin-event-214286@thequinhouse.com
-DTSTAMP:20261212T110000Z
-DTSTART;TZID=America/New_York:20261212T110000
-DTEND;TZID=America/New_York:20261212T123000
-SUMMARY:Assouline\, Embellished: A Creative Workshop | Session I
-LOCATION:Scottie's
-DESCRIPTION:Category: The Arts\nPrice: $105.00 per person\nStatus: Waitlist
-  Only\nEvent URL: https://members.thequinhouse.com/events/214286\n\nAdd a 
- little sparkle to the holiday season. Enjoy passed Champagne on arrival\, 
- then join Wendy Dodson\, founder of Hummingbird Books\, for a festive work
- shop in book embellishment.\n\nUsing one of Assouline’s beloved Travel S
- eries books as your canvas\, create a shimmering cover design that brings 
- a personal touch to a coffee table favorite. Whether destined for your own
-  collection or wrapped for someone special\, your hand-embellished book wi
- ll be a keepsake to treasure long after the holidays.\n\n*This event is of
- fered at $105 per person\, which covers the purchase of the book\, and is 
- reserved for members only. Tickets are non-refundable as materials will b
- e purchased in advance. Light bites and refreshments will be served.
-URL:https://members.thequinhouse.com/events/214286
-CATEGORIES:The Arts
-END:VEVENT
-BEGIN:VEVENT
-UID:quin-event-210998@thequinhouse.com
-DTSTAMP:20261212T120000Z
-DTSTART;TZID=America/New_York:20261212T120000
-DTEND;TZID=America/New_York:20261212T140000
-SUMMARY:Serendipity Brunch: White Elephant Gift Exchange
-LOCATION:Lunasol
-DESCRIPTION:Category: Food & Beverage\, Member Mixer\nPrice: $65.00 per per
- son\nStatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/ev
- ents/210998\n\nMake your Saturday a little more serendipitous with a leisu
- rely brunch and a playful White Elephant gift exchange. Gather in Lunasol 
- for an afternoon centered around good food\, easy conversation\, and the o
- pportunity to connect with fellow members. Members are encouraged to bring
-  a wrapped gift valued at $25 or less to join in the fun\, with a few surp
- rises and friendly swaps adding to the occasion.\n\nSettle in over a seaso
- nal selection of chef-crafted entrées\, accompanied by family-style favor
- ites and classic brunch cocktails\, including mimosas and Bloody Marys. Wi
- th a relaxed setting and plenty of time to linger around the table\, it’
- s an afternoon made for conversation\, connection\, and seeing where a lit
- tle serendipity might lead.\n\nSpend your Saturday at The ’House unhurri
- ed\, social\, and best enjoyed in good company.\n\n*Tickets are $65 per pe
- rson\, plus tax\, and are reserved for members only. Cancellations within 
- 72 hours of the event\, or failure to attend\, will be charged in full. Pl
- ease inform us of any dietary needs or restrictions by emailing happening@
- thequin.com at least 72 hours prior to the event.
-URL:https://members.thequinhouse.com/events/210998
-CATEGORIES:Food & Beverage,Member Mixer
-END:VEVENT
-BEGIN:VEVENT
-UID:quin-event-214287@thequinhouse.com
-DTSTAMP:20261212T133000Z
-DTSTART;TZID=America/New_York:20261212T133000
-DTEND;TZID=America/New_York:20261212T150000
-SUMMARY:Assouline\, Embellished: A Creative Workshop | Session II
-LOCATION:Scottie's
-DESCRIPTION:Category: The Arts\nPrice: $105.00 per person\nStatus: Waitlist
-  Only\nEvent URL: https://members.thequinhouse.com/events/214287\n\nAdd a 
- little sparkle to the holiday season. Enjoy passed Champagne on arrival\, 
- then join Wendy Dodson\, founder of Hummingbird Books\, for a festive work
- shop in book embellishment.\n\nUsing one of Assouline’s beloved Travel S
- eries books as your canvas\, create a shimmering cover design that brings 
- a personal touch to a coffee table favorite. Whether destined for your own
-  collection or wrapped for someone special\, your hand-embellished book wi
- ll be a keepsake to treasure long after the holidays.\n\n*This event is of
- fered at $105 per person\, which covers the purchase of the book\, and is 
- reserved for members only. Tickets are non-refundable as materials will b
- e purchased in advance. Light bites and refreshments will be served.
-URL:https://members.thequinhouse.com/events/214287
-CATEGORIES:The Arts
-END:VEVENT
-BEGIN:VEVENT
 UID:quin-event-211940@thequinhouse.com
 DTSTAMP:20261214T180000Z
 DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T210000
 SUMMARY:Community Table
 LOCATION:Café Q
-DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 1 spot le
- ft\nStatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/eve
- nts/211940\n\nEase into the week around the table with the return of Café
-  Q’s Community Table. Designed for members looking to meet new faces and
-  make new connections\, the evening brings together good food and engaging
-  conversation in a relaxed\, convivial setting. Take a seat\, share a meal
- \, and see where the conversation leads.\n\n*This event is reserved for me
- mbers only. An advance charge of $24 per member contributes to communal ap
- petizers available upon seating. Members are responsible for à la carte e
- ntrées\, desserts\, and beverages\, plus taxes and fees. Cancellations ma
- de within 24 hours of the event\, or failure to attend will be subject to 
- the Café Q's surcharge policy.
+DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 5 spots l
+ eft\nStatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/ev
+ ents/211940\n\nEase into the week around the table with the return of Caf�
+ � Q’s Community Table. Designed for members looking to meet new faces an
+ d make new connections\, the evening brings together good food and engagin
+ g conversation in a relaxed\, convivial setting. Take a seat\, share a mea
+ l\, and see where the conversation leads.\n\n*This event is reserved for m
+ embers only. An advance charge of $24 per member contributes to communal a
+ ppetizers available upon seating. Members are responsible for à la carte 
+ entrées\, desserts\, and beverages\, plus taxes and fees. Cancellations m
+ ade within 24 hours of the event\, or failure to attend will be subject to
+  the Café Q's surcharge policy.
 URL:https://members.thequinhouse.com/events/211940
 CATEGORIES:Food & Beverage
 END:VEVENT
@@ -168,7 +96,7 @@ DTSTART;TZID=America/New_York:20261215T130000
 DTEND;TZID=America/New_York:20261215T150000
 SUMMARY: 90 Minutes of Innovation: The Future at the Nanoscale
 LOCATION:The Pub
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 53 spots lef
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 48 spots lef
  t\nStatus: You are Confirmed\nEvent URL: https://members.thequinhouse.com/
  events/169181\n\n1:00PM Program\, 2:30PM Networking\nWhat if the next big 
  breakthrough is a billionth of a meter (10⁻⁹ meters) in the making?\
@@ -195,7 +123,7 @@ DTSTART;TZID=America/New_York:20261215T170000
 DTEND;TZID=America/New_York:20261215T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 28 spots lef
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 27 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  13348\n\nEase into the week in good company at our weekly Member Mingle\, 
  a relaxed gathering in The Living Room designed to bring members together.
@@ -218,17 +146,18 @@ DTSTART;TZID=America/New_York:20261215T180000
 DTEND;TZID=America/New_York:20261215T190000
 SUMMARY:Improv Comedy | Show I
 LOCATION:Scottie's
-DESCRIPTION:Category: Events\nPrice: Free\nStatus: Waitlist Only\nEvent URL
- : https://members.thequinhouse.com/events/213349\n\nBoston’s best return
-  to the 'House! Improv comedians are ready to keep you laughing with spont
- aneous sketches\, quick wit\, and audience-inspired moments. Join us for a
-  cocktail from the cash bar beginning 30 minutes before show time\, then s
- nag your seat and enjoy a show packed with energy from beginning to end. S
- eating is first come\, first served.\n\nMake it a night with a pre-show bu
- rger and a beer from the Pub. Dining walk-ins are welcome!\n\n*This event 
- is complimentary and reserved for members only. Beverages will be availabl
- e for purchase throughout the evening. We kindly ask that all cancellation
- s be made at least 24 hours prior to the start of the event.
+DESCRIPTION:Category: Events\nPrice: Free\nAvailability: 5 spots left\nStat
+ us: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/2133
+ 49\n\nBoston’s best return to the 'House! Improv comedians are ready to 
+ keep you laughing with spontaneous sketches\, quick wit\, and audience-ins
+ pired moments. Join us for a cocktail from the cash bar beginning 30 minut
+ es before show time\, then snag your seat and enjoy a show packed with ene
+ rgy from beginning to end. Seating is first come\, first served.\n\nMake i
+ t a night with a pre-show burger and a beer from the Pub. Dining walk-ins 
+ are welcome!\n\n*This event is complimentary and reserved for members only
+ . Beverages will be available for purchase throughout the evening. We kind
+ ly ask that all cancellations be made at least 24 hours prior to the start
+  of the event.
 URL:https://members.thequinhouse.com/events/213349
 CATEGORIES:Events
 END:VEVENT
@@ -675,7 +604,7 @@ DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
 SUMMARY:Author's Circle Book Club: "Small World" by Laura Zigman
 LOCATION:The Muse
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 42 spots left\nS
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 38 spots left\nS
  tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21608
  5\n\nBookmark your calendar and settle in for this month’s Author Circle
   Book Club selection\, Small World by Laura Zigman\, a heartfelt and often
