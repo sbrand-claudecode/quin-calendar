@@ -52,7 +52,7 @@ DTSTART;TZID=America/New_York:20261214T180000
 DTEND;TZID=America/New_York:20261214T210000
 SUMMARY:Community Table
 LOCATION:Café Q
-DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 5 spots l
+DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 6 spots l
  eft\nStatus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/ev
  ents/211940\n\nEase into the week around the table with the return of Caf�
  � Q’s Community Table. Designed for members looking to meet new faces an
@@ -68,35 +68,13 @@ URL:https://members.thequinhouse.com/events/211940
 CATEGORIES:Food & Beverage
 END:VEVENT
 BEGIN:VEVENT
-UID:quin-event-209696@thequinhouse.com
-DTSTAMP:20261214T193000Z
-DTSTART;TZID=America/New_York:20261214T193000
-DTEND;TZID=America/New_York:20261214T210000
-SUMMARY:Member Meet-Up: Ice Skating on Frog Pond
-LOCATION:Offsite: Boston Common Frog Pond\, Beacon Street\, Boston
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nStatus: Waitlist Only\nEve
- nt URL: https://members.thequinhouse.com/events/209696\n\nBundle up and jo
- in us for an enchanting evening at the Boston Common Frog Pond\, where the
-  entire rink is exclusively reserved for ‘Quin members. Whether you're g
- liding effortlessly or just starting out\, come skate under the stars and 
- share in a night of laughter and fun. Lace up your skates\, bring your hol
- iday cheer\, and let's make unforgettable winter memories together!\n\n*Th
- is event is complimentary and reserved for members and their children age 
- 6+ only. Wristbands will be provided upon entry\, and skating waivers must
-  be signed to participate. Skate rentals are included at no charge\, thoug
- h members are welcome to bring their own skates. Food and beverages are av
- ailable for purchase at nearby concessions.
-URL:https://members.thequinhouse.com/events/209696
-CATEGORIES:Member Mixer
-END:VEVENT
-BEGIN:VEVENT
 UID:quin-event-169181@thequinhouse.com
 DTSTAMP:20261215T130000Z
 DTSTART;TZID=America/New_York:20261215T130000
 DTEND;TZID=America/New_York:20261215T150000
 SUMMARY: 90 Minutes of Innovation: The Future at the Nanoscale
 LOCATION:The Pub
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 48 spots lef
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 56 spots lef
  t\nStatus: You are Confirmed\nEvent URL: https://members.thequinhouse.com/
  events/169181\n\n1:00PM Program\, 2:30PM Networking\nWhat if the next big 
  breakthrough is a billionth of a meter (10⁻⁹ meters) in the making?\
@@ -123,7 +101,7 @@ DTSTART;TZID=America/New_York:20261215T170000
 DTEND;TZID=America/New_York:20261215T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 26 spots lef
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 24 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  13348\n\nEase into the week in good company at our weekly Member Mingle\, 
  a relaxed gathering in The Living Room designed to bring members together.
@@ -146,18 +124,18 @@ DTSTART;TZID=America/New_York:20261215T180000
 DTEND;TZID=America/New_York:20261215T190000
 SUMMARY:Improv Comedy | Show I
 LOCATION:Scottie's
-DESCRIPTION:Category: Events\nPrice: Free\nAvailability: 11 spots left\nSta
- tus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/213
- 349\n\nBoston’s best return to the 'House! Improv comedians are ready to
-  keep you laughing with spontaneous sketches\, quick wit\, and audience-in
- spired moments. Join us for a cocktail from the cash bar beginning 30 minu
- tes before show time\, then snag your seat and enjoy a show packed with en
- ergy from beginning to end. Seating is first come\, first served.\n\nMake 
- it a night with a pre-show burger and a beer from the Pub. Dining walk-ins
-  are welcome!\n\n*This event is complimentary and reserved for members onl
- y. Beverages will be available for purchase throughout the evening. We kin
- dly ask that all cancellations be made at least 24 hours prior to the star
- t of the event.
+DESCRIPTION:Category: Events\nPrice: Free\nAvailability: 17 spots left\nSta
+ tus: Available\nEvent URL: https://members.thequinhouse.com/events/213349\
+ n\nBoston’s best return to the 'House! Improv comedians are ready to kee
+ p you laughing with spontaneous sketches\, quick wit\, and audience-inspir
+ ed moments. Join us for a cocktail from the cash bar beginning 30 minutes 
+ before show time\, then snag your seat and enjoy a show packed with energy
+  from beginning to end. Seating is first come\, first served.\n\nMake it a
+  night with a pre-show burger and a beer from the Pub. Dining walk-ins are
+  welcome!\n\n*This event is complimentary and reserved for members only. B
+ everages will be available for purchase throughout the evening. We kindly 
+ ask that all cancellations be made at least 24 hours prior to the start of
+  the event.
 URL:https://members.thequinhouse.com/events/213349
 CATEGORIES:Events
 END:VEVENT
@@ -189,25 +167,25 @@ DTSTART;TZID=America/New_York:20261216T183000
 DTEND;TZID=America/New_York:20261216T203000
 SUMMARY:Private Screening: “Everest: The Other Side”
 LOCATION:Offsite: Museum of Science Omni IMAX Theater
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 12 spots left\nS
- tatus: You are Confirmed\nEvent URL: https://members.thequinhouse.com/even
- ts/214288\n\n6:30PM Doors Open\, 7:00PM Screening \nJoin fellow members f
- or an offsite screening at the Museum of Science IMAX\, where an extraordi
- nary story of love\, ambition\, and adventure unfolds on the big screen.\n
- \nElite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in lo
- ve while reaching the pinnacle of their sport. Together\, they set their s
- ights on a shared dream: to climb and ski the direct North Face of Mount E
- verest\, one of mountaineering’s most formidable challenges and a ski de
- scent no one had successfully completed. Set against breathtaking Himalaya
- n landscapes\, their story explores the depth of their partnership and the
-  determination that drives them to stake everything on the mountains.\n\nP
- lease note that the evening will begin with opening remarks from Everest
-  Executive Producers Nina and David Fialkow directly followed by the film
-  screening. \n\n*This event is complimentary and reserved for members\, p
- lus one registered guest. Please note that there is no food or drink allow
- ed in the theater so we ask that you enjoy dining and refreshments prior t
- o arrival. We kindly ask that all cancellations be made at least 24 hours 
- prior to the start of the event.
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 8 spots left\nSt
+ atus: You are Confirmed\nEvent URL: https://members.thequinhouse.com/event
+ s/214288\n\n6:30PM Doors Open\, 7:00PM Screening \nJoin fellow members fo
+ r an offsite screening at the Museum of Science IMAX\, where an extraordin
+ ary story of love\, ambition\, and adventure unfolds on the big screen.\n\
+ nElite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in lov
+ e while reaching the pinnacle of their sport. Together\, they set their si
+ ghts on a shared dream: to climb and ski the direct North Face of Mount Ev
+ erest\, one of mountaineering’s most formidable challenges and a ski des
+ cent no one had successfully completed. Set against breathtaking Himalayan
+  landscapes\, their story explores the depth of their partnership and the 
+ determination that drives them to stake everything on the mountains.\n\nPl
+ ease note that the evening will begin with opening remarks from Everest�
+ �Executive Producers Nina and David Fialkow directly followed by the film 
+ screening. \n\n*This event is complimentary and reserved for members\, pl
+ us one registered guest. Please note that there is no food or drink allowe
+ d in the theater so we ask that you enjoy dining and refreshments prior to
+  arrival. We kindly ask that all cancellations be made at least 24 hours p
+ rior to the start of the event.
 URL:https://members.thequinhouse.com/events/214288
 CATEGORIES:The Arts
 END:VEVENT
@@ -260,7 +238,7 @@ DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T193000
 SUMMARY:'Quin Chat: Wealth\, Well Lived: A Workshop in Familial Wealth
 LOCATION:The Muse
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 9 spots left
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 7 spots left
  \nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/21
  5242\n\n6:00PM Reception\, 6:30PM Discussion\nContinuing the Wealth\, Well
   Lived series\, this event explores one of the most meaningful aspects of 
@@ -604,7 +582,7 @@ DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
 SUMMARY:Author's Circle Book Club: "Small World" by Laura Zigman
 LOCATION:The Muse
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 32 spots left\nS
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 20 spots left\nS
  tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21608
  5\n\nBookmark your calendar and settle in for this month’s Author Circle
   Book Club selection\, Small World by Laura Zigman\, a heartfelt and often
@@ -651,25 +629,25 @@ DTSTART;TZID=America/New_York:20270110T164500
 DTEND;TZID=America/New_York:20270110T193000
 SUMMARY:Sunday Screening: SOBER
 LOCATION:The Living Room
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 70 spots left\nS
- tatus: futureSale\nEvent URL: https://members.thequinhouse.com/events/2159
- 58\n\n4:45 Doors Open\, 5:00PM Screening\, 7:15PM Q&A\n\nJoin us for our n
- ext Sunday Screening featuring SOBER\, a feature-length documentary explor
- ing the journey of recovery and the power of community. Set in Los Angeles
- \, the film follows individuals who have overcome addiction and are rebuil
- ding their lives through connection\, fitness\, and shared experiences. It
-  also tells the story of The Phoenix\, a 'Quin Impact Fund nonprofit partn
- er founded by Scott Strode that grew from one man's journey to sobriety in
- to a nationwide movement of more than one million people.\n\nThrough power
- ful personal stories\, SOBER highlights how recovery extends beyond gettin
- g sober to rediscovering strength\, joy\, and a sense of belonging. The fi
- lm celebrates the importance of mutual support and the belief that no one 
- has to navigate recovery alone. Following the screening\, join Scott Strod
- e for a Q&A and a conversation about the film\, the growth of The Phoenix\
- , and the role community can play in the journey toward recovery.\n\n*This
-  event is complimentary and reserved for members only. Theater fare and re
- freshments will be served. We kindly ask that all cancellations be made at
-  least 24 hours prior to the start of the event.
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 39 spots left\nS
+ tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21595
+ 8\n\n4:45 Doors Open\, 5:00PM Screening\, 7:15PM Q&A\n\nJoin us for our ne
+ xt Sunday Screening featuring SOBER\, a feature-length documentary explori
+ ng the journey of recovery and the power of community. Set in Los Angeles\
+ , the film follows individuals who have overcome addiction and are rebuild
+ ing their lives through connection\, fitness\, and shared experiences. It 
+ also tells the story of The Phoenix\, a 'Quin Impact Fund nonprofit partne
+ r founded by Scott Strode that grew from one man's journey to sobriety int
+ o a nationwide movement of more than one million people.\n\nThrough powerf
+ ul personal stories\, SOBER highlights how recovery extends beyond getting
+  sober to rediscovering strength\, joy\, and a sense of belonging. The fil
+ m celebrates the importance of mutual support and the belief that no one h
+ as to navigate recovery alone. Following the screening\, join Scott Strode
+  for a Q&A and a conversation about the film\, the growth of The Phoenix\,
+  and the role community can play in the journey toward recovery.\n\n*This 
+ event is complimentary and reserved for members only. Theater fare and ref
+ reshments will be served. We kindly ask that all cancellations be made at 
+ least 24 hours prior to the start of the event.
 URL:https://members.thequinhouse.com/events/215958
 CATEGORIES:The Arts
 END:VEVENT
