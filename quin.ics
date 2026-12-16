@@ -24,58 +24,31 @@ RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:quin-event-169181@thequinhouse.com
-DTSTAMP:20261215T130000Z
-DTSTART;TZID=America/New_York:20261215T130000
-DTEND;TZID=America/New_York:20261215T150000
-SUMMARY: 90 Minutes of Innovation: The Future at the Nanoscale
-LOCATION:The Pub
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 61 spots lef
- t\nStatus: You are Confirmed\nEvent URL: https://members.thequinhouse.com/
- events/169181\n\n1:00PM Program\, 2:30PM Networking\nWhat if the next big 
- breakthrough is a billionth of a meter (10⁻⁹ meters) in the making?\
- n\nIn the next edition of 90 Minutes of Innovation\, meet Vlad Bulović\, 
- the MIT professor and founding director of MIT.nano whose work on quantum 
- dots helped give today’s flat-screen TVs their vivid color. With more th
- an 100 U.S. patents\, Vlad has spent his career turning discoveries at the
-  nanoscale into technologies we use every day.\n\nModerated by John Werner
- \, venture capitalist\, active member of the MIT community and Forbes AI c
- olumnist\, the conversation will look at what’s next. Could tomorrow’s
-  windows double to generate electricity? What happens when AI\, robotics\,
-  advanced materials\, and nanotechnology converge? And what might we buil
- d when we can engineer matter one molecule at a time?\n\n*This event is co
- mplimentary and reserved for members only. Complimentary light bites and r
- efreshments will be served.  We kindly ask that all cancellations be mad
- e at least 24 hours prior to the start of the event.
-URL:https://members.thequinhouse.com/events/169181
-CATEGORIES:‘Quin Chat
-END:VEVENT
-BEGIN:VEVENT
 UID:quin-event-214288@thequinhouse.com
 DTSTAMP:20261216T183000Z
 DTSTART;TZID=America/New_York:20261216T183000
 DTEND;TZID=America/New_York:20261216T203000
 SUMMARY:Private Screening: “Everest: The Other Side”
 LOCATION:Offsite: Museum of Science Omni IMAX Theater
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 8 spots left\nSt
- atus: You are Confirmed\nEvent URL: https://members.thequinhouse.com/event
- s/214288\n\n6:30PM Doors Open\, 7:00PM Screening \nJoin fellow members fo
- r an offsite screening at the Museum of Science IMAX\, where an extraordin
- ary story of love\, ambition\, and adventure unfolds on the big screen.\n\
- nElite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in lov
- e while reaching the pinnacle of their sport. Together\, they set their si
- ghts on a shared dream: to climb and ski the direct North Face of Mount Ev
- erest\, one of mountaineering’s most formidable challenges and a ski des
- cent no one had successfully completed. Set against breathtaking Himalayan
-  landscapes\, their story explores the depth of their partnership and the 
- determination that drives them to stake everything on the mountains.\n\nPl
- ease note that the evening will begin with opening remarks from Everest�
- �Executive Producers Nina and David Fialkow directly followed by the film 
- screening. \n\n*This event is complimentary and reserved for members\, pl
- us one registered guest. Please note that there is no food or drink allowe
- d in the theater so we ask that you enjoy dining and refreshments prior to
-  arrival. We kindly ask that all cancellations be made at least 24 hours p
- rior to the start of the event.
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 21 spots left\nS
+ tatus: You are Confirmed\nEvent URL: https://members.thequinhouse.com/even
+ ts/214288\n\n6:30PM Doors Open\, 7:00PM Screening \nJoin fellow members f
+ or an offsite screening at the Museum of Science IMAX\, where an extraordi
+ nary story of love\, ambition\, and adventure unfolds on the big screen.\n
+ \nElite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in lo
+ ve while reaching the pinnacle of their sport. Together\, they set their s
+ ights on a shared dream: to climb and ski the direct North Face of Mount E
+ verest\, one of mountaineering’s most formidable challenges and a ski de
+ scent no one had successfully completed. Set against breathtaking Himalaya
+ n landscapes\, their story explores the depth of their partnership and the
+  determination that drives them to stake everything on the mountains.\n\nP
+ lease note that the evening will begin with opening remarks from Everest
+  Executive Producers Nina and David Fialkow directly followed by the film
+  screening. \n\n*This event is complimentary and reserved for members\, p
+ lus one registered guest. Please note that there is no food or drink allow
+ ed in the theater so we ask that you enjoy dining and refreshments prior t
+ o arrival. We kindly ask that all cancellations be made at least 24 hours 
+ prior to the start of the event.
 URL:https://members.thequinhouse.com/events/214288
 CATEGORIES:The Arts
 END:VEVENT
