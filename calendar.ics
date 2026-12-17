@@ -52,7 +52,7 @@ DTSTART;TZID=America/New_York:20261217T180000
 DTEND;TZID=America/New_York:20261217T193000
 SUMMARY:'Quin Chat: Wealth\, Well Lived: A Workshop in Familial Wealth
 LOCATION:The Muse
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 14 spots lef
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 19 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  15242\n\n6:00PM Reception\, 6:30PM Discussion\nContinuing the Wealth\, Wel
  l Lived series\, this event explores one of the most meaningful aspects of
@@ -409,6 +409,24 @@ URL:https://members.thequinhouse.com/events/216020
 CATEGORIES:Food & Beverage
 END:VEVENT
 BEGIN:VEVENT
+UID:quin-event-216708@thequinhouse.com
+DTSTAMP:20270106T183000Z
+DTSTART;TZID=America/New_York:20270106T183000
+DTEND;TZID=America/New_York:20270106T203000
+SUMMARY:Live Music: Alex Minasian 
+LOCATION:The Reading Room
+DESCRIPTION:Category: The Arts\nPrice: Free / Included\nStatus: Available\n
+ Event URL: https://members.thequinhouse.com/events/216708\n\nLet the sultr
+ y sounds of jazz take over as pianist Alex Minasian brings his rich\, time
+ -honored artistry to the stage. Known for his masterful touch and deep rev
+ erence for the jazz tradition\, Minasian delivers a performance that is bo
+ th dynamic and deeply expressive.\n\nSip a cocktail from Little Bar\, sink
+  into the moment\, and let the music carry you away.\n\n*Reservations are 
+ not required. Please be advised that seating is first come\, first served.
+URL:https://members.thequinhouse.com/events/216708
+CATEGORIES:The Arts
+END:VEVENT
+BEGIN:VEVENT
 UID:quin-event-216085@thequinhouse.com
 DTSTAMP:20270106T190000Z
 DTSTART;TZID=America/New_York:20270106T190000
@@ -529,6 +547,51 @@ DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nAvailabili
  limited to those ages 16+ as a courtesy to fellow members.
 URL:https://members.thequinhouse.com/events/207113
 CATEGORIES:Sports & Games
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-216460@thequinhouse.com
+DTSTAMP:20270112T170000Z
+DTSTART;TZID=America/New_York:20270112T170000
+DTEND;TZID=America/New_York:20270112T183000
+SUMMARY:Member Mingle
+LOCATION:The Living Room
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 39 spots lef
+ t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
+ 16460\n\nEase into the week in good company at our weekly Member Mingle\, 
+ a relaxed gathering in The Living Room designed to bring members together.
+  Settle in\, enjoy a selection of charcuterie\, and strike up a conversati
+ on among familiar faces and new connections alike.\n\nWhether you are expa
+ nding your circle\, exchanging ideas\, or simply stopping by for a drink a
+ nd lively conversation\, Member Mingle offers the perfect opportunity to c
+ onnect with the community\, enjoy a bite\, and see where the evening takes
+  you.\n\n*This event is complimentary and reserved for members only. Compl
+ imentary light bites will be served\, with beverages available for purchas
+ e throughout the evening. We kindly ask that all cancellations be made at 
+ least 24 hours prior to the start of the event.
+URL:https://members.thequinhouse.com/events/216460
+CATEGORIES:Member Mixer
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-216707@thequinhouse.com
+DTSTAMP:20270114T110000Z
+DTSTART;TZID=America/New_York:20270114T110000
+DTEND;TZID=America/New_York:20270114T120000
+SUMMARY:Art Tour: The Core Collection 
+LOCATION:Meet in The Lobby
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 38 spots left\nS
+ tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21670
+ 7\n\nJoin The 'Quin’s art collection curator Kate Chertavian for an art 
+ tour focused on the Core Collection. The discussion will begin in Bondo wi
+ th Donald Lipski's spectacular statement chandelier and Christopher Wool's
+  monumental silkscreens and will continue with a thematic exploration of w
+ orks on the grand staircase. With insight into the collaborative process o
+ f creating this incredible collection\, the tour will conclude in the lobb
+ y with artists such as Julie Mehretu\, Andy Warhol\, Cy Twombly\, and Clau
+ de Monet.\n\n*This event is complimentary and reserved for members\, plus 
+ one guest. We kindly ask that all cancellations be made at least 24 hours 
+ prior to the start of the event.
+URL:https://members.thequinhouse.com/events/216707
+CATEGORIES:The Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:quin-event-207114@thequinhouse.com
