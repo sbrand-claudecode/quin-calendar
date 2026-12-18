@@ -24,58 +24,6 @@ RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:quin-event-214562@thequinhouse.com
-DTSTAMP:20261130T090000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261218
-SUMMARY:Wonderfund Gift Drive
-LOCATION:The Lobby
-DESCRIPTION:Category: ‘Quin Impact Fund\nPrice: Free / Included\nStatus: 
- Available\nTime: 9 AM – 5 PM\nEvent URL: https://members.thequinhouse.co
- m/events/214562\n\nBring joy to children in the care of the Department of 
- Children and Families across Massachusetts this holiday season. Wonderfund
- \, in partnership with The 'Quin Impact Fund\, is collecting unwrapped toy
- s from the Wonderfund Amazon Wishlist for their annual holiday gift drive 
- through December 17th. Donations received by Thursday\, December 17th will
-  be delivered in time for Christmas\, ensuring these children experience a
-  magical holiday. Please leave your gift at the designated collection poin
- ts in the Lobby. Thank you for helping make this season brighter by giving
-  back to our community. \n\nClick here to shop the Wonderfund Amazon Wish
- list.
-URL:https://members.thequinhouse.com/events/214562
-CATEGORIES:‘Quin Impact Fund
-END:VEVENT
-BEGIN:VEVENT
-UID:quin-event-215242@thequinhouse.com
-DTSTAMP:20261217T180000Z
-DTSTART;TZID=America/New_York:20261217T180000
-DTEND;TZID=America/New_York:20261217T193000
-SUMMARY:'Quin Chat: Wealth\, Well Lived: A Workshop in Familial Wealth
-LOCATION:The Muse
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 19 spots lef
- t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
- 15242\n\n6:00PM Reception\, 6:30PM Discussion\nContinuing the Wealth\, Wel
- l Lived series\, this event explores one of the most meaningful aspects of
-  family life: navigating the relationship between wealth\, parents\, and c
- hildren. While money plays an important role in shaping family dynamics an
- d future generations\, it can often be a difficult or overlooked topic of 
- conversation.\n\nThrough an interactive\, group-style format\, members wil
- l have the opportunity to explore these conversations\, share perspectives
- \, and discuss the challenges and opportunities that come with navigating 
- wealth as a family. The discussion will be led by Julia Johannsen\, Founde
- r and Executive Director of The Impact Collective\, and Alexys Febonio\, A
- ssociate Director of the Ballentine Partners LLC Center for Family Well-be
- ing and a Senior Client Advisor. They will be joined by Lacy Garcia\, Foun
- der and CEO of Willow. Together\, they will offer thoughtful insights\, pr
- actical guidance\, and fresh perspectives to help members develop new idea
- s and approaches to talking about money across generations.\n*This event i
- s complimentary and reserved for members only. Complimentary light bites a
- nd refreshments will be served. We kindly ask that all cancellations be m
- ade at least 24 hours prior to the start of the event.
-URL:https://members.thequinhouse.com/events/215242
-CATEGORIES:‘Quin Chat
-END:VEVENT
-BEGIN:VEVENT
 UID:quin-event-209684@thequinhouse.com
 DTSTAMP:20261217T190000Z
 DTSTART;VALUE=DATE:20261217
@@ -160,7 +108,7 @@ DTSTART;TZID=America/New_York:20261219T093000
 DTEND;TZID=America/New_York:20261219T103000
 SUMMARY:Kid's Clubhouse: Festive Family Day | Session I
 LOCATION:Bondo
-DESCRIPTION:Category: Holiday\nPrice: Free\nAvailability: 6 spots left\nSta
+DESCRIPTION:Category: Holiday\nPrice: Free\nAvailability: 8 spots left\nSta
  tus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/213
  345\n\nCelebrate the sweetness of the holiday season at The ’Quin with o
  ur annual Festive Family Day! Gather in Bondo for gingerbread house decora
@@ -186,7 +134,7 @@ DTSTART;TZID=America/New_York:20261219T113000
 DTEND;TZID=America/New_York:20261219T123000
 SUMMARY:Kid's Clubhouse: Festive Family Day | Session II
 LOCATION:Bondo
-DESCRIPTION:Category: Holiday\nPrice: Free\nAvailability: 3 spots left\nSta
+DESCRIPTION:Category: Holiday\nPrice: Free\nAvailability: 4 spots left\nSta
  tus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/213
  346\n\nCelebrate the sweetness of the holiday season at The ’Quin with o
  ur annual Festive Family Day! Gather in Bondo for gingerbread house deco
@@ -578,7 +526,7 @@ DTSTART;TZID=America/New_York:20270114T110000
 DTEND;TZID=America/New_York:20270114T120000
 SUMMARY:Art Tour: The Core Collection 
 LOCATION:Meet in The Lobby
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 38 spots left\nS
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 37 spots left\nS
  tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21670
  7\n\nJoin The 'Quin’s art collection curator Kate Chertavian for an art 
  tour focused on the Core Collection. The discussion will begin in Bondo wi
