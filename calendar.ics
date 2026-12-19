@@ -44,58 +44,6 @@ URL:https://members.thequinhouse.com/events/209684
 CATEGORIES:Food & Beverage
 END:VEVENT
 BEGIN:VEVENT
-UID:quin-event-213346@thequinhouse.com
-DTSTAMP:20261219T113000Z
-DTSTART;TZID=America/New_York:20261219T113000
-DTEND;TZID=America/New_York:20261219T123000
-SUMMARY:Kid's Clubhouse: Festive Family Day | Session II
-LOCATION:Bondo
-DESCRIPTION:Category: Holiday\nPrice: Free\nAvailability: 2 spots left\nSta
- tus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/213
- 346\n\nCelebrate the sweetness of the holiday season at The ’Quin with o
- ur annual Festive Family Day! Gather in Bondo for gingerbread house deco
- rating and ornament painting\, led by Wendy Rouillard of Barnaby’s Books
-  & Toys.\n\nLittle ones can let their imaginations - and the icing - run w
- ild as they create festive keepsakes and candy-covered houses. A hot cocoa
-  bar and cookies will add to the holiday cheer\, making for a day of sweet
-  treats\, creativity and time together.\n\n*This event is complimentary an
- d reserved for members\, plus their children aged 6+. Children may remain 
- in the 'House\, attended by a parent until 4:00PM. Please ensure you selec
- t the correct number of children's tickets when registering\, so we may ac
- count for supplies. Adults do not require registration. If you have a larg
- er family (3+ kids) please email happening@thequin.com should you need a
- n additional seat. We kindly ask that all cancellations be made at least 
- 24 hours prior to the start of the event.
-URL:https://members.thequinhouse.com/events/213346
-CATEGORIES:Holiday
-END:VEVENT
-BEGIN:VEVENT
-UID:quin-event-213347@thequinhouse.com
-DTSTAMP:20261219T140000Z
-DTSTART;TZID=America/New_York:20261219T140000
-DTEND;TZID=America/New_York:20261219T150000
-SUMMARY:Kid's Clubhouse: Festive Family Day | Session III
-LOCATION:Bondo
-DESCRIPTION:Category: Holiday\nPrice: Free\nAvailability: 5 spots left\nSta
- tus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/213
- 347\n\nCelebrate the sweetness of the holiday season at The ’Quin with o
- ur annual Festive Family Day! Gather in Bondo for gingerbread house deco
- rating and ornament painting\, led by Wendy Rouillard of Barnaby’s Books
-  & Toys.\n\nLittle ones can let their imaginations - and the icing - run w
- ild as they create festive keepsakes and candy-covered houses. A hot cocoa
-  bar and cookies will add to the holiday cheer\, making for a day of sweet
-  treats\, creativity and time together.\n\n*This event is complimentary an
- d reserved for members\, plus their children aged 6+. Children may remain 
- in the 'House\, attended by a parent until 4:00PM. Please ensure you selec
- t the correct number of children's tickets when registering\, so we may ac
- count for supplies. Adults do not require registration. If you have a larg
- er family (3+ kids) please email happening@thequin.com should you need a
- n additional seat. We kindly ask that all cancellations be made at least 
- 24 hours prior to the start of the event.
-URL:https://members.thequinhouse.com/events/213347
-CATEGORIES:Holiday
-END:VEVENT
-BEGIN:VEVENT
 UID:quin-event-207110@thequinhouse.com
 DTSTAMP:20261223T193000Z
 DTSTART;TZID=America/New_York:20261223T193000
@@ -373,7 +321,7 @@ DTEND;TZID=America/New_York:20270109T130000
 SUMMARY: Serendipity Brunch
 LOCATION:The Muse
 DESCRIPTION:Category: Food & Beverage\, Member Mixer\nPrice: $65.00 per per
- son\nAvailability: 9 spots left\nStatus: Available\nEvent URL: https://mem
+ son\nAvailability: 5 spots left\nStatus: Available\nEvent URL: https://mem
  bers.thequinhouse.com/events/216703\n\nLooking for new connections in the 
  New Year? Join us for a Serendipity Saturday Brunch that invites members t
  o enjoy great conversation\, in good company. Set in The Muse\, the mornin
@@ -397,7 +345,7 @@ DTSTART;TZID=America/New_York:20270110T164500
 DTEND;TZID=America/New_York:20270110T193000
 SUMMARY:Sunday Screening: SOBER
 LOCATION:The Living Room
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 27 spots left\nS
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 25 spots left\nS
  tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21595
  8\n\n4:45 Doors Open\, 5:00PM Screening\, 7:15PM Q&A\n\nJoin us for our ne
  xt Sunday Screening featuring SOBER\, a feature-length documentary explori
@@ -473,7 +421,7 @@ DTEND;TZID=America/New_York:20270112T130000
 SUMMARY:'Quin Chat: Longevity Starts Now
 LOCATION:The Pub
 DESCRIPTION:Category: Health & Wellness\nPrice: $35.00 per person\nAvailabi
- lity: 15 spots left\nStatus: Available\nEvent URL: https://members.thequin
+ lity: 10 spots left\nStatus: Available\nEvent URL: https://members.thequin
  house.com/events/216739\n\n11:30AM Luncheon Buffet\, 12:00PM Discussion\nT
  he choices we make today can shape how we feel and function for years to c
  ome. Join us for a ’Quin Chat on longevity\, from recognizing the signal
@@ -868,23 +816,22 @@ DTSTART;TZID=America/New_York:20270324T193000
 DTEND;TZID=America/New_York:20270324T220000
 SUMMARY:'Quin Suite: Celtics vs. Spurs
 LOCATION:Offsite - TD Garden
-DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nAvailabili
- ty: 3 spots left\nStatus: Available\nEvent URL: https://members.thequinhou
- se.com/events/207123\n\nBring your Celtics pride as Victor Wembanyama and 
- the San Antonio Spurs come to town! Join fellow members in The ’Quin Sui
- te (#524) at TD Garden to cheer on the Celtics as they take on the Spurs i
- n an exciting cross-conference matchup featuring one of the NBA’s most e
- xciting young talents. Enjoy all the action from the comfort of your priva
- te suite!\n\nFrom the opening tip to the final buzzer\, enjoy incredible v
- iews of the action\, light game day bites\, and an assortment of refreshme
- nts\, including wine\, beer\, and seltzer. Wear your green and settle in f
- or a night at the Garden.\n\n*A pair of 'Quin suite seats is available for
-  $995 total ($497.50 per ticket). Individual suite tickets are available f
- or bar stool / standing access only\, offered at a reduced price of $475 p
- er ticket. Suite tickets are non-refundable and are non-transferable. Memb
- ers may purchase tickets for up to 3 guests and are required to accompany 
- them at all times. The suite is limited to those ages 16+ as a courtesy to
-  fellow members.
+DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nStatus: so
+ ldOut\nEvent URL: https://members.thequinhouse.com/events/207123\n\nBring 
+ your Celtics pride as Victor Wembanyama and the San Antonio Spurs come to 
+ town! Join fellow members in The ’Quin Suite (#524) at TD Garden to chee
+ r on the Celtics as they take on the Spurs in an exciting cross-conference
+  matchup featuring one of the NBA’s most exciting young talents. Enjoy a
+ ll the action from the comfort of your private suite!\n\nFrom the opening 
+ tip to the final buzzer\, enjoy incredible views of the action\, light gam
+ e day bites\, and an assortment of refreshments\, including wine\, beer\, 
+ and seltzer. Wear your green and settle in for a night at the Garden.\n\n*
+ A pair of 'Quin suite seats is available for $995 total ($497.50 per ticke
+ t). Individual suite tickets are available for bar stool / standing access
+  only\, offered at a reduced price of $475 per ticket. Suite tickets are n
+ on-refundable and are non-transferable. Members may purchase tickets for u
+ p to 3 guests and are required to accompany them at all times. The suite i
+ s limited to those ages 16+ as a courtesy to fellow members.
 URL:https://members.thequinhouse.com/events/207123
 CATEGORIES:Sports & Games
 END:VEVENT
