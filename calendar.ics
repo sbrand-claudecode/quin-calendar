@@ -44,32 +44,6 @@ URL:https://members.thequinhouse.com/events/209684
 CATEGORIES:Food & Beverage
 END:VEVENT
 BEGIN:VEVENT
-UID:quin-event-213345@thequinhouse.com
-DTSTAMP:20261219T093000Z
-DTSTART;TZID=America/New_York:20261219T093000
-DTEND;TZID=America/New_York:20261219T103000
-SUMMARY:Kid's Clubhouse: Festive Family Day | Session I
-LOCATION:Bondo
-DESCRIPTION:Category: Holiday\nPrice: Free\nAvailability: 10 spots left\nSt
- atus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/21
- 3345\n\nCelebrate the sweetness of the holiday season at The ’Quin with 
- our annual Festive Family Day! Gather in Bondo for gingerbread house decor
- ating and ornament painting\, led by Wendy Rouillard of Barnaby’s Books 
- & Toys.\n\nLittle ones can let their imaginations - and the icing - run wi
- ld as they create festive keepsakes and candy-covered houses. A hot cocoa 
- bar and cookies will add to the holiday cheer\, making for a day of sweet 
- treats\, creativity and time together.\n\n*This event is complimentary and
-  reserved for members\, plus their children aged 6+. Children may remain i
- n the 'House\, attended by a parent until 4:00PM. Please ensure you select
-  the correct number of children's tickets when registering\, so we may acc
- ount for supplies. Adults do not require registration. If you have a large
- r family (3+ kids) please email happening@thequin.com should you need an
-  additional seat. We kindly ask that all cancellations be made at least 2
- 4 hours prior to the start of the event.
-URL:https://members.thequinhouse.com/events/213345
-CATEGORIES:Holiday
-END:VEVENT
-BEGIN:VEVENT
 UID:quin-event-213346@thequinhouse.com
 DTSTAMP:20261219T113000Z
 DTSTART;TZID=America/New_York:20261219T113000
@@ -399,20 +373,20 @@ DTEND;TZID=America/New_York:20270109T130000
 SUMMARY: Serendipity Brunch
 LOCATION:The Muse
 DESCRIPTION:Category: Food & Beverage\, Member Mixer\nPrice: $65.00 per per
- son\nAvailability: 12 spots left\nStatus: Available\nEvent URL: https://me
- mbers.thequinhouse.com/events/216703\n\nLooking for new connections in the
-  New Year? Join us for a Serendipity Saturday Brunch that invites members 
- to enjoy great conversation\, in good company. Set in The Muse\, the morni
- ng unfolds with an easy rhythm—a thoughtful menu\, enthusiastic members\
- , and a curated card deck of conversation prompts to inspire connections.\
- n\nBrunch will be served family-style\, featuring pastries\, fruit\, and p
- arfaits to begin\, followed by a choice of entrée and generous sides. Mim
- osas and Bloody Marys will be available throughout.\n\nSpend the morning a
- t The 'House\, unhurried\, social\, and effortlessly enjoyable.\n\n*Ticket
- s are $65 per person\, plus tax\, and are reserved for members only. Cance
- llations within 48 hours of the event\, or failure to attend\, will be cha
- rged in full. Please inform us of any dietary needs or restrictions by ema
- iling happening@thequin.com at least 72 hours prior to the event.
+ son\nAvailability: 9 spots left\nStatus: Available\nEvent URL: https://mem
+ bers.thequinhouse.com/events/216703\n\nLooking for new connections in the 
+ New Year? Join us for a Serendipity Saturday Brunch that invites members t
+ o enjoy great conversation\, in good company. Set in The Muse\, the mornin
+ g unfolds with an easy rhythm—a thoughtful menu\, enthusiastic members\,
+  and a curated card deck of conversation prompts to inspire connections.\n
+ \nBrunch will be served family-style\, featuring pastries\, fruit\, and pa
+ rfaits to begin\, followed by a choice of entrée and generous sides. Mimo
+ sas and Bloody Marys will be available throughout.\n\nSpend the morning at
+  The 'House\, unhurried\, social\, and effortlessly enjoyable.\n\n*Tickets
+  are $65 per person\, plus tax\, and are reserved for members only. Cancel
+ lations within 48 hours of the event\, or failure to attend\, will be char
+ ged in full. Please inform us of any dietary needs or restrictions by emai
+ ling happening@thequin.com at least 72 hours prior to the event.
 URL:https://members.thequinhouse.com/events/216703
 CATEGORIES:Food & Beverage,Member Mixer
 END:VEVENT
@@ -423,7 +397,7 @@ DTSTART;TZID=America/New_York:20270110T164500
 DTEND;TZID=America/New_York:20270110T193000
 SUMMARY:Sunday Screening: SOBER
 LOCATION:The Living Room
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 26 spots left\nS
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 27 spots left\nS
  tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21595
  8\n\n4:45 Doors Open\, 5:00PM Screening\, 7:15PM Q&A\n\nJoin us for our ne
  xt Sunday Screening featuring SOBER\, a feature-length documentary explori
@@ -499,7 +473,7 @@ DTEND;TZID=America/New_York:20270112T130000
 SUMMARY:'Quin Chat: Longevity Starts Now
 LOCATION:The Pub
 DESCRIPTION:Category: Health & Wellness\nPrice: $35.00 per person\nAvailabi
- lity: 22 spots left\nStatus: Available\nEvent URL: https://members.thequin
+ lity: 15 spots left\nStatus: Available\nEvent URL: https://members.thequin
  house.com/events/216739\n\n11:30AM Luncheon Buffet\, 12:00PM Discussion\nT
  he choices we make today can shape how we feel and function for years to c
  ome. Join us for a ’Quin Chat on longevity\, from recognizing the signal
@@ -603,7 +577,7 @@ DTSTART;TZID=America/New_York:20270114T110000
 DTEND;TZID=America/New_York:20270114T120000
 SUMMARY:Art Tour: The Core Collection 
 LOCATION:Meet in The Lobby
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 31 spots left\nS
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 30 spots left\nS
  tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21670
  7\n\nJoin The 'Quin’s art collection curator Kate Chertavian for an art 
  tour focused on the Core Collection. The discussion will begin in Bondo wi
