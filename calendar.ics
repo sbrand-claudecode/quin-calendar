@@ -44,45 +44,6 @@ URL:https://members.thequinhouse.com/events/209684
 CATEGORIES:Food & Beverage
 END:VEVENT
 BEGIN:VEVENT
-UID:quin-event-209698@thequinhouse.com
-DTSTAMP:20261218T180000Z
-DTSTART;TZID=America/New_York:20261218T180000
-DTEND;TZID=America/New_York:20261218T200000
-SUMMARY:Member Mixer: A Velvet Toast
-LOCATION:Scottie's
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nStatus: Waitlist Only\nEve
- nt URL: https://members.thequinhouse.com/events/209698\n\nCelebrate the se
- ason in style at The ‘Quin House\, where an evening of elegance and indu
- lgence awaits. Don your finest velvet attire and enjoy the festive sparkle
-  of champagne as you mingle\, unwind\, and make new connections. With a wa
- rm\, welcoming atmosphere and a touch of sophistication\, this is the perf
- ect opportunity to toast to the season in style.\n\n*This event is complim
- entary and reserved for members only. Complimentary light bites and a glas
- s of champagne will be offered\, with a cash bar available for additional 
- beverages. We kindly ask that all cancellations be made at least 24 hours 
- prior to the start of the event.
-URL:https://members.thequinhouse.com/events/209698
-CATEGORIES:Member Mixer
-END:VEVENT
-BEGIN:VEVENT
-UID:quin-event-214781@thequinhouse.com
-DTSTAMP:20261218T193000Z
-DTSTART;TZID=America/New_York:20261218T193000
-DTEND;TZID=America/New_York:20261218T213000
-SUMMARY:Watch Party: Celtics vs Jazz
-LOCATION:The Pub
-DESCRIPTION:Category: Sports & Games\nPrice: Free / Included\nStatus: Avail
- able\nEvent URL: https://members.thequinhouse.com/events/214781\n\nHead to
-  The Pub as the Celtics take on the Utah Jazz! Catch all the action with e
- very screen tuned in to live game coverage. Gather your fellow fans\, enjo
- y some Pub favorites and a cold beer on tap\, and show your Celtics pride 
- as you cheer the team on to victory. There's no better place to enjoy a ni
- ght of basketball than with fellow members!\n\nReservations are recommende
- d as seating is first come first serve.
-URL:https://members.thequinhouse.com/events/214781
-CATEGORIES:Sports & Games
-END:VEVENT
-BEGIN:VEVENT
 UID:quin-event-215243@thequinhouse.com
 DTSTAMP:20261218T210000Z
 DTSTART;VALUE=DATE:20261218
@@ -160,7 +121,7 @@ DTSTART;TZID=America/New_York:20261219T140000
 DTEND;TZID=America/New_York:20261219T150000
 SUMMARY:Kid's Clubhouse: Festive Family Day | Session III
 LOCATION:Bondo
-DESCRIPTION:Category: Holiday\nPrice: Free\nAvailability: 2 spots left\nSta
+DESCRIPTION:Category: Holiday\nPrice: Free\nAvailability: 5 spots left\nSta
  tus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/213
  347\n\nCelebrate the sweetness of the holiday season at The ’Quin with o
  ur annual Festive Family Day! Gather in Bondo for gingerbread house deco
@@ -381,7 +342,7 @@ DTSTART;TZID=America/New_York:20270106T190000
 DTEND;TZID=America/New_York:20270106T200000
 SUMMARY:Author's Circle Book Club: "Small World" by Laura Zigman
 LOCATION:The Muse
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 8 spots left\nSt
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 6 spots left\nSt
  atus: Available\nEvent URL: https://members.thequinhouse.com/events/216085
  \n\nBookmark your calendar and settle in for this month’s Author Circle 
  Book Club selection\, Small World by Laura Zigman\, a heartfelt and often 
@@ -457,7 +418,7 @@ DTEND;TZID=America/New_York:20270109T130000
 SUMMARY: Serendipity Brunch
 LOCATION:The Muse
 DESCRIPTION:Category: Food & Beverage\, Member Mixer\nPrice: $65.00 per per
- son\nAvailability: 16 spots left\nStatus: Available\nEvent URL: https://me
+ son\nAvailability: 13 spots left\nStatus: Available\nEvent URL: https://me
  mbers.thequinhouse.com/events/216703\n\nLooking for new connections in the
   New Year? Join us for a Serendipity Saturday Brunch that invites members 
  to enjoy great conversation\, in good company. Set in The Muse\, the morni
@@ -481,7 +442,7 @@ DTSTART;TZID=America/New_York:20270110T164500
 DTEND;TZID=America/New_York:20270110T193000
 SUMMARY:Sunday Screening: SOBER
 LOCATION:The Living Room
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 28 spots left\nS
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 27 spots left\nS
  tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21595
  8\n\n4:45 Doors Open\, 5:00PM Screening\, 7:15PM Q&A\n\nJoin us for our ne
  xt Sunday Screening featuring SOBER\, a feature-length documentary explori
@@ -557,7 +518,7 @@ DTEND;TZID=America/New_York:20270112T130000
 SUMMARY:'Quin Chat: Longevity Starts Now
 LOCATION:The Pub
 DESCRIPTION:Category: Health & Wellness\nPrice: $35.00 per person\nAvailabi
- lity: 58 spots left\nStatus: Available\nEvent URL: https://members.thequin
+ lity: 25 spots left\nStatus: Available\nEvent URL: https://members.thequin
  house.com/events/216739\n\n11:30AM Luncheon Buffet\, 12:00PM Discussion\nT
  he choices we make today can shape how we feel and function for years to c
  ome. Join us for a ’Quin Chat on longevity\, from recognizing the signal
@@ -583,7 +544,7 @@ DTSTART;TZID=America/New_York:20270112T170000
 DTEND;TZID=America/New_York:20270112T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 36 spots lef
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 35 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  16460\n\nEase into the week in good company at our weekly Member Mingle\, 
  a relaxed gathering in The Living Room designed to bring members together.
@@ -661,7 +622,7 @@ DTSTART;TZID=America/New_York:20270114T110000
 DTEND;TZID=America/New_York:20270114T120000
 SUMMARY:Art Tour: The Core Collection 
 LOCATION:Meet in The Lobby
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 33 spots left\nS
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 31 spots left\nS
  tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21670
  7\n\nJoin The 'Quin’s art collection curator Kate Chertavian for an art 
  tour focused on the Core Collection. The discussion will begin in Bondo wi
