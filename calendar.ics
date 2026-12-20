@@ -24,26 +24,6 @@ RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:quin-event-209684@thequinhouse.com
-DTSTAMP:20261217T190000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261220
-SUMMARY:Dessert Trolley 
-LOCATION:The Reading Room
-DESCRIPTION:Category: Food & Beverage\nPrice: Free / Included\nStatus: Avai
- lable\nTime: 7 PM – 10 PM\nEvent URL: https://members.thequinhouse.com/e
- vents/209684\n\nEnd the evening with a nightcap in The Reading Room\, wher
- e The ’Quin’s pastry team presents a festive dessert trolley inspired 
- by the season’s most beloved flavors.\n\nDiscover a rotating assortment 
- of indulgent treats\, with warming spices\, rich chocolate and bright citr
- us lending a holiday flourish to each creation. Nostalgic flavors meet The
-  ’Quin’s signature touch\, offering something tempting with every pass
-  of the cart.\n\nWith tableside service and a touch of ceremony\, it’s a
-  sweet invitation to linger a little longer and savor the season.
-URL:https://members.thequinhouse.com/events/209684
-CATEGORIES:Food & Beverage
-END:VEVENT
-BEGIN:VEVENT
 UID:quin-event-207110@thequinhouse.com
 DTSTAMP:20261223T193000Z
 DTSTART;TZID=America/New_York:20261223T193000
@@ -345,7 +325,7 @@ DTSTART;TZID=America/New_York:20270110T164500
 DTEND;TZID=America/New_York:20270110T193000
 SUMMARY:Sunday Screening: SOBER
 LOCATION:The Living Room
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 25 spots left\nS
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 24 spots left\nS
  tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21595
  8\n\n4:45 Doors Open\, 5:00PM Screening\, 7:15PM Q&A\n\nJoin us for our ne
  xt Sunday Screening featuring SOBER\, a feature-length documentary explori
@@ -374,7 +354,7 @@ DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T210000
 SUMMARY:Community Table
 LOCATION:Café Q
-DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 11 spots 
+DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 10 spots 
  left\nStatus: Available\nEvent URL: https://members.thequinhouse.com/event
  s/216674\n\nEase into the week around the table with the return of Café Q
  ’s Community Table. Designed for members looking to meet new faces and m
@@ -421,7 +401,7 @@ DTEND;TZID=America/New_York:20270112T130000
 SUMMARY:'Quin Chat: Longevity Starts Now
 LOCATION:The Pub
 DESCRIPTION:Category: Health & Wellness\nPrice: $35.00 per person\nAvailabi
- lity: 7 spots left\nStatus: Available\nEvent URL: https://members.thequinh
+ lity: 5 spots left\nStatus: Available\nEvent URL: https://members.thequinh
  ouse.com/events/216739\n\n11:30AM Luncheon Buffet\, 12:00PM Discussion\nTh
  e choices we make today can shape how we feel and function for years to co
  me. Join us for a ’Quin Chat on longevity\, from recognizing the signals
@@ -447,7 +427,7 @@ DTSTART;TZID=America/New_York:20270112T170000
 DTEND;TZID=America/New_York:20270112T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 35 spots lef
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 34 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  16460\n\nEase into the week in good company at our weekly Member Mingle\, 
  a relaxed gathering in The Living Room designed to bring members together.
