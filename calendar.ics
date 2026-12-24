@@ -24,30 +24,6 @@ RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:quin-event-207110@thequinhouse.com
-DTSTAMP:20261223T193000Z
-DTSTART;TZID=America/New_York:20261223T193000
-DTEND;TZID=America/New_York:20261223T220000
-SUMMARY:'Quin Suite: Celtics vs. Trail Blazers
-LOCATION:Offsite - TD Garden
-DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nStatus: so
- ldOut\nEvent URL: https://members.thequinhouse.com/events/207110\n\nSpend 
- an evening at the Garden as the Celtics take the court against Portland. J
- oin fellow members in The ’Quin Suite (#524) as the Celtics face off aga
- inst the Portland Trailblazers for an exciting regular-season matchup.\n
- \nAll suite ticket options include incredible views of the on-court action
-  and light gameday bites and an assortment of refreshments including wine
- \, beer and seltzer. Are you game?\n\n*A pair of 'Quin suite seats is avai
- lable for $995 total ($497.50 per ticket). Individual suite tickets are a
- vailable for bar stool / standing access only\, offered at a reduced price
-  of $475 per ticket. Suite tickets are non-refundable and are non-transfe
- rable. Members may purchase tickets for up to 3 guests and are required to
-  accompany them at all times. The suite is limited to those ages 16+ as a 
- courtesy to fellow members.
-URL:https://members.thequinhouse.com/events/207110
-CATEGORIES:Sports & Games
-END:VEVENT
-BEGIN:VEVENT
 UID:quin-event-207112@thequinhouse.com
 DTSTAMP:20261225T143000Z
 DTSTART;TZID=America/New_York:20261225T143000
@@ -324,7 +300,7 @@ DTSTART;TZID=America/New_York:20270110T164500
 DTEND;TZID=America/New_York:20270110T193000
 SUMMARY:Sunday Screening: SOBER
 LOCATION:The Living Room
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 14 spots left\nS
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 12 spots left\nS
  tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21595
  8\n\n4:45 Doors Open\, 5:00PM Screening\, 7:15PM Q&A\n\nJoin us for our ne
  xt Sunday Screening featuring SOBER\, a feature-length documentary explori
@@ -449,7 +425,7 @@ DTSTART;TZID=America/New_York:20270113T173000
 DTEND;TZID=America/New_York:20270113T190000
 SUMMARY:'Quin Chat: Insight Into Compassion with Harvard Divinity School
 LOCATION:The Muse
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 19 spots lef
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 17 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  16740\n\n5:30PM Reception\, 6:00PM Discussion\nJoin us for a special eveni
  ng exploring Insight Into Compassion\, a new Harvard Divinity School progr
