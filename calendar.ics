@@ -24,27 +24,6 @@ RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:quin-event-214782@thequinhouse.com
-DTSTAMP:20261226T190000Z
-DTSTART;TZID=America/New_York:20261226T190000
-DTEND;TZID=America/New_York:20261226T210000
-SUMMARY:Watch Party: Bruins vs Islanders 
-LOCATION:The Pub
-DESCRIPTION:Category: Sports & Games\nPrice: Free / Included\nStatus: Avail
- able\nEvent URL: https://members.thequinhouse.com/events/214782\n\nGrab a 
- seat in The Pub and get ready for an exciting night of hockey as the Bruin
- s take on the New York Islanders! Catch every moment of the action with al
- l screens tuned in to live game coverage and the best seats in town waitin
- g for members. Gather your fellow fans\, show your Black and Gold pride\, 
- and enjoy an evening filled with great hockey\, food\, and team spirit. Pa
- ir the game with some of your favorite Pub menu items and a cold beer fres
- h from the tap as you cheer the Bruins on to victory. There's no better pl
- ace to enjoy a night of hockey than surrounded by fellow members!\n\nReser
- vations are recommended as seating is first come first serve.
-URL:https://members.thequinhouse.com/events/214782
-CATEGORIES:Sports & Games
-END:VEVENT
-BEGIN:VEVENT
 UID:quin-event-216019@thequinhouse.com
 DTSTAMP:20261231T170000Z
 DTSTART;VALUE=DATE:20261231
@@ -401,7 +380,7 @@ DTSTART;TZID=America/New_York:20270113T173000
 DTEND;TZID=America/New_York:20270113T190000
 SUMMARY:'Quin Chat: Insight Into Compassion with Harvard Divinity School
 LOCATION:The Muse
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 15 spots lef
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 14 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  16740\n\n5:30PM Reception\, 6:00PM Discussion\nJoin us for a special eveni
  ng exploring Insight Into Compassion\, a new Harvard Divinity School progr
