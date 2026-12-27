@@ -255,7 +255,7 @@ DTSTART;TZID=America/New_York:20270110T164500
 DTEND;TZID=America/New_York:20270110T193000
 SUMMARY:Sunday Screening: SOBER
 LOCATION:The Living Room
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 12 spots left\nS
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 10 spots left\nS
  tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21595
  8\n\n4:45 Doors Open\, 5:00PM Screening\, 7:15PM Q&A\n\nJoin us for our ne
  xt Sunday Screening featuring SOBER\, a feature-length documentary explori
@@ -284,7 +284,7 @@ DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T210000
 SUMMARY:Community Table
 LOCATION:Café Q
-DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 5 spots l
+DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 4 spots l
  eft\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events
  /216674\n\nEase into the week around the table with the return of Café Q�
  ��s Community Table. Designed for members looking to meet new faces and ma
@@ -357,7 +357,7 @@ DTSTART;TZID=America/New_York:20270112T170000
 DTEND;TZID=America/New_York:20270112T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 23 spots lef
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 22 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  16460\n\nEase into the week in good company at our weekly Member Mingle\, 
  a relaxed gathering in The Living Room designed to bring members together.
@@ -380,7 +380,7 @@ DTSTART;TZID=America/New_York:20270113T173000
 DTEND;TZID=America/New_York:20270113T190000
 SUMMARY:'Quin Chat: Insight Into Compassion with Harvard Divinity School
 LOCATION:The Muse
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 14 spots lef
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 11 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  16740\n\n5:30PM Reception\, 6:00PM Discussion\nJoin us for a special eveni
  ng exploring Insight Into Compassion\, a new Harvard Divinity School progr
@@ -435,18 +435,18 @@ DTSTART;TZID=America/New_York:20270114T110000
 DTEND;TZID=America/New_York:20270114T120000
 SUMMARY:Art Tour: The Core Collection 
 LOCATION:Meet in The Lobby
-DESCRIPTION:Category: The Arts\nPrice: Free\nStatus: Waitlist Only\nEvent U
- RL: https://members.thequinhouse.com/events/216707\n\nJoin The 'Quin’s a
- rt collection curator Kate Chertavian for an art tour focused on the Core 
- Collection. The discussion will begin in Bondo with Donald Lipski's specta
- cular statement chandelier and Christopher Wool's monumental silkscreens a
- nd will continue with a thematic exploration of works on the grand stairca
- se. With insight into the collaborative process of creating this incredibl
- e collection\, the tour will conclude in the lobby with artists such as Ju
- lie Mehretu\, Andy Warhol\, Cy Twombly\, and Claude Monet.\n\n*This event 
- is complimentary and reserved for members\, plus one guest. We kindly ask 
- that all cancellations be made at least 24 hours prior to the start of the
-  event.
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 1 spot left\nSta
+ tus: Waitlist Only\nEvent URL: https://members.thequinhouse.com/events/216
+ 707\n\nJoin The 'Quin’s art collection curator Kate Chertavian for an ar
+ t tour focused on the Core Collection. The discussion will begin in Bondo 
+ with Donald Lipski's spectacular statement chandelier and Christopher Wool
+ 's monumental silkscreens and will continue with a thematic exploration of
+  works on the grand staircase. With insight into the collaborative process
+  of creating this incredible collection\, the tour will conclude in the lo
+ bby with artists such as Julie Mehretu\, Andy Warhol\, Cy Twombly\, and Cl
+ aude Monet.\n\n*This event is complimentary and reserved for members\, plu
+ s one guest. We kindly ask that all cancellations be made at least 24 hour
+ s prior to the start of the event.
 URL:https://members.thequinhouse.com/events/216707
 CATEGORIES:The Arts
 END:VEVENT
