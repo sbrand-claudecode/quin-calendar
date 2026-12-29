@@ -284,18 +284,18 @@ DTSTART;TZID=America/New_York:20270111T180000
 DTEND;TZID=America/New_York:20270111T210000
 SUMMARY:Community Table
 LOCATION:Café Q
-DESCRIPTION:Category: Food & Beverage\nPrice: Free\nAvailability: 2 spots l
- eft\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events
- /216674\n\nEase into the week around the table with the return of Café Q�
- ��s Community Table. Designed for members looking to meet new faces and ma
- ke new connections\, the evening brings together good food and engaging co
- nversation in a relaxed\, convivial setting. Take a seat\, share a meal\, 
- and see where the conversation leads.\n\n*This event is reserved for membe
- rs only. An advance charge of $24 per member contributes to communal appet
- izers available upon seating. Members are responsible for à la carte entr
- ées\, desserts\, and beverages\, plus taxes and fees. Cancellations made 
- within 24 hours of the event\, or failure to attend will be subject to the
-  Café Q's surcharge policy.
+DESCRIPTION:Category: Food & Beverage\nPrice: Free\nStatus: Waitlist Only\n
+ Event URL: https://members.thequinhouse.com/events/216674\n\nEase into the
+  week around the table with the return of Café Q’s Community Table. Des
+ igned for members looking to meet new faces and make new connections\, the
+  evening brings together good food and engaging conversation in a relaxed\
+ , convivial setting. Take a seat\, share a meal\, and see where the conver
+ sation leads.\n\n*This event is reserved for members only. An advance char
+ ge of $24 per member contributes to communal appetizers available upon sea
+ ting. Members are responsible for à la carte entrées\, desserts\, and be
+ verages\, plus taxes and fees. Cancellations made within 24 hours of the e
+ vent\, or failure to attend will be subject to the Café Q's surcharge pol
+ icy.
 URL:https://members.thequinhouse.com/events/216674
 CATEGORIES:Food & Beverage
 END:VEVENT
@@ -380,7 +380,7 @@ DTSTART;TZID=America/New_York:20270113T173000
 DTEND;TZID=America/New_York:20270113T190000
 SUMMARY:'Quin Chat: Insight Into Compassion with Harvard Divinity School
 LOCATION:The Muse
-DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 6 spots left
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 5 spots left
  \nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/21
  6740\n\n5:30PM Reception\, 6:00PM Discussion\nJoin us for a special evenin
  g exploring Insight Into Compassion\, a new Harvard Divinity School progra
@@ -451,6 +451,29 @@ URL:https://members.thequinhouse.com/events/216707
 CATEGORIES:The Arts
 END:VEVENT
 BEGIN:VEVENT
+UID:quin-event-216461@thequinhouse.com
+DTSTAMP:20270119T170000Z
+DTSTART;TZID=America/New_York:20270119T170000
+DTEND;TZID=America/New_York:20270119T183000
+SUMMARY:Member Mingle
+LOCATION:The Living Room
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 39 spots lef
+ t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
+ 16461\n\nEase into the week in good company at our weekly Member Mingle\, 
+ a relaxed gathering in The Living Room designed to bring members together.
+  Settle in\, enjoy a selection of charcuterie\, and strike up a conversati
+ on among familiar faces and new connections alike.\n\nWhether you are expa
+ nding your circle\, exchanging ideas\, or simply stopping by for a drink a
+ nd lively conversation\, Member Mingle offers the perfect opportunity to c
+ onnect with the community\, enjoy a bite\, and see where the evening takes
+  you.\n\n*This event is complimentary and reserved for members only. Compl
+ imentary light bites will be served\, with beverages available for purchas
+ e throughout the evening. We kindly ask that all cancellations be made at 
+ least 24 hours prior to the start of the event.
+URL:https://members.thequinhouse.com/events/216461
+CATEGORIES:Member Mixer
+END:VEVENT
+BEGIN:VEVENT
 UID:quin-event-207114@thequinhouse.com
 DTSTAMP:20270121T193000Z
 DTSTART;TZID=America/New_York:20270121T193000
@@ -475,6 +498,79 @@ DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nStatus: so
  .
 URL:https://members.thequinhouse.com/events/207114
 CATEGORIES:Sports & Games
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-216462@thequinhouse.com
+DTSTAMP:20270126T170000Z
+DTSTART;TZID=America/New_York:20270126T170000
+DTEND;TZID=America/New_York:20270126T183000
+SUMMARY:Member Mingle
+LOCATION:The Living Room
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 40 spots lef
+ t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
+ 16462\n\nEase into the week in good company at our weekly Member Mingle\, 
+ a relaxed gathering in The Living Room designed to bring members together.
+  Settle in\, enjoy a selection of charcuterie\, and strike up a conversati
+ on among familiar faces and new connections alike.\n\nWhether you are expa
+ nding your circle\, exchanging ideas\, or simply stopping by for a drink a
+ nd lively conversation\, Member Mingle offers the perfect opportunity to c
+ onnect with the community\, enjoy a bite\, and see where the evening takes
+  you.\n\n*This event is complimentary and reserved for members only. Compl
+ imentary light bites will be served\, with beverages available for purchas
+ e throughout the evening. We kindly ask that all cancellations be made at 
+ least 24 hours prior to the start of the event.
+URL:https://members.thequinhouse.com/events/216462
+CATEGORIES:Member Mixer
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-216465@thequinhouse.com
+DTSTAMP:20270126T180000Z
+DTSTART;TZID=America/New_York:20270126T180000
+DTEND;TZID=America/New_York:20270126T190000
+SUMMARY:Stand Up Comedy: Kelly MacFarland | 6:00PM Show
+LOCATION:Scottie's
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 120 spots left\n
+ Status: Available\nEvent URL: https://members.thequinhouse.com/events/2164
+ 65\n\nGet ready for an evening of laughs as we welcome Kelly MacFarland as
+  the headliner for our next Night of Stand-Up Comedy! A Boston-based comed
+ ian\, writer and actress\, Kelly has appeared on Comedy Central\, NBC’s 
+ Last Comic Standing\, The Today Show and AXS Gotham Comedy LIVE. A first-p
+ lace winner in the professional category of the 2016 Ladies of Laughter co
+ mpetition\, Kelly brings her sharp wit\, candid storytelling and relatable
+  humor to the stage.\n\nJoin us for a drink at the bar beginning at 5:30 p
+ .m. before settling in for the show. Seating is first come\, first served\
+ , so arrive early\, grab your spot and make an evening of it with a burger
+  and beer at The Pub after the show.\n\n*This event is complimentary and r
+ eserved for members only. Complimentary light bites and refreshments will 
+ be served. Cancellations made within 24 hours of the event\, or failure to
+  attend\, will result in a $25 charge.
+URL:https://members.thequinhouse.com/events/216465
+CATEGORIES:The Arts
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-216467@thequinhouse.com
+DTSTAMP:20270126T200000Z
+DTSTART;TZID=America/New_York:20270126T200000
+DTEND;TZID=America/New_York:20270126T210000
+SUMMARY:Stand Up Comedy: Kelly MacFarland | 8:00PM Show
+LOCATION:Scottie's
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 118 spots left\n
+ Status: Available\nEvent URL: https://members.thequinhouse.com/events/2164
+ 67\n\nGet ready for an evening of laughs as we welcome Kelly MacFarland as
+  the headliner for our next Night of Stand-Up Comedy! A Boston-based comed
+ ian\, writer and actress\, Kelly has appeared on Comedy Central\, NBC’s 
+ Last Comic Standing\, The Today Show and AXS Gotham Comedy LIVE. A first-p
+ lace winner in the professional category of the 2016 Ladies of Laughter co
+ mpetition\, Kelly brings her sharp wit\, candid storytelling and relatable
+  humor to the stage.\n\nJoin us for a drink at the bar 30 minutes before 
+ settling in for the show. Seating is first come\, first served\, so arrive
+  early\, grab your spot and make an evening of it with a burger and beer a
+ t The Pub after the show.\n\n*This event is complimentary and reserved for
+  members only. Complimentary light bites and refreshments will be served. 
+ Cancellations made within 24 hours of the event\, or failure to attend\, w
+ ill result in a $25 charge.
+URL:https://members.thequinhouse.com/events/216467
+CATEGORIES:The Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:quin-event-207115@thequinhouse.com
@@ -525,6 +621,29 @@ DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nAvailabili
  w members.
 URL:https://members.thequinhouse.com/events/207116
 CATEGORIES:Sports & Games
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-217898@thequinhouse.com
+DTSTAMP:20270202T170000Z
+DTSTART;TZID=America/New_York:20270202T170000
+DTEND;TZID=America/New_York:20270202T183000
+SUMMARY:Member Mingle
+LOCATION:The Living Room
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 40 spots lef
+ t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
+ 17898\n\nEase into the week in good company at our weekly Member Mingle\, 
+ a relaxed gathering in The Living Room designed to bring members together.
+  Settle in\, enjoy a selection of charcuterie\, and strike up a conversati
+ on among familiar faces and new connections alike.\n\nWhether you are expa
+ nding your circle\, exchanging ideas\, or simply stopping by for a drink a
+ nd lively conversation\, Member Mingle offers the perfect opportunity to c
+ onnect with the community\, enjoy a bite\, and see where the evening takes
+  you.\n\n*This event is complimentary and reserved for members only. Compl
+ imentary light bites will be served\, with beverages available for purchas
+ e throughout the evening. We kindly ask that all cancellations be made at 
+ least 24 hours prior to the start of the event.
+URL:https://members.thequinhouse.com/events/217898
+CATEGORIES:Member Mixer
 END:VEVENT
 BEGIN:VEVENT
 UID:quin-event-211881@thequinhouse.com
