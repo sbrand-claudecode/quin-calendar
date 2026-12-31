@@ -323,20 +323,20 @@ DTSTART;TZID=America/New_York:20270111T193000
 DTEND;TZID=America/New_York:20270111T220000
 SUMMARY:'Quin Suite: Celtics vs. Rockets
 LOCATION:Offsite - TD Garden
-DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nAvailabili
- ty: 1 spot left\nStatus: Available\nEvent URL: https://members.thequinhous
- e.com/events/207113\n\nBring your Celtics pride to The ’Quin Suite (#524
- ) at TD Garden as the Green take on the Houston Rockets in regular-season 
- action. Gather with fellow members to cheer on the Celtics\, from the open
- ing tip to the final buzzer.\n\nAll suite ticket options include incredibl
- e views of the parquet\, light gameday bites\, and an assortment of refres
- hments\, including wine\, beer\, and seltzer. Let’s go\, Celtics!\n\n*A 
- pair of 'Quin suite seats is available for $995 total ($497.50 per ticket)
- . Individual suite tickets are available for bar stool / standing access o
- nly\, offered at a reduced price of $475 per ticket. Suite tickets are non
- -refundable and are non-transferable. Members may purchase tickets for up 
- to 3 guests and are required to accompany them at all times. The suite is 
- limited to those ages 16+ as a courtesy to fellow members.
+DESCRIPTION:Category: Sports & Games\nPrice: $475.00 per person\nStatus: so
+ ldOut\nEvent URL: https://members.thequinhouse.com/events/207113\n\nBring 
+ your Celtics pride to The ’Quin Suite (#524) at TD Garden as the Green t
+ ake on the Houston Rockets in regular-season action. Gather with fellow me
+ mbers to cheer on the Celtics\, from the opening tip to the final buzzer.\
+ n\nAll suite ticket options include incredible views of the parquet\, ligh
+ t gameday bites\, and an assortment of refreshments\, including wine\, bee
+ r\, and seltzer. Let’s go\, Celtics!\n\n*A pair of 'Quin suite seats is 
+ available for $995 total ($497.50 per ticket). Individual suite tickets ar
+ e available for bar stool / standing access only\, offered at a reduced pr
+ ice of $475 per ticket. Suite tickets are non-refundable and are non-trans
+ ferable. Members may purchase tickets for up to 3 guests and are required 
+ to accompany them at all times. The suite is limited to those ages 16+ as 
+ a courtesy to fellow members.
 URL:https://members.thequinhouse.com/events/207113
 CATEGORIES:Sports & Games
 END:VEVENT
@@ -374,7 +374,7 @@ DTSTART;TZID=America/New_York:20270112T170000
 DTEND;TZID=America/New_York:20270112T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 18 spots lef
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 16 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  16460\n\nEase into the week in good company at our weekly Member Mingle\, 
  a relaxed gathering in The Living Room designed to bring members together.
@@ -492,7 +492,7 @@ DTSTART;TZID=America/New_York:20270119T170000
 DTEND;TZID=America/New_York:20270119T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 39 spots lef
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 37 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  16461\n\nEase into the week in good company at our weekly Member Mingle\, 
  a relaxed gathering in The Living Room designed to bring members together.
@@ -507,6 +507,65 @@ DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 39 spots lef
  least 24 hours prior to the start of the event.
 URL:https://members.thequinhouse.com/events/216461
 CATEGORIES:Member Mixer
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-218138@thequinhouse.com
+DTSTAMP:20270120T183000Z
+DTSTART;TZID=America/New_York:20270120T183000
+DTEND;TZID=America/New_York:20270120T200000
+SUMMARY:‘Quin Chat: From Concept to Creation
+LOCATION:Scottie's
+DESCRIPTION:Category: ‘Quin Chat\nPrice: Free\nAvailability: 100 spots le
+ ft\nStatus: futureSale\nEvent URL: https://members.thequinhouse.com/events
+ /218138\n\n6:30PM Reception\, 7:00PM Discussion\nHave you ever wondered ab
+ out an author's journey and what it takes to bring a story from an initial
+  idea to the hands of eager readers? Join Nicole Graev Lipson\, USA TODAY�
+ �bestselling author of Mothers and Other Fictional Characters\, and Karen 
+ Winn\, bestselling author of the acclaimed 2026 novel The Society\, for an
+  inside look at the publishing journey\, exploring both the art of storyt
+ elling and the business of getting published.\n\nDrawing on their experien
+ ces bringing these works to life\, Nicole and Karen will take members behi
+ nd the scenes of their creative processes\, sharing insights into finding 
+ inspiration\, developing compelling stories and navigating the publishing 
+ industry. From the first spark of an idea to seeing a finished book on the
+  shelf\, they will explore the challenges\, decisions and opportunities th
+ at shape an author's path to publication.\n\n*This event is complimentary 
+ and reserved for members only. Complimentary light bites and refreshments 
+ will be served. We kindly ask that all cancellations be made at least 24 h
+ ours prior to the start of the event.
+URL:https://members.thequinhouse.com/events/218138
+CATEGORIES:‘Quin Chat
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-218140@thequinhouse.com
+DTSTAMP:20270121T170000Z
+DTSTART;TZID=America/New_York:20270121T170000
+DTEND;TZID=America/New_York:20270121T183000
+SUMMARY:Author Talk: "Stories of Home" with David Hacin
+LOCATION:The Reading Room
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 130 spots left\n
+ Status: futureSale\nEvent URL: https://members.thequinhouse.com/events/218
+ 140\n\n5:00PM Reception\, 5:30PM Discussion\nJoin us for an engaging Autho
+ r Talk celebrating Stories of Home\, an expressive exploration of architec
+ ture\, interior design and the meaning of home. David Hacin\, Founding Pri
+ ncipal and Creative Director of Boston-based Hacin\, and Jennifer Clapp\, 
+ the firm's Principal of Interior Design\, will offer an inside look at the
+  inspiration behind the book and the stories that shape their approach to 
+ residential design. Through a curated collection of projects\, Stories of 
+ Home explores how thoughtful design\, craftsmanship and a connection to pl
+ ace can transform a residence into something deeply personal\, reflecting 
+ the memories\, values and lives of those who call it home.\n\nThe conversa
+ tion will be moderated by Jaci Conry\, a Boston-based journalist\, author 
+ and Editor-in-Chief of Boston Home and Lifestyle Editor at Boston Magazin
+ e. Together\, they will discuss the creative process behind the book\, Hac
+ in's decades-long interdisciplinary practice and the importance of preserv
+ ing the character of Boston's neighborhoods while creating meaningful spac
+ es for modern living.\n\n*This event is complimentary and reserved for mem
+ bers only. Complimentary light bites and refreshments will be served. We k
+ indly ask that all cancellations be made at least 24 hours prior to the st
+ art of the event.
+URL:https://members.thequinhouse.com/events/218140
+CATEGORIES:The Arts
 END:VEVENT
 BEGIN:VEVENT
 UID:quin-event-207114@thequinhouse.com
@@ -535,6 +594,40 @@ URL:https://members.thequinhouse.com/events/207114
 CATEGORIES:Sports & Games
 END:VEVENT
 BEGIN:VEVENT
+UID:quin-event-218104@thequinhouse.com
+DTSTAMP:20270122T174500Z
+DTSTART;TZID=America/New_York:20270122T174500
+DTEND;TZID=America/New_York:20270122T210000
+SUMMARY:Earthshot Innovation Challenge Awards Ceremony
+LOCATION:Offsite: The JFK Library
+DESCRIPTION:Category: ‘Quin Impact Fund\nPrice: Free\nAvailability: 100 s
+ pots left\nStatus: futureSale\nEvent URL: https://members.thequinhouse.com
+ /events/218104\n\n5:45PM Private Viewing\, 6:30PM Ceremony & Reception\nCl
+ imate innovation takes center stage as we celebrate the finalists of the 2
+ 026 Earthshot Innovation Challenge: Northeast U.S. Edition — Coastal Ass
+ embly\, Electrified Thermal Solutions and Kelvin — and their pioneering 
+ solutions for a more resilient future. Presented in partnership by the Joh
+ n F. Kennedy Library Foundation\, The Earthshot Prize and The ’Quin Impa
+ ct Fund\, the Challenge will award one finalist a $100\,000 grant\, with t
+ he remaining finalists receiving $25\,000 each to advance their work.\n\nT
+ he evening will also feature a fireside chat with Jim Cantore\, On-Camera 
+ Meteorologist and Co-Host of The Weather Channel’s America’s Morning H
+ eadquarters\, moderated by Edgar B. Herwick III\, Host of GBH’s The Curi
+ osity Desk. Having reported from the front lines of some of the most signi
+ ficant weather events of our time\, Cantore will share his firsthand persp
+ ective on the growing impact of extreme weather and our evolving relations
+ hip with the natural world.\n\nAhead of the ceremony\, we are pleased to o
+ ffer ’Quin members an exclusive private viewing of a special archival pi
+ ece from the JFK Library’s collection.\n\n*This event is complimentary a
+ nd reserved for members only. Due to the historic nature of the archival p
+ iece\, no food or beverage will be permitted during the private viewing. C
+ omplimentary refreshments will be offered during the reception portion of 
+ the evening. We kindly ask that all cancellations be made at least 24 hour
+ s prior to the start of the event.
+URL:https://members.thequinhouse.com/events/218104
+CATEGORIES:‘Quin Impact Fund
+END:VEVENT
+BEGIN:VEVENT
 UID:quin-event-216455@thequinhouse.com
 DTSTAMP:20270125T183000Z
 DTSTART;TZID=America/New_York:20270125T183000
@@ -542,7 +635,7 @@ DTEND;TZID=America/New_York:20270125T210000
 SUMMARY:Serendipity Dinner 
 LOCATION:The Muse
 DESCRIPTION:Category: Food & Beverage\nPrice: $100.00 per person\nAvailabil
- ity: 18 spots left\nStatus: Available\nEvent URL: https://members.thequinh
+ ity: 17 spots left\nStatus: Available\nEvent URL: https://members.thequinh
  ouse.com/events/216455\n\nJoin The ’Quin House Managing Director\, Matth
  ias Kiehm\, for an intimate evening centered around thoughtful conversatio
  n\, new connections\, and exceptional dining. Over a beautifully curated t
@@ -566,7 +659,7 @@ DTSTART;TZID=America/New_York:20270126T170000
 DTEND;TZID=America/New_York:20270126T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 40 spots lef
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 39 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  16462\n\nEase into the week in good company at our weekly Member Mingle\, 
  a relaxed gathering in The Living Room designed to bring members together.
@@ -589,21 +682,21 @@ DTSTART;TZID=America/New_York:20270126T180000
 DTEND;TZID=America/New_York:20270126T190000
 SUMMARY:Stand Up Comedy: Kelly MacFarland | 6:00PM Show
 LOCATION:Scottie's
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 100 spots left\n
- Status: Available\nEvent URL: https://members.thequinhouse.com/events/2164
- 65\n\nGet ready for an evening of laughs as we welcome Kelly MacFarland as
-  the headliner for our next Night of Stand-Up Comedy! A Boston-based comed
- ian\, writer and actress\, Kelly has appeared on Comedy Central\, NBC’s 
- Last Comic Standing\, The Today Show and AXS Gotham Comedy LIVE. A first-p
- lace winner in the professional category of the 2016 Ladies of Laughter co
- mpetition\, Kelly brings her sharp wit\, candid storytelling and relatable
-  humor to the stage.\n\nJoin us for a drink at the bar beginning at 5:30 p
- .m. before settling in for the show. Seating is first come\, first served\
- , so arrive early\, grab your spot and make an evening of it with a burger
-  and beer at The Pub after the show.\n\n*This event is complimentary and r
- eserved for members only. Complimentary light bites and refreshments will 
- be served. Cancellations made within 24 hours of the event\, or failure to
-  attend\, will result in a $25 charge.
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 93 spots left\nS
+ tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21646
+ 5\n\nGet ready for an evening of laughs as we welcome Kelly MacFarland as 
+ the headliner for our next Night of Stand-Up Comedy! A Boston-based comedi
+ an\, writer and actress\, Kelly has appeared on Comedy Central\, NBC’s L
+ ast Comic Standing\, The Today Show and AXS Gotham Comedy LIVE. A first-pl
+ ace winner in the professional category of the 2016 Ladies of Laughter com
+ petition\, Kelly brings her sharp wit\, candid storytelling and relatable 
+ humor to the stage.\n\nJoin us for a drink at the bar beginning at 5:30 p.
+ m. before settling in for the show. Seating is first come\, first served\,
+  so arrive early\, grab your spot and make an evening of it with a burger 
+ and beer at The Pub after the show.\n\n*This event is complimentary and re
+ served for members only. Complimentary light bites and refreshments will b
+ e served. Cancellations made within 24 hours of the event\, or failure to 
+ attend\, will result in a $25 charge.
 URL:https://members.thequinhouse.com/events/216465
 CATEGORIES:The Arts
 END:VEVENT
@@ -614,7 +707,7 @@ DTSTART;TZID=America/New_York:20270126T200000
 DTEND;TZID=America/New_York:20270126T210000
 SUMMARY:Stand Up Comedy: Kelly MacFarland | 8:00PM Show
 LOCATION:Scottie's
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 104 spots left\n
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 101 spots left\n
  Status: Available\nEvent URL: https://members.thequinhouse.com/events/2164
  67\n\nGet ready for an evening of laughs as we welcome Kelly MacFarland as
   the headliner for our next Night of Stand-Up Comedy! A Boston-based comed
@@ -630,6 +723,24 @@ DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 104 spots left\n
  Cancellations made within 24 hours of the event\, or failure to attend\, w
  ill result in a $25 charge.
 URL:https://members.thequinhouse.com/events/216467
+CATEGORIES:The Arts
+END:VEVENT
+BEGIN:VEVENT
+UID:quin-event-218182@thequinhouse.com
+DTSTAMP:20270127T183000Z
+DTSTART;TZID=America/New_York:20270127T183000
+DTEND;TZID=America/New_York:20270127T203000
+SUMMARY:Live Music: Bob Richardson 
+LOCATION:The Reading Room
+DESCRIPTION:Category: The Arts\nPrice: Free / Included\nStatus: Available\n
+ Event URL: https://members.thequinhouse.com/events/218182\n\nAdored for hi
+ s signature style and smile\, Bob Richardson returns to the 'House for ano
+ ther spectacular piano and vocal performance live from the Reading Room. R
+ ichardson\, a composer\, arranger\, vocalist and former educator will char
+ m the audience with requests all night long.\n\n*Please note that this eve
+ nt is complimentary and reserved for members\, plus three guests. Seating 
+ is first come\, first served.
+URL:https://members.thequinhouse.com/events/218182
 CATEGORIES:The Arts
 END:VEVENT
 BEGIN:VEVENT
@@ -689,7 +800,7 @@ DTSTART;TZID=America/New_York:20270202T170000
 DTEND;TZID=America/New_York:20270202T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 40 spots lef
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 39 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  17898\n\nEase into the week in good company at our weekly Member Mingle\, 
  a relaxed gathering in The Living Room designed to bring members together.
