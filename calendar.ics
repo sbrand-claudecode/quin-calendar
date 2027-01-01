@@ -24,72 +24,6 @@ RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:quin-event-216019@thequinhouse.com
-DTSTAMP:20261231T170000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270102
-SUMMARY:New Year's Eve 
-LOCATION:The Whole 'House
-DESCRIPTION:Category: Holiday\nPrice: Free / Included\nStatus: Available\nT
- ime: 5 PM – 1 AM\nEvent URL: https://members.thequinhouse.com/events/216
- 019\n\nDon your finest (you cannot be overdressed) and ring in 2027 at The
-  ’Quin House. Begin with dinner at Café Q\, The Pub\, Lunasol\, or Bond
- o\, then spend the evening dancing\, trying your luck at the Reading Room 
- Casino\, and counting down to midnight in The Pub.\n\nDine & Drink\nCafé 
- Q \nThree-Course Prix Fixe | $145* per person\n\nReservations from 5:00PM
- \n\nCelebrate the final evening of the year with a three-course menu featu
- ring luxurious winter flavors. Begin with black truffle and scallop carpac
- cio with citrus and confit egg yolk\, or mushroom tortellini with raclette
-  and black garlic.\n\nThe centerpiece is a duet of beef tenderloin and Mai
- ne lobster with truffle potato cappuccino and mustard jus. Finish with a b
- erry Champagne pavlova with vanilla espuma and raspberry-Champagne sorbet.
- \n\nThe Pub\nÀ La Carte Dining\n\nSettle in for familiar comforts with a 
- celebratory twist. Share a black truffle flatbread\, or tuck into caviar g
- rilled cheese\, lobster mac & cheese\, or a peppercorn-crusted steakhouse 
- burger.\n\nRaise a glass with The Grand Royale\, a Grey Goose cocktail wit
- h lychee and yuzu\, or Queen of Hearts\, a festive zero-proof blend with s
- parkling rosé\, black cherry\, and cinnamon.\n\nOnly the special New Year
- ’s Eve menu will be available. Tables are subject to availability and ca
- nnot be guaranteed.\n\nLunasol\nFour-Course Prix Fixe | $155* per person\n
- \nReservations from 5:30PM\n\nToast to the year ahead with a four-course m
- enu inspired by the flavors of Spain. Begin with bluefin tuna with persimm
- on\, Gordal olive\, and Kaluga caviar\, followed by diver scallop with age
- d Jamón Serrano and Oloroso golden raisin.\n\nAn optional Tortilla Españ
- ola with black winter and white Alba truffles adds a little indulgence bef
- ore prime beef tenderloin with piquillo\, foie gras\, and Pedro Ximénez j
- us. Finish with crème caramel with quince and winter citrus.\n\nBondo\nFi
- ve-Course Prix Fixe | $185 per person\n\nReservations from 5:30PM\n\nMake 
- your last dinner of the year one to remember with a five-course menu showc
- asing Japanese-inspired flavors. Begin with yuzu kampachi with pineapple e
- spuma and crispy potato\, followed by toro with caviar on Japanese milk to
- ast. Sher Wagyu with black winter truffle and king oyster mushroom anchors
-  the menu\, with an optional Wafū Rizotto with shaved white truffle and m
- atsutake.\n\nFinish with dark chocolate crémeux\, black truffle\, and buc
- kwheat ice cream.\n\n*Reservations are open with The 'Quin's usual guest p
- olicy of up to 7 seated guests per member for dining reservations. Guests 
- must be 21+. Members are required to pre-register all guests day of the e
- vent. Beverages\, taxes\, and club fee are not included in the prix fixe d
- inner pricing. Dining cancellations less than 48 hours in advance of servi
- ce\, or failure to attend\, will result in a full charge. \n\nMake a Rese
- rvation.\nLet's Party!\n\nJoining us for the festivities after dinner? Mak
- e a fashionably timed entrance and head straight for the music\, dancing\,
-  and casino tables. Admission is complimentary\, with no dinner reservatio
- n or party ticket required.\n\nFind Your Rhythm...\n\nBeginning at 9:00PM\
- n\nScottie’s · DJ Savion\nThe Pub · DJ Maverik\nThe Reading Room · Ma
- rleen Jazz Trio\nLunasol · DJ Hectik\nThe Living Room · DJ Dennis\n\nFee
- ling Lucky?\n\nHead to the casino in The Reading Room for a round of black
- jack or baccarat\, a roll of the dice at craps\, or a spin of the roulette
-  wheel. Play your cards right and you’ll have time for a festive photo o
- n the Terrace before heading to The Pub for the countdown to 2027.\n\n*Cas
- ino games are offered for entertainment purposes only. All playing chips h
- ave no cash value. Those joining us for the festivities without a dinner 
- reservation\, are most welcome to bring up to three guests per member. Gue
- sts must be 21+. We kindly ask that all guests are pre-registered up to 24
-  hours in advance.
-URL:https://members.thequinhouse.com/events/216019
-CATEGORIES:Holiday
-END:VEVENT
-BEGIN:VEVENT
 UID:quin-event-216020@thequinhouse.com
 DTSTAMP:20270101T103000Z
 DTSTART;VALUE=DATE:20270101
@@ -272,25 +206,25 @@ DTSTART;TZID=America/New_York:20270110T164500
 DTEND;TZID=America/New_York:20270110T193000
 SUMMARY:Sunday Screening: SOBER
 LOCATION:The Living Room
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 6 spots left\nSt
- atus: Available\nEvent URL: https://members.thequinhouse.com/events/215958
- \n\n4:45 Doors Open\, 5:00PM Screening\, 7:15PM Q&A\n\nJoin us for our nex
- t Sunday Screening featuring SOBER\, a feature-length documentary explorin
- g the journey of recovery and the power of community. Set in Los Angeles\,
-  the film follows individuals who have overcome addiction and are rebuildi
- ng their lives through connection\, fitness\, and shared experiences. It a
- lso tells the story of The Phoenix\, a 'Quin Impact Fund nonprofit partner
-  founded by Scott Strode that grew from one man's journey to sobriety into
-  a nationwide movement of more than one million people.\n\nThrough powerfu
- l personal stories\, SOBER highlights how recovery extends beyond getting 
- sober to rediscovering strength\, joy\, and a sense of belonging. The film
-  celebrates the importance of mutual support and the belief that no one ha
- s to navigate recovery alone. Following the screening\, join Scott Strode 
- for a Q&A and a conversation about the film\, the growth of The Phoenix\, 
- and the role community can play in the journey toward recovery.\n\n*This e
- vent is complimentary and reserved for members only. Theater fare and refr
- eshments will be served. We kindly ask that all cancellations be made at l
- east 24 hours prior to the start of the event.
+DESCRIPTION:Category: The Arts\nPrice: Free\nStatus: Waitlist Only\nEvent U
+ RL: https://members.thequinhouse.com/events/215958\n\n4:45 Doors Open\, 5:
+ 00PM Screening\, 7:15PM Q&A\n\nJoin us for our next Sunday Screening featu
+ ring SOBER\, a feature-length documentary exploring the journey of recover
+ y and the power of community. Set in Los Angeles\, the film follows indivi
+ duals who have overcome addiction and are rebuilding their lives through c
+ onnection\, fitness\, and shared experiences. It also tells the story of T
+ he Phoenix\, a 'Quin Impact Fund nonprofit partner founded by Scott Strode
+  that grew from one man's journey to sobriety into a nationwide movement o
+ f more than one million people.\n\nThrough powerful personal stories\, SOB
+ ER highlights how recovery extends beyond getting sober to rediscovering s
+ trength\, joy\, and a sense of belonging. The film celebrates the importan
+ ce of mutual support and the belief that no one has to navigate recovery a
+ lone. Following the screening\, join Scott Strode for a Q&A and a conversa
+ tion about the film\, the growth of The Phoenix\, and the role community c
+ an play in the journey toward recovery.\n\n*This event is complimentary an
+ d reserved for members only. Theater fare and refreshments will be served.
+  We kindly ask that all cancellations be made at least 24 hours prior to t
+ he start of the event.
 URL:https://members.thequinhouse.com/events/215958
 CATEGORIES:The Arts
 END:VEVENT
@@ -374,19 +308,19 @@ DTSTART;TZID=America/New_York:20270112T170000
 DTEND;TZID=America/New_York:20270112T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 15 spots lef
- t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
- 16460\n\nEase into the week in good company at our weekly Member Mingle\, 
- a relaxed gathering in The Living Room designed to bring members together.
-  Settle in\, enjoy a selection of charcuterie\, and strike up a conversati
- on among familiar faces and new connections alike.\n\nWhether you are expa
- nding your circle\, exchanging ideas\, or simply stopping by for a drink a
- nd lively conversation\, Member Mingle offers the perfect opportunity to c
- onnect with the community\, enjoy a bite\, and see where the evening takes
-  you.\n\n*This event is complimentary and reserved for members only. Compl
- imentary light bites will be served\, with beverages available for purchas
- e throughout the evening. We kindly ask that all cancellations be made at 
- least 24 hours prior to the start of the event.
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nStatus: Waitlist Only\nEve
+ nt URL: https://members.thequinhouse.com/events/216460\n\nEase into the we
+ ek in good company at our weekly Member Mingle\, a relaxed gathering in Th
+ e Living Room designed to bring members together. Settle in\, enjoy a sele
+ ction of charcuterie\, and strike up a conversation among familiar faces a
+ nd new connections alike.\n\nWhether you are expanding your circle\, excha
+ nging ideas\, or simply stopping by for a drink and lively conversation\, 
+ Member Mingle offers the perfect opportunity to connect with the community
+ \, enjoy a bite\, and see where the evening takes you.\n\n*This event is c
+ omplimentary and reserved for members only. Complimentary light bites will
+  be served\, with beverages available for purchase throughout the evening.
+  We kindly ask that all cancellations be made at least 24 hours prior to t
+ he start of the event.
 URL:https://members.thequinhouse.com/events/216460
 CATEGORIES:Member Mixer
 END:VEVENT
@@ -492,7 +426,7 @@ DTSTART;TZID=America/New_York:20270119T170000
 DTEND;TZID=America/New_York:20270119T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 37 spots lef
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 29 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  16461\n\nEase into the week in good company at our weekly Member Mingle\, 
  a relaxed gathering in The Living Room designed to bring members together.
@@ -635,20 +569,20 @@ DTEND;TZID=America/New_York:20270125T210000
 SUMMARY:Serendipity Dinner 
 LOCATION:The Muse
 DESCRIPTION:Category: Food & Beverage\nPrice: $100.00 per person\nAvailabil
- ity: 17 spots left\nStatus: Available\nEvent URL: https://members.thequinh
- ouse.com/events/216455\n\nJoin The ’Quin House Managing Director\, Matth
- ias Kiehm\, for an intimate evening centered around thoughtful conversatio
- n\, new connections\, and exceptional dining. Over a beautifully curated t
- hree-course dinner with expertly paired wines\, members will be invited to
-  engage in guided conversation designed to spark meaningful exchanges and 
- bring new perspectives to the table.\n\nSettle in\, share stories\, and ge
- t to know fellow members beyond the everyday\, all while enjoying an eveni
- ng where great food\, engaging dialogue\, and good company come together.\
- n\n*Tickets are $100 per person\, plus tax\, and are reserved for members 
- only. Cancellations within 72 hours of the event\, or failure to attend\, 
- will be charged in full. Please inform us of any dietary needs or restrict
- ions by emailing happenings@thequin.com at least 72 hours before dinner se
- rvice.
+ ity: 6 spots left\nStatus: Available\nEvent URL: https://members.thequinho
+ use.com/events/216455\n\nJoin The ’Quin House Managing Director\, Matthi
+ as Kiehm\, for an intimate evening centered around thoughtful conversation
+ \, new connections\, and exceptional dining. Over a beautifully curated th
+ ree-course dinner with expertly paired wines\, members will be invited to 
+ engage in guided conversation designed to spark meaningful exchanges and b
+ ring new perspectives to the table.\n\nSettle in\, share stories\, and get
+  to know fellow members beyond the everyday\, all while enjoying an evenin
+ g where great food\, engaging dialogue\, and good company come together.\n
+ \n*Tickets are $100 per person\, plus tax\, and are reserved for members o
+ nly. Cancellations within 72 hours of the event\, or failure to attend\, w
+ ill be charged in full. Please inform us of any dietary needs or restricti
+ ons by emailing happenings@thequin.com at least 72 hours before dinner ser
+ vice.
 URL:https://members.thequinhouse.com/events/216455
 CATEGORIES:Food & Beverage
 END:VEVENT
@@ -659,7 +593,7 @@ DTSTART;TZID=America/New_York:20270126T170000
 DTEND;TZID=America/New_York:20270126T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 39 spots lef
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 32 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  16462\n\nEase into the week in good company at our weekly Member Mingle\, 
  a relaxed gathering in The Living Room designed to bring members together.
@@ -682,7 +616,7 @@ DTSTART;TZID=America/New_York:20270126T180000
 DTEND;TZID=America/New_York:20270126T190000
 SUMMARY:Stand Up Comedy: Kelly MacFarland | 6:00PM Show
 LOCATION:Scottie's
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 93 spots left\nS
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 80 spots left\nS
  tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21646
  5\n\nGet ready for an evening of laughs as we welcome Kelly MacFarland as 
  the headliner for our next Night of Stand-Up Comedy! A Boston-based comedi
@@ -707,7 +641,7 @@ DTSTART;TZID=America/New_York:20270126T200000
 DTEND;TZID=America/New_York:20270126T210000
 SUMMARY:Stand Up Comedy: Kelly MacFarland | 8:00PM Show
 LOCATION:Scottie's
-DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 99 spots left\nS
+DESCRIPTION:Category: The Arts\nPrice: Free\nAvailability: 78 spots left\nS
  tatus: Available\nEvent URL: https://members.thequinhouse.com/events/21646
  7\n\nGet ready for an evening of laughs as we welcome Kelly MacFarland as 
  the headliner for our next Night of Stand-Up Comedy! A Boston-based comedi
@@ -800,7 +734,7 @@ DTSTART;TZID=America/New_York:20270202T170000
 DTEND;TZID=America/New_York:20270202T183000
 SUMMARY:Member Mingle
 LOCATION:The Living Room
-DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 39 spots lef
+DESCRIPTION:Category: Member Mixer\nPrice: Free\nAvailability: 33 spots lef
  t\nStatus: Available\nEvent URL: https://members.thequinhouse.com/events/2
  17898\n\nEase into the week in good company at our weekly Member Mingle\, 
  a relaxed gathering in The Living Room designed to bring members together.
